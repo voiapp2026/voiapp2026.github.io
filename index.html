@@ -11,8 +11,8 @@
   gtag('js', new Date());
   gtag('config', 'G-6FFC0DYP79');
 </script>
-<title>少数会議 — 少人数の会話を、AIに読ませる素材に</title>
-<meta name="description" content="2〜5人ほどの少人数の会話を、話者ごとに正確に分けて文字起こしするiPhoneアプリ。誰が何を話したかを文字起こしし、生成AIに読み込ませる素材としてそのまま活用できます。録音・文字起こしはすべて端末の中だけで完結し、外部のサーバーには一切送信しません。">
+<title>VOIQL（ボイクル）— 少人数の会話を、AIに読ませる素材に</title>
+<meta name="description" content="2〜5人ほどの少人数の会話を、話者ごとに分けて文字起こしするiPhoneアプリ「VOIQL（ボイクル）」。録音・文字起こしはすべて端末の中だけで完結し、外部のサーバーには一切送信しません。誰が何を話したかが分かるので、生成AIに読み込ませる素材としてそのまま使えます。有料版は買い切りです。">
 <link rel="icon" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
@@ -149,6 +149,17 @@
   footer { padding: 40px 0 64px; }
   footer p { color: var(--text-secondary); font-size: 14px; }
   footer a { color: var(--text-secondary); }
+
+  /* App Store ボタン */
+  .dl-wrap { text-align: center; margin-top: 20px; }
+  .dl-btn {
+    display: inline-block; padding: 14px 28px; border-radius: 999px;
+    background: var(--accent-dark); color: var(--surface);
+    font-size: 17px; font-weight: 700; text-decoration: none;
+  }
+  .dl-btn:hover { opacity: 0.9; }
+  .dl-note { font-size: 13.5px; color: var(--text-secondary); margin: 10px 0 0; }
+  .formerly { font-size: 14px; color: var(--text-secondary); margin: 0 0 12px; }
 </style>
 </head>
 <body>
@@ -157,7 +168,7 @@
   <div class="wrap topbar">
     <div class="brand">
       <img src="img/icon-180.png" alt="">
-      少数会議
+      VOIQL
     </div>
     <nav class="links">
       <a href="#features">特徴</a>
@@ -170,13 +181,18 @@
 <div class="wrap">
 
   <section class="hero" style="border-top:none;">
-    <img class="icon" src="img/icon-180.png" alt="少数会議 アイコン">
+    <img class="icon" src="img/icon-180.png" alt="VOIQL アイコン">
+    <p class="formerly">VOIQL（ボイクル）／ 旧名：少数会議</p>
     <h1>少人数の会話を、話者識別 ＆ 文字起こし</h1>
     <p class="tagline">
-      2〜5人ほどの少人数の会話を、話者ごとに正確に分けて文字起こしするアプリです。
-      誰が何を話したかを文字起こしし、生成AIに読み込ませる素材として
-      そのまま活用できます。
+      2〜5人ほどの少人数の会話を、話者ごとに分けて文字起こしするアプリです。
+      録音も文字起こしもこのiPhoneの中だけで行い、外部のAIには送りません。
+      誰が何を話したかが分かるので、生成AIに読み込ませる素材としてそのまま使えます。
     </p>
+    <div class="dl-wrap">
+      <a class="dl-btn" href="https://apps.apple.com/jp/app/id6809317507">App Store で無料ダウンロード</a>
+      <p class="dl-note">iPhone 用。コピー・共有などの外に持ち出す機能は、有料版（買い切り）です。</p>
+    </div>
   </section>
 
   <section id="screenshots" style="border-top:none; padding-top:0;">
@@ -203,12 +219,28 @@
         <p>録音の中から話者ごとの発言をまとめ、「Aさん」「Bさん」のように分けて表示します。あとから名前を付け直すこともできます。</p>
       </div>
       <div class="card">
+        <h3>同じ人をまとめる</h3>
+        <p>同じ人が別々の話者に分かれてしまったときは、まとめて1人にできます。名前・発言の割合・書き出し・これから作る議事録が、1人として扱われます。まとめたあとは、元に戻すこともできます。</p>
+      </div>
+      <div class="card">
+        <h3>発言の割合が分かる</h3>
+        <p>話す人ごとの発言の割合を表示します。誰がどのくらい話したかを、ひと目で確かめられます。</p>
+      </div>
+      <div class="card">
         <h3>録音・文字起こしは端末内で完結</h3>
         <p>録音の再生・話者の聞き分け・文字起こしは、すべてこの端末の中だけで行います。音声や文字起こしの内容が外部のサーバーへ送られることはありません。（初回のみ、話者識別に使う機能のデータを取得するため通信します）</p>
       </div>
       <div class="card">
         <h3>辞書で人名・専門用語を正確に</h3>
         <p>読み方と表記をあらかじめ登録しておくと、次回以降の文字起こしに反映されます。</p>
+      </div>
+      <div class="card">
+        <h3>金額を読みやすい書き方に</h3>
+        <p>「320万円」のような金額が、読みにくい形に崩れて文字起こしされることがあります。値がはっきり決まる形だけを、読みやすい書き方に整えます。聞き取りそのものが怪しいものは、勝手に変えず、そのまま残します。</p>
+      </div>
+      <div class="card">
+        <h3>録音の音質を自動で調整</h3>
+        <p>録音するときに、音量の調整や雑音の抑えを自動で行います。設定でオフにもできます。</p>
       </div>
       <div class="card">
         <h3>保存容量は自分で管理</h3>
@@ -220,7 +252,7 @@
       </div>
       <div class="card">
         <h3>議事録を自動で作成</h3>
-        <p>議題・決定事項・TODOなど、選んだ項目に沿って文字起こしから議事録を作ります。端末内のAppleの言語モデルのみを使用し、外部には送信しません。無料でお使いいただけます。※Apple Intelligenceに対応した端末が必要です。</p>
+        <p>議題・決定事項・TODOなど、選んだ項目に沿って文字起こしから議事録を作ります。作った議事録は、画面の中で直せます。端末内のAppleの言語モデルのみを使用し、外部には送信しません。無料でお使いいただけます。※Apple Intelligenceに対応した端末が必要です。</p>
       </div>
       <div class="card">
         <h3>写真・資料を追加</h3>
@@ -231,6 +263,10 @@
         <p>写真から読み取った文字を、議事録を作るときの参考にできます。議事録の画面に、写真そのものを載せることもできます。どちらも、写真ごとに、使う・使わないを選べます。</p>
       </div>
       <div class="card">
+        <h3>録音の名前を自動で付ける</h3>
+        <p>文字起こしが終わると、内容に合わせた短い名前を、端末の中で自動で付けます。設定でオフにでき、名前はいつでも付け直せます。</p>
+      </div>
+      <div class="card">
         <h3>人数を指定してやり直す</h3>
         <p>文字起こしのあとから、話す人数を指定して、話者の聞き分けをやり直せます。</p>
       </div>
@@ -238,12 +274,15 @@
         <h3><span class="tag-paid">有料版</span><br>外に持ち出す</h3>
         <p>買い切りで、次のことができます。</p>
         <ul class="paid-list">
-          <li>文字起こしのコピー</li>
+          <li>文字起こし・議事録のコピー</li>
+          <li>AIに貼り付ける用の、指示文つきコピー</li>
           <li>文字起こし・議事録の共有・保存（文字・PDF・文書ファイル(.docx)。写真つき）</li>
           <li>音声ファイルの共有・保存</li>
           <li>写真から読み取った文字のコピー</li>
           <li>画面下の他アプリ案内を非表示</li>
         </ul>
+        <!-- 要確認：お試し3回は、アプリが1回→3回になってから公開する（2026-12-02時点は1回） -->
+        <p style="margin-top:12px;">購入の前に、コピー・書き出しを3回まで無料でお試しいただけます。</p>
         <p style="margin-top:12px;">話者ごとに整理された文字起こしを、生成AIに読み込ませる素材として、そのまま活用できます。</p>
       </div>
     </div>
@@ -265,15 +304,24 @@
   <section id="contact">
     <h2>お問い合わせ</h2>
     <p>ご質問・ご要望は下記のメールアドレスまでお願いします。</p>
-    <p><a href="mailto:mycirql@gmail.com">mycirql@gmail.com</a></p>
+    <p><a href="mailto:admin@kulql.com">admin@kulql.com</a></p>
+  </section>
+
+  <section id="download" style="text-align:center;">
+    <h2>さっそく使ってみる</h2>
+    <p>録音・話者の聞き分け・文字起こし・議事録づくりは、無料でお使いいただけます。</p>
+    <div class="dl-wrap">
+      <a class="dl-btn" href="https://apps.apple.com/jp/app/id6809317507">App Store で無料ダウンロード</a>
+      <p class="dl-note">外に持ち出す機能は、有料版（買い切り）です。</p>
+    </div>
   </section>
 
 </div>
 
 <footer>
   <div class="wrap">
-    <p style="margin-bottom:10px;line-height:1.8;">運営：KULQL<br>事業内容：スマートフォン向けアプリの企画・開発・販売<br>開発アプリ：<a href="https://mycirqlapp.github.io/">MyCIRQL（マイサークル）</a> ／ 少数会議</p>
-    <p>© 2026 少数会議 ／ <a href="privacy.html">プライバシーポリシー</a></p>
+    <p style="margin-bottom:10px;line-height:1.8;">運営：KULQL<br>事業内容：スマートフォン向けアプリの企画・開発・販売<br>開発アプリ：<a href="https://mycirqlapp.github.io/">MyCIRQL（マイサークル）</a> ／ VOIQL（ボイクル）</p>
+    <p>© 2026 KULQL ／ <a href="privacy.html">プライバシーポリシー</a></p>
   </div>
 </footer>
 
