@@ -12,7 +12,7 @@
   gtag('config', 'G-6FFC0DYP79');
 </script>
 <title>VOIQL（ボイクル）— 少人数の会話を、AIに読ませる素材に</title>
-<meta name="description" content="2〜5人ほどの少人数の会話を、話者ごとに分けて文字起こしするiPhoneアプリ「VOIQL（ボイクル）」。録音・文字起こしはすべて端末の中だけで完結し、外部のサーバーには一切送信しません。誰が何を話したかが分かるので、生成AIに読み込ませる素材としてそのまま使えます。文字起こしは3件の録音まで無料、以降は買い切りの有料版です。">
+<meta name="description" content="2〜5人ほどの少人数の会話を、話者ごとに分けて文字起こしするiPhone・iPad・Macのアプリ「VOIQL（ボイクル）」。録音・文字起こし・議事録づくりはすべて端末の中だけで完結し、録音や文字を外部のAIやサーバーに送ることはありません。誰が何を話したかが分かるので、生成AIに読み込ませる素材としてそのまま使えます。文字起こしは3件の録音まで無料、以降は有料版（買い切り、または月額）です。">
 <link rel="icon" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <style>
@@ -141,6 +141,10 @@
     border: 1px solid var(--border);
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10);
   }
+  .screens-wide { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 16px; -webkit-overflow-scrolling: touch; }
+  .screens-wide figure { margin: 0; flex: 0 0 auto; width: min(560px, 86vw); scroll-snap-align: start; }
+  .screens-wide img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); display: block; }
+  .screens-wide figcaption { font-size: 13px; color: var(--text-secondary); margin-top: 6px; }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) .screens-scroll img { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); }
   }
@@ -186,12 +190,12 @@
     <h1>少人数の会話を、話者識別 ＆ 文字起こし</h1>
     <p class="tagline">
       2〜5人ほどの少人数の会話を、話者ごとに分けて文字起こしするアプリです。
-      録音も文字起こしもこのiPhoneの中だけで行い、外部のAIには送りません。
+      録音も文字起こしも、お使いの端末（iPhone・iPad・Mac）の中だけで行い、録音や文字を外部のAIには送りません。
       誰が何を話したかが分かるので、生成AIに読み込ませる素材としてそのまま使えます。
     </p>
     <div class="dl-wrap">
       <a class="dl-btn" href="https://apps.apple.com/jp/app/id6809317507">App Store で無料ダウンロード</a>
-      <p class="dl-note">iPhone 用。録音と再生はずっと無料。文字起こしは3件の録音まで無料でお試しいただけます。</p>
+      <p class="dl-note">iPhone・iPad・Mac 用（Mac は macOS 27 以降）。録音と再生はずっと無料。文字起こしは3件の録音まで無料でお試しいただけます。</p>
     </div>
   </section>
 
@@ -203,14 +207,19 @@
       <img src="img/screens/v2_4_photos.png" alt="写真・資料の画面" loading="lazy">
       <img src="img/screens/v2_5_share.png" alt="コピー・書き出しの選択画面" loading="lazy">
     </div>
+    <div class="screens-wide">
+      <figure><img src="img/screens/v20_ipad_minutes.jpg" alt="iPad で、一覧・文字起こし・議事録を並べて表示した画面" loading="lazy"><figcaption>iPad：一覧・文字起こし・議事録を横に並べて表示</figcaption></figure>
+      <figure><img src="img/screens/v20_mac_minutes.jpg" alt="Mac で、一覧・文字起こし・議事録を並べて表示した画面" loading="lazy"><figcaption>Mac：大きな画面で読み返し・議事録づくり</figcaption></figure>
+      <figure><img src="img/screens/v20_mac_record.jpg" alt="Mac の録音画面。オンライン会議の相手の声も録音する切り替え" loading="lazy"><figcaption>Mac：オンライン会議の相手の声も一緒に録音</figcaption></figure>
+    </div>
   </section>
 
   <section id="features">
     <h2>できること</h2>
     <p class="plan-note">
       録音・再生・音声ファイルの保存と共有は、ずっと<strong>無料</strong>です。
-      文字起こしは、<strong>3件の録音まで無料</strong>でお試しいただけます。その3件は、話者の聞き分け・議事録・コピー・書き出しまで、すべての機能を何度でも使えます。
-      4件目からの文字起こしは、<strong>VOIQL 有料版</strong>（買い切り・月額なし）が必要です。
+      文字起こしは、<strong>3件の録音まで無料</strong>でお試しいただけます。その3件は、話者の聞き分け・議事録・コピー・書き出しまで、すべての機能を何度でも使えます。（文字が15文字未満の短い録音は、3件に数えません）
+      4件目からの文字起こしは、<strong>VOIQL 有料版</strong>（買い切り、または月額）が必要です。どちらを選んでも、使える機能は同じです。
     </p>
     <div class="grid">
       <div class="card">
@@ -227,7 +236,7 @@
       </div>
       <div class="card">
         <h3>録音・文字起こしは端末内で完結</h3>
-        <p>録音の再生・話者の聞き分け・文字起こしは、すべてこの端末の中だけで行います。音声や文字起こしの内容が外部のサーバーへ送られることはありません。（初回のみ、話者識別に使う機能のデータを取得するため通信します）</p>
+        <p>録音の再生・話者の聞き分け・文字起こしは、すべてこの端末の中だけで行います。音声や文字起こしの内容が外部のサーバーへ送られることはありません。（初回のみ、話者識別に使う機能のデータを取得するため通信します。音声は送りません）</p>
       </div>
       <div class="card">
         <h3>辞書で人名・専門用語を正確に</h3>
@@ -251,7 +260,11 @@
       </div>
       <div class="card">
         <h3>議事録を自動で作成</h3>
-        <p>議題・決定事項・TODOなど、選んだ項目に沿って文字起こしから議事録を作ります。作った議事録は、画面の中で直せます。端末内のAppleの言語モデルのみを使用し、外部には送信しません。※Apple Intelligenceに対応した端末が必要です。</p>
+        <p>議題・決定事項・TODOなど、選んだ項目に沿って文字起こしから議事録を作ります。作った議事録は、画面の中で直せます。端末の中で動くAIだけを使い、文字起こしや議事録を外部に送ることはありません。※Apple Intelligenceに対応した端末が必要です。</p>
+      </div>
+      <div class="card">
+        <h3>Mac では、高精度のAIで議事録</h3>
+        <p>対応する Mac（Apple シリコン・メモリ32GB以上・macOS 27 以降）では、Mac の中で動く高精度のAIで議事録を作れます。初めてのときに、AIのデータ（約15GB）を受け取るかを確認します。「受け取る」を押したときだけ、公開されているAIのデータを受け取ります。受け取るのはAIのデータだけで、録音・文字起こし・議事録を送ることはありません。設定で、いつもの端末内のAIに戻すことも、データを削除することもできます。</p>
       </div>
       <div class="card">
         <h3>写真・資料を追加</h3>
@@ -269,9 +282,25 @@
         <h3>人数を指定してやり直す</h3>
         <p>文字起こしのあとから、話す人数を指定して、話者の聞き分けをやり直せます。</p>
       </div>
+      <div class="card">
+        <h3>iPhone・iPad・Mac で使える</h3>
+        <p>ひとつのアプリで、iPhone・iPad・Mac に対応しています（Mac は macOS 27 以降）。iPad と Mac では、一覧・文字起こし・議事録を横に並べて、広い画面で読み返せます。</p>
+      </div>
+      <div class="card">
+        <h3>オンライン会議の相手の声も録音（Mac）</h3>
+        <p>Mac では、Mac で鳴っている会議アプリの音（相手の声）と、自分の声（マイク）を、1本の録音にまとめられます。初めて使うときに、Mac の「音声の録音」の許可を確認します。録った音は、Mac の中だけで文字起こしします。録音の画面で、オン・オフを切り替えられます。</p>
+      </div>
+      <div class="card">
+        <h3>Apple Pencil で手書きメモ</h3>
+        <p>会議の写真に書き込んだり、白紙の手書きメモを作ったりできます（指やマウスでも書けます）。iPad では、録音しながら書いたメモに、録音の時刻が付きます。</p>
+      </div>
+      <div class="card">
+        <h3>iCloud で端末の間を同期（有料版）</h3>
+        <p>設定の「iCloud 同期」をオンにすると、同じ Apple ID の iPhone・iPad・Mac の間で、文字起こし・議事録・写真を同期します（音声は別のスイッチで選べます）。保存先は、あなた自身の iCloud で、開発者が中身を見ることはできません。はじめはオフです。別の端末で削除した録音は、30日のあいだ「最近削除した録音」から戻せます。</p>
+      </div>
       <div class="card paid">
         <h3><span class="tag-paid">VOIQL 有料版</span><br>4件目からも、無制限に</h3>
-        <p>買い切り（月額の料金なし）で、すべての録音で次のことが無制限にできます。</p>
+        <p>買い切り、または月額で、すべての録音で次のことが無制限にできます。どちらを選んでも、使える機能は同じです。</p>
         <ul class="paid-list">
           <li>文字起こし（話者の聞き分けつき）・再文字起こし</li>
           <li>議事録づくり（対応端末のみ）</li>
@@ -279,6 +308,7 @@
           <li>AIに貼り付ける用の、指示文つきコピー</li>
           <li>文字起こし・議事録の共有・保存（文字・PDF・文書ファイル(.docx)。写真つき）</li>
           <li>写真から読み取った文字のコピー</li>
+          <li>iCloud 同期（iPhone・iPad・Mac の間）</li>
         </ul>
         <p style="margin-top:12px;">無料の3件を使い切ったあとも、録音はそのまま残ります。購入したあとで、その録音を文字起こしできます。同じ録音の再文字起こしや、失敗したときは、無料の残りは減りません。</p>
         <p style="margin-top:12px;">これまでの版で文字起こしした録音は、購入しなくても、ずっとすべての機能を使えます。</p>
@@ -290,9 +320,11 @@
   <section id="privacy">
     <h2>プライバシーの約束</h2>
     <ul class="promise-list">
-      <li><span class="mark">◯</span> 録音・話者の聞き分け・文字起こしは、すべてこの端末の中だけで行います</li>
+      <li><span class="mark">◯</span> 録音・話者の聞き分け・文字起こし・議事録づくりは、すべてお使いの端末の中だけで行います</li>
+      <li><span class="mark">◯</span> 録音や文字起こし・議事録を、外部のAIに送ることはありません（話者の聞き分けや高精度のAIのデータを受け取る通信はありますが、受け取るだけです）</li>
       <li><span class="mark">◯</span> あなたが操作するまで、音声や文字起こしの内容がどこかに送信されることはありません</li>
       <li><span class="mark">◯</span> 写真の枠合わせと文字の読み取りも、この端末の中だけで行い、写真を外部に送ることはありません</li>
+      <li><span class="mark">◯</span> iCloud 同期をオンにした場合だけ、あなた自身の iCloud に保存します。開発者が中身を見ることはできません</li>
       <li><span class="mark">◯</span> アプリ本体には広告や、行動を追跡する仕組みを組み込んでいません</li>
     </ul>
     <p style="margin-top:20px;">
@@ -311,7 +343,7 @@
     <p>録音と再生はずっと無料。文字起こしは3件の録音まで無料でお試しいただけます。</p>
     <div class="dl-wrap">
       <a class="dl-btn" href="https://apps.apple.com/jp/app/id6809317507">App Store で無料ダウンロード</a>
-      <p class="dl-note">4件目からの文字起こしは、有料版（買い切り）です。</p>
+      <p class="dl-note">4件目からの文字起こしは、有料版（買い切り、または月額）です。iPhone・iPad・Mac に対応しています。</p>
     </div>
   </section>
 
