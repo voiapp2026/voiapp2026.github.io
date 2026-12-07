@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6FFC0DYP79"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6FFC0DYP79');
+</script>
+<title>VOIQL: Transcribe &amp; Minutes — 누가 무엇을 말했는지, 내 기기에서</title>
+<meta name="description" content="VOIQL은 2~5명의 대화를 화자별로 텍스트로 변환하고 회의록을 만듭니다. 모든 처리는 iPhone, iPad, Mac 안에서 이루어지며, 녹음과 녹취록은 외부 AI나 개발자에게 전송되지 않습니다.">
+<link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/">
+<link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/">
+<link rel="alternate" hreflang="de" href="https://voiapp2026.github.io/de/">
+<link rel="alternate" hreflang="fr" href="https://voiapp2026.github.io/fr/">
+<link rel="alternate" hreflang="ko" href="https://voiapp2026.github.io/ko/">
+<link rel="alternate" hreflang="zh-Hant" href="https://voiapp2026.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/">
+<link rel="icon" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<style>
+  :root {
+    --bg: #f7f7f8;
+    --surface: #ffffff;
+    --text: #1c1c1e;
+    --text-secondary: #6b6b70;
+    --border: #e6e6e9;
+    --accent: #6b7280;
+    --accent-dark: #3f3f46;
+    --badge-bg: #eef0f2;
+    --badge-text: #52525b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e0e10;
+      --surface: #18181b;
+      --text: #f2f2f3;
+      --text-secondary: #a1a1aa;
+      --border: #2a2a2e;
+      --accent: #a1a1aa;
+      --accent-dark: #d4d4d8;
+      --badge-bg: #232326;
+      --badge-text: #d4d4d8;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e0e10;
+    --surface: #18181b;
+    --text: #f2f2f3;
+    --text-secondary: #a1a1aa;
+    --border: #2a2a2e;
+    --accent: #a1a1aa;
+    --accent-dark: #d4d4d8;
+    --badge-bg: #232326;
+    --badge-text: #d4d4d8;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.75;
+    font-size: 17px;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--accent-dark); }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  nav.links { display: flex; gap: 20px; font-size: 15px; }
+  nav.links a { text-decoration: none; color: var(--text-secondary); }
+
+  .hero { padding: 64px 0 40px; text-align: center; }
+  .hero .icon { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto 24px; }
+  .hero h1 { font-size: 30px; margin: 0 0 12px; letter-spacing: 0.02em; }
+  .hero p.tagline { font-size: 18px; color: var(--text-secondary); max-width: 520px; margin: 0 auto 20px; }
+  .badge {
+    display: inline-block; padding: 6px 16px; border-radius: 999px;
+    background: var(--badge-bg); color: var(--badge-text);
+    font-size: 13px; font-weight: 600; letter-spacing: 0.04em;
+  }
+
+  section { padding: 40px 0; border-top: 1px solid var(--border); }
+  section h2 { font-size: 22px; margin: 0 0 24px; }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+  }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 20px;
+  }
+  .card h3 { font-size: 16px; margin: 0 0 8px; }
+  .card p { font-size: 15px; color: var(--text-secondary); margin: 0; }
+
+  .plan-note {
+    font-size: 15px; color: var(--text-secondary); margin: -8px 0 24px;
+  }
+  .plan-note strong { color: var(--text); font-weight: 600; }
+
+  .tag-paid {
+    display: inline-block; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-dark); color: var(--surface);
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.03em;
+    vertical-align: middle; margin-left: 8px;
+  }
+  .card.paid { border-color: var(--accent-dark); }
+  .card h3 .tag-paid { margin-left: 0; margin-bottom: 6px; display: inline-block; }
+
+  .paid-list { margin: 8px 0 0; padding-left: 1.2em; font-size: 15px; color: var(--text-secondary); }
+  .paid-list li { margin: 2px 0; }
+
+  .promise-list { padding-left: 0; list-style: none; margin: 0; }
+  .promise-list li {
+    display: flex; gap: 12px; padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 15.5px;
+  }
+  .promise-list li:last-child { border-bottom: none; }
+  .promise-list li .mark { color: var(--accent-dark); font-weight: 700; }
+
+  .screens-scroll {
+    display: flex; gap: 16px; overflow-x: auto;
+    padding: 4px 4px 12px; margin: 0 -4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .screens-scroll img {
+    flex: 0 0 auto; width: 200px; border-radius: 22px;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10);
+  }
+  .screens-wide { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 16px; -webkit-overflow-scrolling: touch; }
+  .screens-wide figure { margin: 0; flex: 0 0 auto; width: min(560px, 86vw); scroll-snap-align: start; }
+  .screens-wide img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); display: block; }
+  .screens-wide figcaption { font-size: 13px; color: var(--text-secondary); margin-top: 6px; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .screens-scroll img { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); }
+  }
+  :root[data-theme="dark"] .screens-scroll img { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); }
+
+  footer { padding: 40px 0 64px; }
+  footer p { color: var(--text-secondary); font-size: 14px; }
+  footer a { color: var(--text-secondary); }
+
+  /* App Store button */
+  .dl-wrap { text-align: center; margin-top: 20px; }
+  .dl-btn {
+    display: inline-block; padding: 14px 28px; border-radius: 999px;
+    background: var(--accent-dark); color: var(--surface);
+    font-size: 17px; font-weight: 700; text-decoration: none;
+  }
+  .dl-btn:hover { opacity: 0.9; }
+  .dl-note { font-size: 13.5px; color: var(--text-secondary); margin: 10px 0 0; }
+  .formerly { font-size: 14px; color: var(--text-secondary); margin: 0 0 12px; }
+  .lang-link { font-size: 14px; }
+  .faq h3 { font-size: 16px; margin: 24px 0 6px; }
+  .faq p { margin: 0; color: var(--text-secondary); font-size: 15.5px; }
+  .langs { font-size: 13px; color: var(--text-secondary); text-align: center; margin: 8px 0 0; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap topbar">
+    <div class="brand">
+      <img src="../img/icon-180.png" alt="">
+      VOIQL
+    </div>
+    <nav class="links">
+      <a href="#features">기능</a>
+      <a href="#privacy">개인정보</a>
+      <a href="support.html">지원</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <p class="langs"><a href="../index.html" hreflang="ja" lang="ja">日本語</a> / <a href="../en/index.html" hreflang="en" lang="en">English</a> / <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> / <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a> / <a href="../zh-hant/index.html" hreflang="zh-Hant" lang="zh-Hant">中文（繁體）</a></p>
+
+  <section class="hero" style="border-top:none;">
+    <img class="icon" src="../img/icon-180.png" alt="VOIQL">
+    <p class="formerly">VOIQL: Transcribe &amp; Minutes</p>
+    <h1>누가 무엇을 말했는지, 내 기기에서</h1>
+    <p class="tagline">
+      VOIQL은 2~5명의 대화를 화자별 녹취록과 깔끔한 회의록으로 만들어 줍니다. 녹음, 텍스트 변환, 회의록 작성은 모두 iPhone, iPad, Mac 안에서 이루어집니다. 녹음, 녹취록, 회의록은 외부 AI나 개발자에게 전송되지 않습니다.
+    </p>
+    <div class="dl-wrap">
+      <a class="dl-btn" href="https://apps.apple.com/app/id6809317507">App Store에서 무료로 다운로드</a>
+      <p class="dl-note">iPhone, iPad, Mac(macOS 27 이상)용. 녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3개까지 무료로 사용해 볼 수 있습니다.</p>
+    </div>
+  </section>
+
+  <section id="screenshots" style="border-top:none; padding-top:0;">
+    <div class="screens-scroll">
+      <img src="../img/screens/en/iphone_2_transcript.jpg" alt="화자별 녹취록" loading="lazy">
+      <img src="../img/screens/en/iphone_3_minutes.jpg" alt="회의록" loading="lazy">
+      <img src="../img/screens/en/iphone_4_create_minutes.jpg" alt="회의록 형식과 언어 선택" loading="lazy">
+      <img src="../img/screens/en/iphone_5_recording.jpg" alt="대화 언어와 동의 안내가 있는 녹음 화면" loading="lazy">
+    </div>
+    <div class="screens-wide">
+      <figure><img src="../img/screens/en/ipad_minutes.jpg" alt="목록, 녹취록, 회의록을 나란히 보여 주는 iPad" loading="lazy"><figcaption>iPad: 목록, 녹취록, 회의록을 나란히</figcaption></figure>
+      <figure><img src="../img/screens/en/mac_minutes.jpg" alt="녹취록과 회의록을 보여 주는 Mac" loading="lazy"><figcaption>Mac: 큰 화면에서 읽고 회의록 작성</figcaption></figure>
+      <figure><img src="../img/screens/en/mac_recording.jpg" alt="온라인 회의도 함께 녹음하는 옵션이 있는 Mac 녹음 화면" loading="lazy"><figcaption>Mac: 온라인 회의 참석자의 소리도 함께 녹음</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>기능</h2>
+    <p class="plan-note">
+      녹음, 재생, 오디오 파일의 저장과 공유는 <strong>언제나 무료</strong>입니다. 텍스트 변환은 <strong>녹음 3개까지 무료</strong>로, 화자 이름, 회의록, 복사, 내보내기 등 모든 기능을 원하는 만큼 사용할 수 있습니다. 아주 짧은 녹음은 3개에 포함되지 않습니다. 4번째 녹음부터는 <strong>VOIQL Pro</strong>(일회성 구매 또는 월간)가 필요합니다. 두 가지 모두 같은 기능을 제공합니다.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>화자를 구분</h3>
+        <p>VOIQL은 각자가 말한 내용을 나누어 ‘화자 A’, ‘화자 B’처럼 표시합니다. 화자 이름은 언제든 바꿀 수 있고, 같은 사람으로 밝혀진 두 화자를 하나로 합칠 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h3>누가 얼마나 말했는지</h3>
+        <p>막대 그래프로 사람별 발언 비율을 보여 줍니다.</p>
+      </div>
+      <div class="card">
+        <h3>기기에서 만드는 회의록</h3>
+        <p>안건, 결정 사항, 할 일 등 원하는 항목으로 회의록을 만듭니다. 형식을 고르고 앱에서 결과를 수정할 수 있습니다. 기기 내 AI를 지원하는 기기가 필요합니다.</p>
+      </div>
+      <div class="card">
+        <h3>6개 언어</h3>
+        <p>앱과 텍스트 변환은 한국어, 영어(미국), 독일어, 프랑스어, 중국어(번체), 일본어를 지원합니다. 녹음마다 대화 언어를 고르고, 회의록 언어는 따로 고를 수 있습니다. 예: 영어 대화에서 한국어 회의록.</p>
+      </div>
+      <div class="card">
+        <h3>자료와 화이트보드 사진</h3>
+        <p>카메라나 사진 보관함에서 사진을 추가하세요. VOIQL이 사진을 반듯하게 맞추고 글자를 읽어 회의록에 활용할 수 있습니다. 사진은 기기에서 처리됩니다.</p>
+      </div>
+      <div class="card">
+        <h3>Apple Pencil 손글씨 메모</h3>
+        <p>사진 위에 쓰거나 빈 페이지에 메모를 쓸 수 있습니다(손가락이나 마우스도 가능). iPad에서는 녹음 중에 쓴 메모가 녹음 시각과 연결됩니다.</p>
+      </div>
+      <div class="card">
+        <h3>읽으면서 재생</h3>
+        <p>줄을 탭하면 그 부분부터 재생됩니다. 말하는 단어가 강조 표시됩니다.</p>
+      </div>
+      <div class="card">
+        <h3>사용자 단어</h3>
+        <p>자주 쓰는 이름과 용어를 등록하면 원하는 표기로 변환됩니다.</p>
+      </div>
+      <div class="card">
+        <h3>AI 도구용 복사</h3>
+        <p>회의록 작성 지시문과 함께 녹취록을 복사해, 사용하는 AI 도구에 바로 붙여 넣을 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h3>공유와 저장</h3>
+        <p>녹취록과 회의록을 텍스트, PDF, 문서 파일(사진 포함)로 공유하거나 저장합니다.</p>
+      </div>
+      <div class="card">
+        <h3>iPhone, iPad, Mac</h3>
+        <p>하나의 앱으로 iPhone, iPad, Mac(macOS 27 이상)을 지원합니다. iPad와 Mac에서는 목록, 녹취록, 회의록을 나란히 볼 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h3>Mac에서 온라인 회의 녹음</h3>
+        <p>Mac에서 재생되는 소리(회의 앱의 다른 참석자)와 내 목소리를 하나의 녹음으로 담을 수 있습니다. 처음 사용할 때 macOS가 오디오 녹음 권한을 묻습니다. 소리는 Mac에서만 처리됩니다.</p>
+      </div>
+      <div class="card">
+        <h3>Mac의 고정밀 회의록 AI</h3>
+        <p>Apple 실리콘, 32GB 이상의 메모리, macOS 27 이상인 Mac에서는 Mac에서 작동하는 더 정확한 AI로 회의록을 만들 수 있습니다. 처음에 내려받을 크기(약 15GB)를 보여 주고 동의를 묻습니다. AI 데이터만 내려받으며 녹음, 녹취록, 회의록은 전송되지 않습니다. 설정에서 기본 AI로 돌아가거나 데이터를 삭제할 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h3>iCloud 동기화 (VOIQL Pro)</h3>
+        <p>설정에서 iCloud 동기화를 켜면 같은 Apple 계정의 iPhone, iPad, Mac에서 녹취록, 회의록, 사진을 동기화합니다(오디오는 별도 스위치). 데이터는 내 iCloud에 저장되며 개발자는 볼 수 없습니다. 기본값은 꺼짐입니다. 다른 기기에서 삭제한 녹음은 30일 동안 복원할 수 있습니다.</p>
+      </div>
+      <div class="card paid">
+        <h3><span class="tag-paid">VOIQL Pro</span><br>4번째 녹음부터 무제한</h3>
+        <p>일회성 구매 또는 월간 구독으로 모든 녹음에서 다음 기능을 제한 없이 사용할 수 있습니다. 두 가지 모두 같은 기능을 제공합니다.</p>
+        <ul class="paid-list">
+          <li>화자별 텍스트 변환과 다시 변환</li>
+          <li>회의록(지원 기기)</li>
+          <li>녹취록과 회의록 복사</li>
+          <li>AI 도구용 복사(지시문 포함)</li>
+          <li>녹취록과 회의록 공유·저장(텍스트, PDF, 문서 파일, 사진 포함)</li>
+          <li>사진에서 읽은 글자 복사</li>
+          <li>iCloud 동기화(iPhone, iPad, Mac 사이)</li>
+        </ul>
+        <p style="margin-top:12px;">무료 녹음을 다 쓴 뒤에도 녹음은 앱에 남아 있으며, 구매 후 텍스트로 변환할 수 있습니다. 같은 녹음을 다시 변환하거나 변환에 실패한 경우에는 무료 횟수가 줄지 않습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>개인정보 보호 약속</h2>
+    <ul class="promise-list">
+      <li><span class="mark">◯</span> 녹음, 화자 구분, 텍스트 변환, 회의록 작성은 모두 기기에서 이루어집니다</li>
+      <li><span class="mark">◯</span> 녹음, 녹취록, 회의록은 외부 AI나 개발자에게 전송되지 않습니다. 앱은 언어 데이터와 AI 데이터를 내려받을 때만 인터넷에 연결합니다(내려받기만 함)</li>
+      <li><span class="mark">◯</span> iCloud 동기화를 켠 경우에만 내 iCloud에 저장합니다. 개발자는 볼 수 없습니다</li>
+      <li><span class="mark">◯</span> 사진은 기기에서 처리되며 외부로 전송되지 않습니다</li>
+      <li><span class="mark">◯</span> 앱에는 광고와 추적이 없습니다</li>
+    </ul>
+    <p style="margin-top:20px;">녹음을 시작하기 전에 모든 참석자의 동의를 받아 주세요.</p>
+    <p style="margin-top:12px;">자세한 내용은 <a href="privacy.html">개인정보 처리방침</a>을 참고하세요(이 웹사이트의 분석에 관한 내용도 있습니다).</p>
+  </section>
+
+  <section id="contact">
+    <h2>문의</h2>
+    <p>질문이나 요청은 <a href="support.html">지원</a> 페이지를 보시거나 <a href="mailto:admin@kulql.com">admin@kulql.com</a>으로 보내 주세요(영어 또는 일본어 권장).</p>
+  </section>
+
+  <section id="download" style="text-align:center;">
+    <h2>시작하기</h2>
+    <p>녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3개까지 무료로 사용해 볼 수 있습니다.</p>
+    <div class="dl-wrap">
+      <a class="dl-btn" href="https://apps.apple.com/app/id6809317507">App Store에서 무료로 다운로드</a>
+      <p class="dl-note">4번째 녹음부터는 VOIQL Pro(일회성 구매 또는 월간)가 필요합니다. iPhone, iPad, Mac 지원.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p style="margin-bottom:10px;line-height:1.8;">운영: KULQL<br>앱: <a href="https://mycirqlapp.github.io/">MyCIRQL</a> / VOIQL</p>
+    <p>© 2026 KULQL / <a href="privacy.html">개인정보 처리방침</a> / <a href="support.html">지원</a></p>
+    <p><a href="../index.html" hreflang="ja" lang="ja">日本語</a> / <a href="../en/index.html" hreflang="en" lang="en">English</a> / <a href="../de/index.html" hreflang="de" lang="de">Deutsch</a> / <a href="../fr/index.html" hreflang="fr" lang="fr">Français</a> / <a href="../zh-hant/index.html" hreflang="zh-Hant" lang="zh-Hant">中文（繁體）</a></p>
+  </div>
+</footer>
+</body>
+</html>
