@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6FFC0DYP79"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6FFC0DYP79');
+</script>
+<title>Privacy Policy — VOIQL</title>
+<meta name="description" content="Privacy Policy for VOIQL: Transcribe &amp; Minutes.">
+<link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/privacy.html">
+<link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/privacy.html">
+<link rel="icon" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<style>
+  :root {
+    --bg: #f7f7f8;
+    --surface: #ffffff;
+    --text: #1c1c1e;
+    --text-secondary: #6b6b70;
+    --border: #e6e6e9;
+    --accent-dark: #3f3f46;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e0e10; --surface: #18181b; --text: #f2f2f3;
+      --text-secondary: #a1a1aa; --border: #2a2a2e; --accent-dark: #d4d4d8;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e0e10; --surface: #18181b; --text: #f2f2f3;
+    --text-secondary: #a1a1aa; --border: #2a2a2e; --accent-dark: #d4d4d8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.85; font-size: 16.5px;
+  }
+  .wrap { max-width: 700px; margin: 0 auto; padding: 48px 24px 80px; }
+  a { color: var(--accent-dark); }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  .updated { color: var(--text-secondary); font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 18px; margin-top: 40px; border-top: 1px solid var(--border); padding-top: 24px; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 8px; }
+  .back { display: inline-block; margin-bottom: 24px; font-size: 14px; color: var(--text-secondary); text-decoration: none; }
+  .lang { float: right; font-size: 14px; color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← VOIQL home</a>
+  <a class="lang" href="../privacy.html" hreflang="ja" lang="ja">日本語</a>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 7, 2026<!-- 公開する日に合わせて直す --></p>
+
+  <p>
+    VOIQL: Transcribe &amp; Minutes (formerly "少数会議"; the "App") is a voice recording app for iPhone, iPad, and Mac that records, tells speakers apart, transcribes, and creates minutes on your device.
+    This policy explains what information the App handles and how. If this English version and the Japanese version differ, the Japanese version prevails.
+  </p>
+
+  <h2>1. Information we collect</h2>
+  <p>
+    The App does not send or collect your audio, transcripts, minutes, name, or other personal information to the developer's servers or to any third party.
+    Your recordings and transcripts are stored only on your device (and, only if you turn on iCloud sync, also in your own iCloud, which the developer cannot see).
+  </p>
+
+  <h2>2. Microphone and recording audio on Mac</h2>
+  <p>
+    The App asks for microphone access to record. The microphone is used only while you are recording.
+  </p>
+  <p>
+    On Mac, if you turn on "Also record people in online meetings", the App asks for macOS audio recording permission to record the sound playing on your Mac (such as a meeting app) together with your microphone in one recording.
+    This audio is stored and processed only on your Mac and is never sent out. You can turn this option off on the recording screen; then only the microphone is recorded.
+  </p>
+  <p>
+    Please make sure everyone agrees before recording.
+  </p>
+
+  <h2>3. Camera and photos</h2>
+  <p>
+    The App uses the camera only when you choose to add a photo. From your photo library, it receives only the photos you select.
+    Detecting and straightening photos and reading text from them are done on your device with Apple's built-in features; photos and the text read from them are never sent out.
+    Drawings on photos and handwritten notes (Apple Pencil, finger, or mouse) are also stored on your device.
+    Photos are included in iCloud Backup like other app data, and in iCloud sync if you turn it on (see section 4).
+  </p>
+
+  <h2>4. How audio, transcripts, and minutes are processed and stored</h2>
+  <ul>
+    <li>Transcription uses Apple's on-device speech recognition. Your audio is not sent outside the App or to Apple's servers.</li>
+    <li>Speech recognition data (first time only): the first time you use a conversation language, the App requests Apple's on-device speech recognition data for that language through the system. This needs an internet connection once. Only language data is downloaded; your audio and transcripts are never sent.</li>
+    <li>Telling speakers apart is also done on your device. The first time you use it, the App downloads the speaker separation model (not audio data) from an external server (Hugging Face's servers). This needs an internet connection once; after that it works offline. Your audio and transcripts are never sent in this communication.</li>
+    <li>Minutes and automatic recording titles are created only with AI that runs on your device (Apple's on-device language model, or, on supported Macs, a high-accuracy AI that runs on your Mac). Transcripts and text read from photos are never sent out.</li>
+    <li>High-accuracy AI (Mac only): on a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later, the App shows the download size (about 15 GB) once and asks you. Only if you choose to download does it download publicly available AI data (model weights) from an external server (Hugging Face's servers). Only AI data is downloaded; your recordings, transcripts, and minutes are never sent. You can delete this data and switch back to the standard AI in Settings.</li>
+    <li>iCloud sync (VOIQL Pro feature, off by default): only when you turn on iCloud sync in Settings, the App stores transcripts, minutes, and photos (including handwritten notes) in your own iCloud (your private area in Apple's CloudKit) and syncs them across your iPhone, iPad, and Mac signed in to the same Apple ID. Audio is synced only if you also turn on the separate Sync audio switch. The data is stored in your iCloud; the developer cannot see it, and it does not pass through any developer server. When sync is off, nothing is synced.</li>
+    <li>If iCloud Backup is on in your device settings, the App's data is included in that backup like other apps' data, through Apple's standard backup system.</li>
+    <li>Data stays on your device until you delete it. With iCloud sync on, recordings deleted on another device stay in Recently deleted for 30 days and can be restored.</li>
+  </ul>
+
+  <h2>5. Notifications</h2>
+  <p>
+    The App uses local notifications, for example when a transcription is finished. These do not communicate with outside servers.
+    With iCloud sync on, the App receives silent change notifications through Apple's system to get changes from your other devices. They contain no recording or transcript content and do not pass through any developer server.
+  </p>
+
+  <h2>6. Sharing to other apps</h2>
+  <p>
+    You can share audio files, transcripts, and minutes (text, PDF, document files, with photos) to other apps you choose with the standard share feature. This happens only when you do it.
+    Please check the privacy policy of each app you share to.
+  </p>
+
+  <h2>7. Purchases</h2>
+  <p>
+    Recording, playback, and saving and sharing audio files are free. Transcription is free on 3 recordings; from the 4th recording, "VOIQL Pro" (a one-time purchase or an auto-renewing monthly subscription) is needed.
+    Purchases are made through Apple's in-app purchase system (StoreKit). Payment information is managed by Apple; the App and the developer never receive card numbers or other payment details.
+    You can check or cancel the monthly subscription from the App's Settings or from your Apple subscription settings.
+  </p>
+
+  <h2>8. Ads and tracking (in the App)</h2>
+  <p>
+    The App shows no ads and contains no analytics tools that track your behavior.
+  </p>
+
+  <h2>9. About this website</h2>
+  <p>
+    This website (voiapp2026.github.io), including this page, uses Google Analytics (GA4) to understand visits (pages viewed, number of visits, approximate region, device and browser type, and so on). This information is sent from your device to Google.
+    It is used to improve the site and does not collect information that identifies you, such as your name or email address. This is separate from the App, which contains no analytics tools.
+  </p>
+  <p>
+    To opt out, you can install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.
+    See also <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+  </p>
+
+  <h2>10. Children's privacy</h2>
+  <p>
+    The App is not directed at any specific age group and does not knowingly collect personal information from children under 13.
+  </p>
+
+  <h2>11. Changes to this policy</h2>
+  <p>
+    This policy may change due to changes in law or new features. We will update the "Last updated" date on this page for important changes.
+  </p>
+
+  <h2>12. Contact</h2>
+  <p>
+    For questions about this policy, email <a href="mailto:admin@kulql.com">admin@kulql.com</a>.
+  </p>
+</div>
+</body>
+</html>

@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6FFC0DYP79"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6FFC0DYP79');
+</script>
+<title>VOIQL: Transcribe &amp; Minutes — who said what, on your device</title>
+<meta name="description" content="VOIQL transcribes conversations of 2 to 5 people by speaker and creates meeting minutes, all on your iPhone, iPad, or Mac. Your recordings and transcripts are never sent to outside AI or to the developer. Recording is free; try transcription free on 3 recordings.">
+<link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/">
+<link rel="icon" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<style>
+  :root {
+    --bg: #f7f7f8;
+    --surface: #ffffff;
+    --text: #1c1c1e;
+    --text-secondary: #6b6b70;
+    --border: #e6e6e9;
+    --accent: #6b7280;
+    --accent-dark: #3f3f46;
+    --badge-bg: #eef0f2;
+    --badge-text: #52525b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e0e10;
+      --surface: #18181b;
+      --text: #f2f2f3;
+      --text-secondary: #a1a1aa;
+      --border: #2a2a2e;
+      --accent: #a1a1aa;
+      --accent-dark: #d4d4d8;
+      --badge-bg: #232326;
+      --badge-text: #d4d4d8;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e0e10;
+    --surface: #18181b;
+    --text: #f2f2f3;
+    --text-secondary: #a1a1aa;
+    --border: #2a2a2e;
+    --accent: #a1a1aa;
+    --accent-dark: #d4d4d8;
+    --badge-bg: #232326;
+    --badge-text: #d4d4d8;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", "Yu Gothic", sans-serif;
+    line-height: 1.75;
+    font-size: 17px;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--accent-dark); }
+
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; }
+  nav.links { display: flex; gap: 20px; font-size: 15px; }
+  nav.links a { text-decoration: none; color: var(--text-secondary); }
+
+  .hero { padding: 64px 0 40px; text-align: center; }
+  .hero .icon { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto 24px; }
+  .hero h1 { font-size: 30px; margin: 0 0 12px; letter-spacing: 0.02em; }
+  .hero p.tagline { font-size: 18px; color: var(--text-secondary); max-width: 520px; margin: 0 auto 20px; }
+  .badge {
+    display: inline-block; padding: 6px 16px; border-radius: 999px;
+    background: var(--badge-bg); color: var(--badge-text);
+    font-size: 13px; font-weight: 600; letter-spacing: 0.04em;
+  }
+
+  section { padding: 40px 0; border-top: 1px solid var(--border); }
+  section h2 { font-size: 22px; margin: 0 0 24px; }
+
+  .grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+  }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 20px;
+  }
+  .card h3 { font-size: 16px; margin: 0 0 8px; }
+  .card p { font-size: 15px; color: var(--text-secondary); margin: 0; }
+
+  .plan-note {
+    font-size: 15px; color: var(--text-secondary); margin: -8px 0 24px;
+  }
+  .plan-note strong { color: var(--text); font-weight: 600; }
+
+  .tag-paid {
+    display: inline-block; padding: 3px 10px; border-radius: 999px;
+    background: var(--accent-dark); color: var(--surface);
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.03em;
+    vertical-align: middle; margin-left: 8px;
+  }
+  .card.paid { border-color: var(--accent-dark); }
+  .card h3 .tag-paid { margin-left: 0; margin-bottom: 6px; display: inline-block; }
+
+  .paid-list { margin: 8px 0 0; padding-left: 1.2em; font-size: 15px; color: var(--text-secondary); }
+  .paid-list li { margin: 2px 0; }
+
+  .promise-list { padding-left: 0; list-style: none; margin: 0; }
+  .promise-list li {
+    display: flex; gap: 12px; padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 15.5px;
+  }
+  .promise-list li:last-child { border-bottom: none; }
+  .promise-list li .mark { color: var(--accent-dark); font-weight: 700; }
+
+  .screens-scroll {
+    display: flex; gap: 16px; overflow-x: auto;
+    padding: 4px 4px 12px; margin: 0 -4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .screens-scroll img {
+    flex: 0 0 auto; width: 200px; border-radius: 22px;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10);
+  }
+  .screens-wide { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 16px; -webkit-overflow-scrolling: touch; }
+  .screens-wide figure { margin: 0; flex: 0 0 auto; width: min(560px, 86vw); scroll-snap-align: start; }
+  .screens-wide img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); display: block; }
+  .screens-wide figcaption { font-size: 13px; color: var(--text-secondary); margin-top: 6px; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .screens-scroll img { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); }
+  }
+  :root[data-theme="dark"] .screens-scroll img { box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4); }
+
+  footer { padding: 40px 0 64px; }
+  footer p { color: var(--text-secondary); font-size: 14px; }
+  footer a { color: var(--text-secondary); }
+
+  /* App Store ボタン */
+  .dl-wrap { text-align: center; margin-top: 20px; }
+  .dl-btn {
+    display: inline-block; padding: 14px 28px; border-radius: 999px;
+    background: var(--accent-dark); color: var(--surface);
+    font-size: 17px; font-weight: 700; text-decoration: none;
+  }
+  .dl-btn:hover { opacity: 0.9; }
+  .dl-note { font-size: 13.5px; color: var(--text-secondary); margin: 10px 0 0; }
+  .formerly { font-size: 14px; color: var(--text-secondary); margin: 0 0 12px; }
+  .lang-link { font-size: 14px; }
+  .faq h3 { font-size: 16px; margin: 24px 0 6px; }
+  .faq p { margin: 0; color: var(--text-secondary); font-size: 15.5px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap topbar">
+    <div class="brand">
+      <img src="../img/icon-180.png" alt="">
+      VOIQL
+    </div>
+    <nav class="links">
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="support.html">Support</a>
+      <a class="lang-link" href="../index.html" hreflang="ja" lang="ja">日本語</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="hero" style="border-top:none;">
+    <img class="icon" src="../img/icon-180.png" alt="VOIQL icon">
+    <p class="formerly">VOIQL: Transcribe &amp; Minutes</p>
+    <h1>Who said what, on your device</h1>
+    <p class="tagline">
+      VOIQL turns conversations of 2 to 5 people into transcripts by speaker and clear meeting minutes.
+      Recording, transcription, and minutes all happen on your iPhone, iPad, or Mac. Your recordings, transcripts, and minutes are never sent to outside AI or to the developer.
+    </p>
+    <div class="dl-wrap">
+      <a class="dl-btn" href="https://apps.apple.com/us/app/id6809317507">Download free on the App Store</a>
+      <p class="dl-note">For iPhone, iPad, and Mac (macOS 27 or later). Recording and playback are always free. Try transcription free on 3 recordings.</p>
+    </div>
+  </section>
+
+  <section id="screenshots" style="border-top:none; padding-top:0;">
+    <div class="screens-scroll">
+      <img src="../img/screens/en/iphone_2_transcript.jpg" alt="Transcript by speaker" loading="lazy">
+      <img src="../img/screens/en/iphone_3_minutes.jpg" alt="Meeting minutes" loading="lazy">
+      <img src="../img/screens/en/iphone_4_create_minutes.jpg" alt="Choosing the minutes format and language" loading="lazy">
+      <img src="../img/screens/en/iphone_5_recording.jpg" alt="Recording screen with the conversation language and the consent reminder" loading="lazy">
+    </div>
+    <div class="screens-wide">
+      <figure><img src="../img/screens/en/ipad_minutes.jpg" alt="iPad showing the list, transcript, and minutes side by side" loading="lazy"><figcaption>iPad: list, transcript, and minutes side by side</figcaption></figure>
+      <figure><img src="../img/screens/en/mac_minutes.jpg" alt="Mac showing the transcript and minutes" loading="lazy"><figcaption>Mac: read and create minutes on a large screen</figcaption></figure>
+      <figure><img src="../img/screens/en/mac_recording.jpg" alt="Mac recording screen with the option to also record people in online meetings" loading="lazy"><figcaption>Mac: also record people in online meetings</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Features</h2>
+    <p class="plan-note">
+      Recording, playback, and saving and sharing audio files are <strong>always free</strong>.
+      Try transcription <strong>free on 3 recordings</strong>, with every feature: speaker names, minutes, copy, and export, as many times as you like. Very short recordings (fewer than 8 words in English, or 15 characters in Japanese) do not count toward the 3.
+      From the 4th recording, transcription needs <strong>VOIQL Pro</strong> (one-time purchase or monthly). Both include the same features.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>Tells speakers apart</h3>
+        <p>VOIQL separates what each person said and labels them, such as "Speaker A" and "Speaker B". You can rename speakers at any time, and merge two labels that turn out to be the same person.</p>
+      </div>
+      <div class="card">
+        <h3>See who spoke how much</h3>
+        <p>A simple bar shows each person's share of the conversation.</p>
+      </div>
+      <div class="card">
+        <h3>Meeting minutes, on your device</h3>
+        <p>Create minutes with the sections you choose, such as agenda, decisions, and action items. Choose a format like Regular meeting, One-on-one, Interview, or Simple, and edit the result in the app. Requires a device that supports on-device AI.</p>
+      </div>
+      <div class="card">
+        <h3>English and Japanese</h3>
+        <p>Transcribe conversations in English (US) or Japanese. Choose the language of the minutes separately, for example English minutes from a Japanese conversation.</p>
+      </div>
+      <div class="card">
+        <h3>Photos of documents and whiteboards</h3>
+        <p>Add photos with the camera or from your library. VOIQL straightens them and reads the text, which can be used for the minutes. Photos are processed on your device.</p>
+      </div>
+      <div class="card">
+        <h3>Handwritten notes with Apple Pencil</h3>
+        <p>Draw on meeting photos or write notes on a blank page (finger or mouse works too). On iPad, notes written during a recording are linked to the recording time.</p>
+      </div>
+      <div class="card">
+        <h3>Play back while you read</h3>
+        <p>Tap a line to play from that point. The word being spoken is highlighted.</p>
+      </div>
+      <div class="card">
+        <h3>Custom words</h3>
+        <p>Register names and terms you use often so they are transcribed the way you want.</p>
+      </div>
+      <div class="card">
+        <h3>Copy for AI tools</h3>
+        <p>Copy the transcript with instructions for creating minutes, ready to paste into the AI tool you use.</p>
+      </div>
+      <div class="card">
+        <h3>Share and save</h3>
+        <p>Share or save transcripts and minutes as text, PDF, or document files, with photos.</p>
+      </div>
+      <div class="card">
+        <h3>iPhone, iPad, and Mac</h3>
+        <p>One app for iPhone, iPad, and Mac (macOS 27 or later). On iPad and Mac, view the list, transcript, and minutes side by side.</p>
+      </div>
+      <div class="card">
+        <h3>Record online meetings on Mac</h3>
+        <p>On Mac, record the sound playing on your Mac (the other people in a meeting app) together with your own voice in one recording. macOS asks for audio recording permission the first time. The sound is processed only on your Mac.</p>
+      </div>
+      <div class="card">
+        <h3>High-accuracy minutes AI on Mac</h3>
+        <p>On a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later, you can use a higher-accuracy AI for minutes that runs on your Mac. The first time, VOIQL shows the download size (about 15 GB) and asks you. The AI data is downloaded only if you choose to. Only AI data is downloaded; your recordings, transcripts, and minutes are never sent. You can switch back to the standard AI or delete the data in Settings.</p>
+      </div>
+      <div class="card">
+        <h3>iCloud sync (VOIQL Pro)</h3>
+        <p>Turn on iCloud sync in Settings to sync transcripts, minutes, and photos across your iPhone, iPad, and Mac signed in to the same Apple ID (Sync audio is a separate switch). Data is stored in your own iCloud; the developer cannot see it. Off by default. Recordings deleted on another device can be restored from Recently deleted for 30 days.</p>
+      </div>
+      <div class="card paid">
+        <h3><span class="tag-paid">VOIQL Pro</span><br>Unlimited, from the 4th recording</h3>
+        <p>With a one-time purchase or a monthly subscription, you can do all of this on every recording, without limits. Both include the same features.</p>
+        <ul class="paid-list">
+          <li>Transcripts by speaker, and transcribing again</li>
+          <li>Meeting minutes (on supported devices)</li>
+          <li>Copy transcripts and minutes</li>
+          <li>Copy for AI tools, with instructions</li>
+          <li>Share and save transcripts and minutes (text, PDF, document files, with photos)</li>
+          <li>Copy text read from photos</li>
+          <li>iCloud sync (across iPhone, iPad, and Mac)</li>
+        </ul>
+        <p style="margin-top:12px;">After the free recordings are used, your recordings stay in the app, and you can transcribe them after purchasing. Transcribing the same recording again, or a failed transcription, does not use a free recording.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <h2>Our privacy promise</h2>
+    <ul class="promise-list">
+      <li><span class="mark">◯</span> Recording, telling speakers apart, transcription, and minutes all happen on your device</li>
+      <li><span class="mark">◯</span> Your recordings, transcripts, and minutes are never sent to outside AI or to the developer. The app only goes online to download language and AI data (download only)</li>
+      <li><span class="mark">◯</span> Only when you turn on iCloud sync, your data is stored in your own iCloud. The developer cannot see it</li>
+      <li><span class="mark">◯</span> Photos are processed on your device and never sent out</li>
+      <li><span class="mark">◯</span> No ads and no tracking in the app</li>
+    </ul>
+    <p style="margin-top:20px;">Please make sure everyone agrees before recording.</p>
+    <p style="margin-top:12px;">See the <a href="privacy.html">Privacy Policy</a> for details (it also covers analytics on this website).</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>For questions and requests, see <a href="support.html">Support</a> or email us at <a href="mailto:admin@kulql.com">admin@kulql.com</a>.</p>
+  </section>
+
+  <section id="download" style="text-align:center;">
+    <h2>Get started</h2>
+    <p>Recording and playback are always free. Try transcription free on 3 recordings.</p>
+    <div class="dl-wrap">
+      <a class="dl-btn" href="https://apps.apple.com/us/app/id6809317507">Download free on the App Store</a>
+      <p class="dl-note">From the 4th recording, transcription needs VOIQL Pro (one-time purchase or monthly). For iPhone, iPad, and Mac.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p style="margin-bottom:10px;line-height:1.8;">Operated by KULQL<br>Apps: <a href="https://mycirqlapp.github.io/">MyCIRQL</a> / VOIQL</p>
+    <p>© 2026 KULQL / <a href="privacy.html">Privacy Policy</a> / <a href="support.html">Support</a> / <a href="../index.html" hreflang="ja" lang="ja">日本語</a></p>
+  </div>
+</footer>
+</body>
+</html>
