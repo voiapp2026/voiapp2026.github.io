@@ -182,4 +182,50 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiapp2026.github.io/zh-hant/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/support.html"/>
   </url>
+  <url>
+    <loc>https://voiapp2026.github.io/guide/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://voiapp2026.github.io/en/guide/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://voiapp2026.github.io/guide/confidential-meeting-on-device.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/confidential-meeting-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html"/>
+  </url>
+  <url>
+    <loc>https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/confidential-meeting-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html"/>
+  </url>
+  <url>
+    <loc>https://voiapp2026.github.io/guide/mac-online-meeting-recording.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/mac-online-meeting-recording.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html"/>
+  </url>
+  <url>
+    <loc>https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/mac-online-meeting-recording.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html"/>
+  </url>
+  <url>
+    <loc>https://voiapp2026.github.io/guide/small-meeting-speaker-tips.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
 </urlset>

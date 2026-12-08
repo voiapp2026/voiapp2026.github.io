@@ -26,6 +26,13 @@
 - [Privacy Policy (English)](https://voiapp2026.github.io/en/privacy.html)
 - [Privacy Policy (Japanese, the governing version)](https://voiapp2026.github.io/privacy.html)
 
+## Guides
+
+- [Guides (English)](https://voiapp2026.github.io/en/guide/)
+- [How to Transcribe Confidential Meetings On-Device, Without Cloud AI (iPhone & Mac)](https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html)
+- [How to Record and Transcribe Online Meetings on Mac Without a Meeting Bot](https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html)
+- [Guides (Japanese)](https://voiapp2026.github.io/guide/)
+
 ## App Store
 
 - [VOIQL on the App Store](https://apps.apple.com/app/id6809317507)
