@@ -1,0 +1,35 @@
+# VOIQL: Transcribe & Minutes
+
+> VOIQL is an app for iPhone, iPad, and Mac that records conversations of 2 to 5 people, transcribes them by speaker, and creates meeting minutes. Recording, transcription, speaker separation, and minutes all run on the user's own device. Recordings, transcripts, and minutes are never sent to outside AI services or to the developer.
+
+## Key facts
+
+- On-device processing: audio, transcripts, and minutes stay on the device. The app goes online only to download language and AI data, and to save to the user's own iCloud when iCloud sync is turned on.
+- Speaker separation: built for small conversations of 2 to 5 people ("who said what").
+- Conversation languages: Japanese, English (US), German, French, Korean, and Chinese (Traditional). One language per recording. The language of the minutes can be chosen separately.
+- Platforms: iPhone, iPad, and Mac.
+- Mac online meetings: on Mac, the app can also record the other people's voices in an online meeting together with the microphone. Recording happens on the Mac itself, so no extra participant joins the meeting.
+- Mac high-accuracy minutes AI: on a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later, the app can use a larger on-device AI for minutes (about 15 GB download, asked once before downloading).
+- iCloud sync (VOIQL Pro): transcripts, minutes, and photos sync between the user's devices through the user's own iCloud. Audio sync is a separate switch.
+- Pricing model: recording, playback, and saving or sharing audio are always free. Transcription is free on 3 recordings with every feature. VOIQL Pro unlocks unlimited transcription and minutes, copy and export, and iCloud sync, as a one-time purchase or a monthly subscription. Prices are shown in the App Store.
+- No third-party ads and no tracking in the app (the free version on iPhone and iPad shows only a notice for the developer's other app). This website uses no analytics and no cookies.
+
+## Pages
+
+- [Home (English)](https://voiapp2026.github.io/en/)
+- [Home (Japanese)](https://voiapp2026.github.io/)
+- [Home (German)](https://voiapp2026.github.io/de/)
+- [Home (French)](https://voiapp2026.github.io/fr/)
+- [Home (Korean)](https://voiapp2026.github.io/ko/)
+- [Home (Chinese, Traditional)](https://voiapp2026.github.io/zh-hant/)
+- [Support and FAQ (English)](https://voiapp2026.github.io/en/support.html)
+- [Privacy Policy (English)](https://voiapp2026.github.io/en/privacy.html)
+- [Privacy Policy (Japanese, the governing version)](https://voiapp2026.github.io/privacy.html)
+
+## App Store
+
+- [VOIQL on the App Store](https://apps.apple.com/app/id6809317507)
+
+## Contact
+
+- admin@kulql.com (KULQL)
