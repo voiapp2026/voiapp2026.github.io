@@ -32,6 +32,10 @@
 - [How to Transcribe Confidential Meetings On-Device, Without Cloud AI (iPhone & Mac)](https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html)
 - [How to Record and Transcribe Online Meetings on Mac Without a Meeting Bot](https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html)
 - [Guides (Japanese)](https://voiapp2026.github.io/guide/)
+- [Guides (German)](https://voiapp2026.github.io/de/guide/)
+- [Guides (French)](https://voiapp2026.github.io/fr/guide/)
+- [Guides (Korean)](https://voiapp2026.github.io/ko/guide/)
+- [Guides (Chinese, Traditional)](https://voiapp2026.github.io/zh-hant/guide/)
 
 ## App Store
 

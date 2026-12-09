@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기밀 회의를 클라우드 AI 없이 기기 안에서 텍스트로 변환하는 방법 (iPhone·Mac) | VOIQL</title>
+<meta name="description" content="기밀 회의를 iPhone, iPad, Mac 안에서만 녹음하고 텍스트로 변환해 회의록까지 만드는 방법과, 텍스트 변환 도구를 쓰기 전에 확인할 점을 안내합니다.">
+<link rel="canonical" href="https://voiapp2026.github.io/ko/guide/transcribe-confidential-meetings-on-device.html">
+<link rel="alternate" hreflang="ja" href="https://voiapp2026.github.io/guide/confidential-meeting-on-device.html">
+<link rel="alternate" hreflang="en" href="https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html">
+<link rel="alternate" hreflang="de" href="https://voiapp2026.github.io/de/guide/transcribe-confidential-meetings-on-device.html">
+<link rel="alternate" hreflang="fr" href="https://voiapp2026.github.io/fr/guide/transcribe-confidential-meetings-on-device.html">
+<link rel="alternate" hreflang="ko" href="https://voiapp2026.github.io/ko/guide/transcribe-confidential-meetings-on-device.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://voiapp2026.github.io/zh-hant/guide/transcribe-confidential-meetings-on-device.html">
+<link rel="alternate" hreflang="x-default" href="https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VOIQL">
+<meta property="og:title" content="기밀 회의를 클라우드 AI 없이 기기 안에서 텍스트로 변환하는 방법 (iPhone·Mac) | VOIQL">
+<meta property="og:description" content="기밀 회의를 iPhone, iPad, Mac 안에서만 녹음하고 텍스트로 변환해 회의록까지 만드는 방법과, 텍스트 변환 도구를 쓰기 전에 확인할 점을 안내합니다.">
+<meta property="og:url" content="https://voiapp2026.github.io/ko/guide/transcribe-confidential-meetings-on-device.html">
+<meta property="og:image" content="https://voiapp2026.github.io/img/icon-1024.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "기밀 회의를 클라우드 AI 없이 기기 안에서 텍스트로 변환하는 방법 (iPhone·Mac)",
+ "description": "기밀 회의를 iPhone, iPad, Mac 안에서만 녹음하고 텍스트로 변환해 회의록까지 만드는 방법과, 텍스트 변환 도구를 쓰기 전에 확인할 점을 안내합니다.",
+ "inLanguage": "ko",
+ "datePublished": "2026-12-09",
+ "dateModified": "2026-12-09",
+ "author": {
+  "@type": "Organization",
+  "name": "KULQL"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "KULQL"
+ },
+ "mainEntityOfPage": "https://voiapp2026.github.io/ko/guide/transcribe-confidential-meetings-on-device.html",
+ "image": "https://voiapp2026.github.io/img/icon-1024.png",
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "VOIQL",
+  "operatingSystem": "iOS, iPadOS, macOS",
+  "applicationCategory": "BusinessApplication",
+  "url": "https://voiapp2026.github.io/ko/"
+ }
+}
+</script>
+<style>
+  :root { --bg:#f7f7f8; --surface:#ffffff; --text:#1c1c1e; --text-secondary:#6b6b70; --border:#e6e6e9; --accent-dark:#3f3f46; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e0e10; --surface:#18181b; --text:#f2f2f3; --text-secondary:#a1a1aa; --border:#2a2a2e; --accent-dark:#d4d4d8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; line-height:1.85; font-size:16.5px; overflow-wrap:anywhere; }
+  .wrap { max-width:700px; margin:0 auto; padding:40px 20px 80px; }
+  a { color:var(--accent-dark); }
+  h1 { font-size:25px; line-height:1.5; margin:8px 0 4px; }
+  .updated { color:var(--text-secondary); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:19px; margin-top:40px; border-top:1px solid var(--border); padding-top:24px; }
+  h3 { font-size:16.5px; margin:24px 0 4px; }
+  ul, ol { padding-left:1.3em; } li { margin-bottom:8px; }
+  .top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:14px; color:var(--text-secondary); }
+  .top a { color:var(--text-secondary); text-decoration:none; }
+  .lead { font-size:17px; }
+  .note { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 18px; font-size:15px; }
+  .cta { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; margin-top:40px; }
+  .btn { display:inline-block; background:var(--accent-dark); color:var(--bg); text-decoration:none; border-radius:10px; padding:10px 18px; font-weight:600; margin:6px 0; }
+  .list li { margin-bottom:14px; }
+  footer { border-top:1px solid var(--border); color:var(--text-secondary); font-size:14px; }
+  footer .wrap { padding-top:24px; padding-bottom:40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="/ko/">← VOIQL 홈</a><span><a href="/ko/guide/">가이드</a></span></div>
+  <h1>기밀 회의를 클라우드 AI 없이 기기 안에서 텍스트로 변환하는 방법 (iPhone·Mac)</h1>
+  <p class="updated">2026년 12월 9일 게시 / VOIQL: 녹취록과 회의록</p>
+  <p class="lead">기기 밖으로 나가면 안 되는 회의가 있습니다. 기밀 프로젝트 검토, 인사 면담, 비밀유지 계약이 있는 고객 미팅 등입니다. 이 가이드는 이런 회의를 iPhone, iPad, Mac 안에서만 녹음하고 텍스트로 변환해 회의록으로 만드는 방법과, 시작하기 전에 확인할 점을 안내합니다. 별도의 장비는 필요 없습니다.</p>
+
+  <h2>텍스트 변환 도구에 꼭 물어볼 세 가지</h2>
+  <ol>
+    <li><strong>음성은 어디에서 텍스트로 바뀌나요?</strong> 음성을 서버에 올리는 도구도 있고, 기기 안에서 변환하는 도구도 있습니다.</li>
+    <li><strong>요약은 어디에서 만들어지나요?</strong> 텍스트 변환은 기기 안에서 하더라도, 요약을 위해 텍스트를 온라인 AI로 보내는 도구가 있습니다.</li>
+    <li><strong>데이터는 어디에 저장되거나 동기화되나요?</strong> 어떤 클라우드를 쓰는지, 누가 관리하는지 확인하세요.</li>
+  </ol>
+
+  <h2>VOIQL에서는 이렇게 동작합니다</h2>
+  <p>VOIQL은 녹음, 화자 구분, 텍스트 변환, 회의록 작성을 모두 기기 안에서 처리합니다. 녹음, 녹취록, 회의록은 외부 AI나 개발자에게 전송되지 않습니다.</p>
+  <ol>
+    <li><strong>동의를 받은 뒤 녹음하세요.</strong> 녹음을 시작하기 전에 모든 참석자의 동의를 받으세요.</li>
+    <li><strong>대화 언어를 고르고 텍스트로 변환하세요.</strong> 한국어, 영어(미국), 독일어, 프랑스어, 중국어(번체), 일본어 중에서 고를 수 있습니다. 녹취록에는 “화자 A”, “화자 B”처럼 화자가 표시되며, 이름을 바꿀 수 있습니다.</li>
+    <li><strong>회의록을 만드세요.</strong> 안건, 결정 사항, 할 일 같은 항목을 고르면 기기 안의 AI가 회의록을 작성하고, 앱에서 바로 고칠 수 있습니다. 회의록 언어는 대화 언어와 따로 고를 수 있습니다.</li>
+    <li><strong>공유는 원하는 것만.</strong> 텍스트, PDF, 문서 파일은 직접 공유하거나 저장할 때만 밖으로 나갑니다.</li>
+  </ol>
+
+  <h2>앱이 인터넷에 연결되는 경우</h2>
+  <ul>
+    <li><strong>처음 사용할 때:</strong> 대화 언어의 음성 인식 데이터와 화자 구분 모델을 내려받습니다. 내려받기만 하며, 음성은 보내지 않습니다.</li>
+    <li><strong>Mac의 더 정확한 회의록 AI:</strong> 지원되는 Mac에서는 내려받을 크기(약 15GB)를 보여 주고, 내려받기 전에 동의를 묻습니다.</li>
+    <li><strong>iCloud 동기화 (VOIQL Pro):</strong> 직접 켠 경우에만, 같은 Apple 계정의 기기끼리 내 iCloud를 통해 동기화됩니다. 기본값은 꺼짐입니다.</li>
+  </ul>
+  <p>자세한 내용은 <a href="/ko/privacy.html">개인정보 처리방침</a>을 확인하세요.</p>
+
+  <h2>믿고 쓰기 전에</h2>
+  <ul>
+    <li>회의록을 만들려면 기기 안 AI를 지원하는 기기가 필요합니다. 텍스트 변환은 그 밖의 기기에서도 사용할 수 있습니다.</li>
+    <li>회의 녹음에 관한 소속 조직의 규칙을 확인하세요.</li>
+    <li>방의 환경이나 말하는 방식에 따라 녹취록과 화자 표시가 틀릴 수 있습니다. 줄을 탭하면 그 부분을 다시 들을 수 있으니, 중요한 내용은 직접 확인하세요.</li>
+  </ul>
+<div class="cta">
+  <p><strong>VOIQL: 녹취록과 회의록</strong>은 2~5명의 대화를 iPhone, iPad, Mac에서 화자별 녹취록과 회의록으로 만들어 줍니다. 녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3건까지 무료로 사용해 볼 수 있습니다. 4번째 녹음부터는 VOIQL Pro(일회성 구매 또는 월간)가 필요합니다. 가격은 App Store에서 확인할 수 있습니다.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6809317507">App Store에서 보기</a>
+  <p style="font-size:14px;margin-bottom:0">자세한 내용은 <a href="/ko/">VOIQL 홈</a>, <a href="/ko/support.html">지원</a>, <a href="/ko/privacy.html">개인정보 처리방침</a>에서 확인하세요.</p>
+</div>
+</div>
+<footer><div class="wrap"><p>운영: KULQL / <a href="/ko/">VOIQL 홈</a> / <a href="/ko/guide/">가이드</a> / <a href="/ko/privacy.html">개인정보 처리방침</a> / <a href="/ko/support.html">지원</a></p><p>문의: <a href="mailto:admin@kulql.com">admin@kulql.com</a></p><p><a href="/guide/confidential-meeting-on-device.html" hreflang="ja" lang="ja">日本語</a> / <a href="/en/guide/transcribe-confidential-meetings-on-device.html" hreflang="en" lang="en">English</a> / <a href="/de/guide/transcribe-confidential-meetings-on-device.html" hreflang="de" lang="de">Deutsch</a> / <a href="/fr/guide/transcribe-confidential-meetings-on-device.html" hreflang="fr" lang="fr">Français</a> / <a href="/zh-hant/guide/transcribe-confidential-meetings-on-device.html" hreflang="zh-Hant" lang="zh-Hant">中文（繁體）</a></p></div></footer>
+</body>
+</html>
