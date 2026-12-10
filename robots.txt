@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /notes/
 
-Sitemap: https://voiapp2026.github.io/sitemap.xml
+Sitemap: https://voiql.kulql.com/sitemap.xml

@@ -12,30 +12,30 @@
 - Mac high-accuracy minutes AI: on a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later, the app can use a larger on-device AI for minutes (about 15 GB download, asked once before downloading).
 - iCloud sync (VOIQL Pro): transcripts, minutes, and photos sync between the user's devices through the user's own iCloud. Audio sync is a separate switch.
 - Pricing model: recording, playback, and saving or sharing audio are always free. Transcription is free on 3 recordings with every feature. VOIQL Pro unlocks unlimited transcription and minutes, copy and export, and iCloud sync, as a one-time purchase or a monthly subscription. Prices are shown in the App Store.
-- No third-party ads and no tracking in the app (the free version on iPhone and iPad shows only a notice for the developer's other app). This website uses no analytics and no cookies.
+- No third-party ads and no tracking in the app (the free version on iPhone and iPad shows only a notice for the developer's other app). This website uses Google Analytics (GA4) only after a visitor accepts the cookie notice; before consent, no analytics script is loaded and no cookies are set. The App itself has no analytics.
 
 ## Pages
 
-- [Home (English)](https://voiapp2026.github.io/en/)
-- [Home (Japanese)](https://voiapp2026.github.io/)
-- [Home (German)](https://voiapp2026.github.io/de/)
-- [Home (French)](https://voiapp2026.github.io/fr/)
-- [Home (Korean)](https://voiapp2026.github.io/ko/)
-- [Home (Chinese, Traditional)](https://voiapp2026.github.io/zh-hant/)
-- [Support and FAQ (English)](https://voiapp2026.github.io/en/support.html)
-- [Privacy Policy (English)](https://voiapp2026.github.io/en/privacy.html)
-- [Privacy Policy (Japanese, the governing version)](https://voiapp2026.github.io/privacy.html)
+- [Home (English)](https://voiql.kulql.com/en/)
+- [Home (Japanese)](https://voiql.kulql.com/)
+- [Home (German)](https://voiql.kulql.com/de/)
+- [Home (French)](https://voiql.kulql.com/fr/)
+- [Home (Korean)](https://voiql.kulql.com/ko/)
+- [Home (Chinese, Traditional)](https://voiql.kulql.com/zh-hant/)
+- [Support and FAQ (English)](https://voiql.kulql.com/en/support.html)
+- [Privacy Policy (English)](https://voiql.kulql.com/en/privacy.html)
+- [Privacy Policy (Japanese, the governing version)](https://voiql.kulql.com/privacy.html)
 
 ## Guides
 
-- [Guides (English)](https://voiapp2026.github.io/en/guide/)
-- [How to Transcribe Confidential Meetings On-Device, Without Cloud AI (iPhone & Mac)](https://voiapp2026.github.io/en/guide/transcribe-confidential-meetings-on-device.html)
-- [How to Record and Transcribe Online Meetings on Mac Without a Meeting Bot](https://voiapp2026.github.io/en/guide/record-online-meetings-on-mac.html)
-- [Guides (Japanese)](https://voiapp2026.github.io/guide/)
-- [Guides (German)](https://voiapp2026.github.io/de/guide/)
-- [Guides (French)](https://voiapp2026.github.io/fr/guide/)
-- [Guides (Korean)](https://voiapp2026.github.io/ko/guide/)
-- [Guides (Chinese, Traditional)](https://voiapp2026.github.io/zh-hant/guide/)
+- [Guides (English)](https://voiql.kulql.com/en/guide/)
+- [How to Transcribe Confidential Meetings On-Device, Without Cloud AI (iPhone & Mac)](https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html)
+- [How to Record and Transcribe Online Meetings on Mac Without a Meeting Bot](https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html)
+- [Guides (Japanese)](https://voiql.kulql.com/guide/)
+- [Guides (German)](https://voiql.kulql.com/de/guide/)
+- [Guides (French)](https://voiql.kulql.com/fr/guide/)
+- [Guides (Korean)](https://voiql.kulql.com/ko/guide/)
+- [Guides (Chinese, Traditional)](https://voiql.kulql.com/zh-hant/guide/)
 
 ## App Store
 
