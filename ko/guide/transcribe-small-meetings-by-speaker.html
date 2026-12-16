@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google アナリティクス（GA4）は、Cookie に「同意する」を選んだ人だけ cookie-consent.js が読み込む（同意前は何も読み込まない） -->
+<script src="/cookie-consent.js"></script>
+<title>2~5명의 회의·면담을 화자별로 텍스트로 변환하는 요령 | VOIQL</title>
+<meta name="description" content="소규모 회의와 면담을 누가 무엇을 말했는지 알 수 있는 녹취록으로 만들기 위한 녹음 요령과, 변환 후 정리하는 방법을 정리했습니다.">
+<link rel="canonical" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html">
+<link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html">
+<link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html">
+<link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html">
+<link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html">
+<link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html">
+<link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="VOIQL">
+<meta property="og:title" content="2~5명의 회의·면담을 화자별로 텍스트로 변환하는 요령 | VOIQL">
+<meta property="og:description" content="소규모 회의와 면담을 누가 무엇을 말했는지 알 수 있는 녹취록으로 만들기 위한 녹음 요령과, 변환 후 정리하는 방법을 정리했습니다.">
+<meta property="og:url" content="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html">
+<meta property="og:image" content="https://voiql.kulql.com/img/icon-1024.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "2~5명의 회의·면담을 화자별로 텍스트로 변환하는 요령",
+ "description": "소규모 회의와 면담을 누가 무엇을 말했는지 알 수 있는 녹취록으로 만들기 위한 녹음 요령과, 변환 후 정리하는 방법을 정리했습니다.",
+ "inLanguage": "ko",
+ "datePublished": "2026-12-16",
+ "dateModified": "2026-12-16",
+ "author": {
+  "@type": "Organization",
+  "name": "KULQL"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "KULQL"
+ },
+ "mainEntityOfPage": "https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html",
+ "image": "https://voiql.kulql.com/img/icon-1024.png",
+ "about": {
+  "@type": "SoftwareApplication",
+  "name": "VOIQL",
+  "operatingSystem": "iOS, iPadOS, macOS",
+  "applicationCategory": "BusinessApplication",
+  "url": "https://voiql.kulql.com/ko/"
+ }
+}
+</script>
+<style>
+  :root { --bg:#f7f7f8; --surface:#ffffff; --text:#1c1c1e; --text-secondary:#6b6b70; --border:#e6e6e9; --accent-dark:#3f3f46; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e0e10; --surface:#18181b; --text:#f2f2f3; --text-secondary:#a1a1aa; --border:#2a2a2e; --accent-dark:#d4d4d8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; line-height:1.85; font-size:16.5px; overflow-wrap:anywhere; }
+  .wrap { max-width:700px; margin:0 auto; padding:40px 20px 80px; }
+  a { color:var(--accent-dark); }
+  h1 { font-size:25px; line-height:1.5; margin:8px 0 4px; }
+  .updated { color:var(--text-secondary); font-size:14px; margin-bottom:32px; }
+  h2 { font-size:19px; margin-top:40px; border-top:1px solid var(--border); padding-top:24px; }
+  h3 { font-size:16.5px; margin:24px 0 4px; }
+  ul, ol { padding-left:1.3em; } li { margin-bottom:8px; }
+  .top { display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:14px; color:var(--text-secondary); }
+  .top a { color:var(--text-secondary); text-decoration:none; }
+  .lead { font-size:17px; }
+  .note { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:14px 18px; font-size:15px; }
+  .cta { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; margin-top:40px; }
+  .btn { display:inline-block; background:var(--accent-dark); color:var(--bg); text-decoration:none; border-radius:10px; padding:10px 18px; font-weight:600; margin:6px 0; }
+  .list li { margin-bottom:14px; }
+  footer { border-top:1px solid var(--border); color:var(--text-secondary); font-size:14px; }
+  footer .wrap { padding-top:24px; padding-bottom:40px; }
+</style>
+</head>
+<body>
+<script src="/kulql-apps.js" data-current="voiql"></script>
+<div class="wrap">
+  <div class="top"><a href="/ko/">← VOIQL 홈</a><span><a href="/ko/guide/">가이드</a></span></div>
+  <h1>2~5명의 회의·면담을 화자별로 텍스트로 변환하는 요령</h1>
+  <p class="updated">2026년 12월 16일 게시 / VOIQL: 녹취록과 회의록</p>
+  <p class="lead">2~5명 정도의 회의나 면담을 녹음해 ‘누가 무엇을 말했는지’ 알 수 있는 녹취록으로 만들고 싶을 때는, 녹음하는 방법과 변환한 뒤 정리하는 방법에 따라 결과가 달라집니다. VOIQL을 사용할 때의 요령을 정리했습니다.</p>
+
+  <h2>녹음하기 전의 요령</h2>
+  <ul>
+    <li><strong>기기를 말하는 사람들의 한가운데에 둡니다</strong>: 누구에게서나 거리가 비슷해지도록 합니다.</li>
+    <li><strong>조용한 장소를 고릅니다</strong>: 에어컨 송풍구 근처나 식기 소리가 나는 곳은 피합니다. VOIQL은 녹음할 때 음량 조정과 잡음 줄이기를 자동으로 하지만, 원래 소리가 깨끗할수록 구분하기 쉽습니다.</li>
+    <li><strong>동시에 말하는 시간을 줄입니다</strong>: 목소리가 겹치면 화자를 구분하기 어려워집니다.</li>
+    <li><strong>처음에 한 사람씩 이름을 말하게 합니다</strong>: 나중에 ‘화자 A’, ‘화자 B’에 이름을 붙일 때 누구의 목소리인지 알기 쉬워집니다.</li>
+    <li><strong>녹음한다고 알리고 동의를 받습니다</strong>: 참석자 모두의 동의를 받은 뒤에 녹음해 주세요.</li>
+  </ul>
+
+  <h2>텍스트 변환 후 정리하기</h2>
+  <h3>화자에 이름 붙이기</h3>
+  <p>‘화자 A’, ‘화자 B’ 같은 표시는 나중에 실제 이름으로 바꿀 수 있습니다.</p>
+  <h3>같은 사람이 둘로 나뉘면 합치기</h3>
+  <p>같은 사람이 다른 화자로 나뉘었을 때는 한 사람으로 합칠 수 있습니다. 이름, 발언 비율, 내보내기, 이후에 만드는 회의록에서 한 사람으로 취급됩니다. 합친 뒤에 되돌릴 수도 있습니다.</p>
+  <h3>인원수를 지정해 다시 구분하기</h3>
+  <p>화자 수가 실제와 맞지 않을 때는 말하는 사람의 수를 지정해 화자 구분을 다시 할 수 있습니다.</p>
+  <h3>인명과 전문 용어는 사용자 단어에 등록하기</h3>
+  <p>읽는 법과 표기를 등록해 두면 다음 변환부터 반영됩니다. 회사 이름, 제품 이름, 팀원 이름 등을 등록해 두면 편리합니다.</p>
+
+  <h2>회의록으로 정리하기</h2>
+  <ul>
+    <li>안건, 결정 사항, 할 일 등 필요한 항목을 골라 회의록을 만들 수 있습니다(기기 내 AI를 지원하는 기기가 필요합니다).</li>
+    <li>사람별 발언 비율도 표시되므로 누가 얼마나 말했는지 확인할 수 있습니다.</li>
+    <li>줄을 탭하면 그 부분부터 재생됩니다. 궁금한 부분은 녹음을 들어 확인할 수 있습니다.</li>
+  </ul>
+
+  <h2>알아 두면 좋은 점</h2>
+  <p class="note">짧은 맞장구나 목소리가 겹친 부분은 다른 사람으로 나뉘거나 다른 화자와 합쳐질 수 있습니다. 중요한 발언은 녹음을 다시 들어 확인해 주세요.</p>
+<div class="cta">
+  <p><strong>VOIQL: 녹취록과 회의록</strong>은 2~5명의 대화를 iPhone, iPad, Mac에서 화자별 녹취록과 회의록으로 만들어 줍니다. 녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3건까지 무료로 사용해 볼 수 있습니다. 4번째 녹음부터는 VOIQL Pro(일회성 구매 또는 월간)가 필요합니다. 가격은 App Store에서 확인할 수 있습니다.</p>
+  <a class="btn" href="https://apps.apple.com/app/id6809317507">App Store에서 보기</a>
+  <p style="font-size:14px;margin-bottom:0">자세한 내용은 <a href="/ko/">VOIQL 홈</a>, <a href="/ko/support.html">지원</a>, <a href="/ko/privacy.html">개인정보 처리방침</a>에서 확인하세요.</p>
+</div>
+</div>
+<footer><div class="wrap"><p>운영: KULQL / <a href="/ko/">VOIQL 홈</a> / <a href="/ko/guide/">가이드</a> / <a href="/ko/privacy.html">개인정보 처리방침</a> / <a href="/ko/support.html">지원</a> / <a href="#" data-cookie-settings>쿠키 설정</a></p><p>문의: <a href="mailto:admin@kulql.com">admin@kulql.com</a></p><p><a href="/guide/small-meeting-speaker-tips.html" hreflang="ja" lang="ja">日本語</a> / <a href="/en/guide/transcribe-small-meetings-by-speaker.html" hreflang="en" lang="en">English</a> / <a href="/de/guide/transcribe-small-meetings-by-speaker.html" hreflang="de" lang="de">Deutsch</a> / <a href="/fr/guide/transcribe-small-meetings-by-speaker.html" hreflang="fr" lang="fr">Français</a> / <a href="/zh-hant/guide/transcribe-small-meetings-by-speaker.html" hreflang="zh-Hant" lang="zh-Hant">中文（繁體）</a></p></div></footer>
+</body>
+</html>

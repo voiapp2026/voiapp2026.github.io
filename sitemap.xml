@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/en/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/"/>
@@ -24,7 +24,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/de/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/"/>
@@ -35,7 +35,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/fr/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/"/>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/ko/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/zh-hant/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/"/>
@@ -184,7 +184,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/guide/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
@@ -195,7 +195,51 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/en/guide/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/de/guide/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/fr/guide/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/ko/guide/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/zh-hant/guide/</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
@@ -206,7 +250,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/guide/confidential-meeting-on-device.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
@@ -217,7 +261,51 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
@@ -228,7 +316,7 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/guide/mac-online-meeting-recording.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
@@ -239,7 +327,51 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+  </url>
+  <url>
+    <loc>https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
@@ -250,138 +382,68 @@
   </url>
   <url>
     <loc>https://voiql.kulql.com/guide/small-meeting-speaker-tips.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
   </url>
   <url>
-    <loc>https://voiql.kulql.com/de/guide/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
+    <loc>https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
   </url>
   <url>
-    <loc>https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
+    <loc>https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
   </url>
   <url>
-    <loc>https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+    <loc>https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
   </url>
   <url>
-    <loc>https://voiql.kulql.com/fr/guide/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
+    <loc>https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
   </url>
   <url>
-    <loc>https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/ko/guide/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/zh-hant/guide/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/confidential-meeting-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-confidential-meetings-on-device.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html"/>
-  </url>
-  <url>
-    <loc>https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/mac-online-meeting-recording.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/record-online-meetings-on-mac.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html"/>
+    <loc>https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://voiql.kulql.com/guide/small-meeting-speaker-tips.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voiql.kulql.com/de/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://voiql.kulql.com/fr/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://voiql.kulql.com/ko/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://voiql.kulql.com/zh-hant/guide/transcribe-small-meetings-by-speaker.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html"/>
   </url>
 </urlset>

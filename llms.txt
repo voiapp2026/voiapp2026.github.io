@@ -31,6 +31,7 @@
 - [Guides (English)](https://voiql.kulql.com/en/guide/)
 - [How to Transcribe Confidential Meetings On-Device, Without Cloud AI (iPhone & Mac)](https://voiql.kulql.com/en/guide/transcribe-confidential-meetings-on-device.html)
 - [How to Record and Transcribe Online Meetings on Mac Without a Meeting Bot](https://voiql.kulql.com/en/guide/record-online-meetings-on-mac.html)
+- [How to Transcribe a Meeting or Interview of 2 to 5 People by Speaker](https://voiql.kulql.com/en/guide/transcribe-small-meetings-by-speaker.html)
 - [Guides (Japanese)](https://voiql.kulql.com/guide/)
 - [Guides (German)](https://voiql.kulql.com/de/guide/)
 - [Guides (French)](https://voiql.kulql.com/fr/guide/)
