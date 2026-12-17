@@ -1,5 +1,5 @@
 /*
- * KULQL 共通部品：「KULQL のアプリ」の帯（兄弟アプリの案内）  v2  2026-12-16（一覧は小さな吹き出し。押すと開き、外を押すと閉じる）
+ * KULQL 共通部品：「KULQL のアプリ」の帯（兄弟アプリの案内）  v3  2026-12-18（一覧は小さな吹き出し。押すと開き、外を押すと閉じる）
  *
  * 使い方（各サイトで1行だけ）：<body> のすぐ後に
  *   <script src="kulql-apps.js" data-current="mycirql"></script>
@@ -88,6 +88,36 @@
         'it': 'Trascrivi le conversazioni di piccoli gruppi per persona',
         'pt-PT': 'Transcreva conversas de pequenos grupos por orador',
         'pt-BR': 'Transcreva conversas de pequenos grupos por falante'
+      }
+    },
+    {
+      id: 'capql', name: 'CAPQL', show: true, color: '#8f5c42',
+      nameJa: 'CAPQL（キャプクル）',
+      icon: 'https://capql.kulql.com/img/icon-180.png',
+      // サイトは7言語。ほかの6言語（zh-Hans・id・hi・it・pt-PT・pt-BR）は、英語のページへ行く（説明文は各言語で出る）。
+      url: {
+        'ja': 'https://capql.kulql.com/',
+        'en': 'https://capql.kulql.com/en/',
+        'ko': 'https://capql.kulql.com/ko/',
+        'zh-Hant': 'https://capql.kulql.com/zh-hant/',
+        'de': 'https://capql.kulql.com/de/',
+        'fr': 'https://capql.kulql.com/fr/',
+        'es': 'https://capql.kulql.com/es/'
+      },
+      desc: {
+        'ja': '紙の書類をまとめて取り込み、検索できる PDF に',
+        'en': 'Turn stacks of paper documents into searchable PDFs',
+        'ko': '종이 서류를 한꺼번에 스캔해 검색 가능한 PDF로',
+        'zh-Hans': '批量扫描纸质文件，转成可搜索的 PDF',
+        'zh-Hant': '一次掃描大量紙本文件，轉成可搜尋的 PDF',
+        'id': 'Ubah tumpukan dokumen kertas menjadi PDF yang dapat dicari',
+        'hi': 'काग़ज़ी दस्तावेज़ों को एक साथ स्कैन कर खोजने योग्य PDF बनाएं',
+        'de': 'Papierstapel in durchsuchbare PDFs umwandeln',
+        'fr': 'Numérisez vos piles de papiers en PDF avec recherche',
+        'es': 'Convierte montones de papeles en PDF con búsqueda',
+        'it': 'Trasforma pile di documenti in PDF ricercabili',
+        'pt-PT': 'Transforme pilhas de documentos em PDF pesquisáveis',
+        'pt-BR': 'Transforme pilhas de documentos em PDFs pesquisáveis'
       }
     }
   ];
