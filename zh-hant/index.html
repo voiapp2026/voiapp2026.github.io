@@ -109,6 +109,9 @@
   .brand img { width: 32px; height: 32px; border-radius: 8px; }
   nav.links { display: flex; gap: 20px; font-size: 15px; }
   nav.links a { text-decoration: none; color: var(--text-secondary); }
+  nav.links a.nav-dl { background: var(--accent-dark); color: var(--surface); padding: 6px 16px; border-radius: 999px; font-weight: 700; white-space: nowrap; }
+  nav.links a.nav-dl:hover { opacity: 0.9; }
+  @media (max-width: 560px) { nav.links { gap: 12px; font-size: 14px; align-items: center; } nav.links a { white-space: nowrap; } nav.links a:not(.nav-dl):not(.lang-link):not([hreflang]) { display: none; } nav.links a.nav-dl { padding: 5px 12px; } }
 
   .hero { padding: 64px 0 40px; text-align: center; }
   .hero .icon { width: 96px; height: 96px; border-radius: 22px; margin: 0 auto 24px; }
@@ -211,6 +214,7 @@
       <a href="#features">功能</a>
       <a href="#privacy">隱私權</a>
       <a href="support.html">支援</a>
+      <a class="nav-dl" href="https://apps.apple.com/app/id6809317507">App Store</a>
     </nav>
   </div>
 </header>
