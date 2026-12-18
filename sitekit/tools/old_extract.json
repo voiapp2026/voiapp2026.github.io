@@ -1,0 +1,760 @@
+{
+ "ja": {
+  "privacy": {
+   "title": "プライバシーポリシー — VOIQL",
+   "desc": "VOIQL（ボイクル）アプリのプライバシーポリシーです。",
+   "h1": "プライバシーポリシー",
+   "intro": "「VOIQL（ボイクル、旧名：少数会議）」（以下「本アプリ」）は、録音・話者の聞き分け・文字起こしをすべて端末内で行う、 iPhone・iPad・Mac向けの音声記録アプリです。本ポリシーは、本アプリがどのような情報をどのように扱うかを説明します。",
+   "sections": [
+    [
+     "1. 収集する情報",
+     "<p>\n本アプリは、あなたの音声・文字起こし結果・氏名などの個人情報を、開発者や第三者のサーバーに\n送信・収集することは一切ありません。以下で述べる通り、録音データや文字起こし結果は\nあなたの端末の中だけに保存されます（iCloud同期をオンにした場合は、あなた自身のiCloudにも保存されます。開発者は見られません）。\n</p>",
+     null
+    ],
+    [
+     "2. マイクへのアクセス",
+     "<p>\n本アプリは録音のためにマイクへのアクセス許可を求めます。マイクは、あなたが録音を開始した\nときにのみ使用され、それ以外のタイミングで音声を収集することはありません。\n</p>\n<p>\nMac版では、「オンライン会議の相手の声も録音」をオンにした場合に、Macで鳴っている音（会議アプリの音など）を録音するため、\nmacOSの「音声の録音」の許可を求めます。取り込んだ音は、マイクの音と一緒に1つの録音としてMacの中だけに保存・処理し、\n外部に送信することはありません。この機能は録音の画面でオフにでき、オフのときはマイクの音だけを録音します。\n</p>",
+     null
+    ],
+    [
+     "3. カメラと写真",
+     "<p>\n本アプリは、あなたが「写真・資料」の画面で写真の追加を選んだときにだけ、カメラを使用します。\n写真ライブラリからは、あなたが選んだ写真だけを受け取り、ライブラリ全体を読み取ることはありません。\n追加した写真は、その録音のデータとして端末内に保存されます。\n写真の枠の検出・整形・文字の読み取りは、端末上のAppleの機能で行い、写真や読み取った文字を外部に送信することはありません。\n写真は、録音・文字起こしと同様に、iCloudバックアップの対象に含まれます（iCloud同期をオンにした場合は、下記4.の同期の対象にもなります）。\n写真への書き込みや手書きメモ（Apple Pencil・指・マウス）も、写真と同じく端末内に保存します。\n写真は、一覧から削除するか、録音を削除すると、端末から消えます。\n</p>",
+     null
+    ],
+    [
+     "4. 音声・文字起こしデータの処理と保存",
+     "<ul>\n<li>文字起こしには、Appleが端末上で提供する音声認識の仕組み（Speech機能）を使用します。音声データが本アプリの外部やAppleのサーバーに送信されることはありません。</li>\n<li>音声認識のデータ（初回のみ）：会話の言語を初めて使うときに、OSの仕組みを通じて、その言語のAppleの端末内音声認識のデータを受け取ります。このとき一度だけインターネット接続が必要です。受け取るのは言語のデータだけで、録音した音声や文字起こしを送信することはありません。</li>\n<li>話者の聞き分け（誰がいつ話したか）も、端末上で完結する仕組みで行われます。ただし、この機能を初めて使う際に、話者の聞き分けに使う仕組み一式（音声データではありません）を外部（Hugging Face社のサーバー）から取得するため、初回のみインターネット接続が必要です。取得後は端末に保存され、2回目以降はオフラインで動作します。この通信で、録音した音声や文字起こしを送ることはありません。</li>\n<li>議事録の作成と、録音の名前の自動作成は、端末の中で動くAIだけを使用します（Appleが端末上で提供する言語モデル。Mac版では、対応するMacで、Macの中で動く高精度のAI）。文字起こしや写真から読み取った文字が、外部に送信されることはありません。</li>\n<li>高精度のAI（Mac版のみ）：Appleシリコン・メモリ32GB以上・macOS 27以降のMacでは、初回に一度だけ、データの大きさ（約15GB）を示して受け取るかを確認し、あなたが「受け取る」を選んだ場合にだけ、公開されているAIのデータ（モデルの重み）を外部（Hugging Face社のサーバー）から受け取ります。受け取るのはAIのデータだけで、録音・文字起こし・議事録を送信することはありません。受け取ったデータは、アプリの設定からいつでも削除でき、端末内の標準のAIに戻せます。</li>\n<li>iCloud同期（有料版の機能・初期値はオフ）：アプリの設定で「iCloud同期」をオンにした場合にだけ、文字起こし・議事録・写真（手書きメモを含む）を、あなた自身のiCloud（AppleのCloudKitの、あなた専用の保存場所）に保存し、同じAppleアカウントでサインインしたiPhone・iPad・Macの間で同期します。音声は、別のスイッチ「音声の同期」をオンにした場合にだけ同期します。保存先はあなたのiCloudで、開発者がその中身を見ることはできず、開発者のサーバーを経由することもありません。オフにすると、同期は行われません。</li>\n<li>ただし、端末の「設定」で「iCloudバックアップ」を有効にしている場合、iOSの標準的な仕組みにより、他のアプリのデータと同様に本アプリの録音・文字起こし・写真のデータもそのバックアップに含まれ、あなたのiCloudストレージに保存されます（Macへのバックアップでも同様です）。これは機種変更などの際にデータを引き継げるようにするためで、Appleが管理するバックアップの仕組みによるものです。バックアップに含めたくない場合は、端末の「設定」からiCloudバックアップの対象をご確認ください。</li>\n<li>保存されたデータは、あなたが一覧から削除するまで端末に残ります。iCloud同期をオンにしている場合、別の端末で削除した録音は、30日のあいだ「最近削除した録音」に残り、元に戻せます。保存できる容量の上限は、アプリの設定からいつでも変更できます。</li>\n</ul>",
+     null
+    ],
+    [
+     "5. 通知",
+     "<p>\n文字起こしの完了などをお知らせするために、端末内で完結するローカル通知を使用します。\nこれらの通知のために外部のサーバーと通信することはありません。\n</p>\n<p>\niCloud同期をオンにした場合は、ほかの端末での変更を受け取るために、Appleの仕組みを通じて、画面に出ない「変更のお知らせ」を受け取ります。\nこのお知らせに、録音や文字起こしの内容は含まれず、開発者のサーバーを経由することもありません。\n</p>",
+     null
+    ],
+    [
+     "6. 他のアプリへの共有",
+     "<p>\n本アプリには、録音した音声ファイル、文字起こし結果、議事録（文字・PDF・文書ファイル。写真つきを含む）を、iOS標準の共有機能を使って他のアプリ\n（メモ・メール・メッセージ等、あなたが選んだアプリ）に送る機能があります。これはあなたが\n明示的に操作した場合にのみ行われます。共有先のアプリでのデータの取り扱いについては、\nそれぞれのアプリのプライバシーポリシーをご確認ください。\n</p>",
+     null
+    ],
+    [
+     "7. 購入情報",
+     "<p>\n録音・再生・音声ファイルの保存と共有は、無料でお使いいただけます。文字起こしは3件の録音まで無料で、4件目からは\n「VOIQL 有料版」（買い切り、または月額の自動更新）が必要です。有料版は、Appleが提供する\nApp内課金の仕組み（StoreKit）を通じて購入いただく形になっています。月額の確認・解約は、アプリの設定、またはAppleのサブスクリプションの管理画面から行えます。\nお支払い情報はApple社が管理しており、本アプリやその開発者がクレジットカード番号などの\n決済情報を保持・取得することはありません。\n</p>",
+     null
+    ],
+    [
+     "8. 広告・トラッキング（アプリ内）",
+     "<p>\n本アプリには、第三者の広告や、あなたの行動を追跡する解析ツール（アナリティクス）は組み込んでいません。\n無料版のiPhone・iPadでは、画面の下に開発者の別のアプリ（MyCIRQL）の案内だけを表示します。この案内は有料版では表示せず、Mac版にもありません。案内の表示のために情報を送信することはありません。\n</p>",
+     null
+    ],
+    [
+     "9. このウェブサイトについて（アクセス解析と Cookie）",
+     "<p>\nこのページを含む紹介ウェブサイト（https://voiql.kulql.com/ 以下のページ）では、閲覧状況を把握するため、Google LLC のアクセス解析サービス「Google アナリティクス（GA4）」を使います。使うのは、閲覧者が Cookie の確認で「同意する」を選んだ場合だけです。同意するまで、Google のプログラムは読み込まれず、Cookie も保存されません。\n</p>\n<ul>\n<li><strong>集める情報</strong>：見たページ、サイトへ来た経路（リンク元）、端末とブラウザーの種類、おおよその地域、リンクのクリック。Cookie で閲覧者を見分けますが、お名前・連絡先など、個人を直接特定する情報は送りません。</li>\n<li><strong>使う目的</strong>：どのページが読まれているかを知り、サイトを改善するため。広告には使いません。</li>\n<li><strong>送り先と保存</strong>：情報は Google LLC（米国）へ送られ、保存されます。Google での保存期間は14か月です。Google による扱いは、<a href=\"https://policies.google.com/technologies/partner-sites?hl=ja\" target=\"_blank\" rel=\"noopener\">Google のページ</a>をご覧ください。</li>\n<li><strong>法的な根拠</strong>：あなたの同意です（欧州の利用者については、GDPR 第6条第1項 a）。</li>\n<li><strong>拒否・取り消し</strong>：確認で「同意しない」を選ぶと、解析は行われません。あとから変えるには、下の「Cookie の設定」を押して選び直してください。「同意しない」を選ぶと、Google アナリティクスの Cookie を削除します。選んだ結果は、お使いのブラウザーの中に保存します。</li>\n</ul>\n<p>\nアプリ本体は、アクセス解析を行いません（第8章）。この解析の対象は、サイトの閲覧だけです。録音・文字起こし・議事録が送られることはありません。\n</p>\n<p><a href=\"#\" data-cookie-settings>Cookie の設定</a></p>",
+     "site-analytics"
+    ],
+    [
+     "10. お子様のプライバシー",
+     "<p>\n本アプリは特定の年齢層を対象としたものではなく、意図的に13歳未満（またはお住まいの地域の法令で定める年齢未満）のお子様から個人情報を収集することはありません。\n</p>",
+     null
+    ],
+    [
+     "11. 本ポリシーの変更",
+     "<p>\n本ポリシーの内容は、法令の変更や本アプリの機能追加に伴い、予告なく変更されることがあります。\n重要な変更がある場合は、本ページの「最終更新日」を更新してお知らせします。\n</p>",
+     null
+    ],
+    [
+     "12. お問い合わせ",
+     "<p>\n本ポリシーに関するご質問は、下記のメールアドレスまでお願いします。<br>\n<a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>\n</p>",
+     null
+    ]
+   ]
+  },
+  "guide": {
+   "title": "ガイド一覧｜VOIQL（ボイクル）",
+   "desc": "VOIQL を使った、会議の録音・文字起こし・議事録づくりのガイド一覧です。",
+   "h1": "ガイド",
+   "lead": "VOIQL を使った、会議の録音・文字起こし・議事録づくりのガイドです。",
+   "articles": [
+    {
+     "slug": "transcribe-confidential-meetings-on-device",
+     "old_slug": "confidential-meeting-on-device",
+     "title": "社外秘の会議を、外部のAIに送らずに文字起こし・議事録にする方法",
+     "desc": "社外秘・機密の会議を、録音から文字起こし・議事録づくりまで iPhone・iPad・Mac の中だけで行う方法と、使う前に確かめたいポイントをまとめました。",
+     "date": "2026-12-08",
+     "updated": "2026-12-08",
+     "body": "<p class=\"lead\">社外秘の打ち合わせや人事の面談など、録音を外部のサービスに預けたくない会議があります。この記事では、録音・文字起こし・議事録づくりを、iPhone・iPad・Mac の中だけで行う方法と、使う前に確かめたいポイントをまとめます。</p>\n<h2>外部に送らないために、確かめたい3つのこと</h2>\n<p>「AIで議事録」と一口に言っても、データがどこで処理されるかは道具によって違います。次の3つを確かめると、判断しやすくなります。</p>\n<ol>\n<li><strong>音声をどこで文字にするか</strong>：音声ファイルを外部のサーバーに送って文字にする方法と、端末の中で文字にする方法があります。</li>\n<li><strong>議事録（要約）をどこのAIで作るか</strong>：文字起こしが端末の中でも、要約のときに文章を外部のAIに送る方法もあります。</li>\n<li><strong>保存・同期の先はどこか</strong>：録音や文字起こしが、どのクラウドに、誰の管理で保存されるかも大切です。</li>\n</ol>\n<h2>VOIQL での流れ</h2>\n<p>VOIQL は、録音・話者の聞き分け・文字起こし・議事録づくりを、すべてお使いの端末の中で行います。録音や文字起こし・議事録を、外部のAIや開発者に送ることはありません。</p>\n<ol>\n<li><strong>参加者の了承を得て録音する</strong>：録音を始める前に、参加者全員に録音することを伝えて了承を得てください。</li>\n<li><strong>会話の言語を選んで文字起こしする</strong>：日本語・英語（米国）・ドイツ語・フランス語・韓国語・中国語（繁体字）から選べます。文字起こしは端末の中で行い、「Aさん」「Bさん」のように話者ごとに分けて表示します。</li>\n<li><strong>議事録を作る</strong>：議題・決定事項・TODO など、選んだ項目に沿って、端末の中で動くAIが議事録を作ります。作った議事録は画面の中で直せます。</li>\n<li><strong>必要なものだけ共有する</strong>：文字・PDF・文書ファイル（.docx）での共有や保存は、あなたが操作したときだけ行われます。</li>\n</ol>\n<h2>通信が発生する場面も、知っておく</h2>\n<p>「端末の中だけ」といっても、通信がまったくないわけではありません。VOIQL で通信が起きるのは、次の場面です。</p>\n<ul>\n<li><strong>初めて使うとき</strong>：会話の言語の音声認識データや、話者の聞き分けに使うデータを受け取ります。受け取るだけで、音声は送りません。</li>\n<li><strong>Mac の高精度AI を使うとき</strong>：対応する Mac では、約15GBのAIのデータを受け取るかを最初に確認します。「受け取る」を押したときだけ受け取ります。</li>\n<li><strong>iCloud 同期をオンにしたとき（有料版）</strong>：同じ Apple アカウントの端末の間で、あなた自身の iCloud を使って同期します。はじめはオフです。</li>\n</ul>\n<p>詳しくは <a href=\"/privacy\">プライバシーポリシー</a> に書いています。</p>\n<h2>使う前の注意</h2>\n<ul>\n<li>議事録づくりには、端末の中で動くAIに対応した端末が必要です。対応していない端末でも、文字起こしは使えます。</li>\n<li>会社で使う場合は、録音や記録の扱いについて、社内のきまりも確かめてください。</li>\n<li>話者の聞き分けや文字起こしは、話し方や録音の環境によって間違えることがあります。大切な内容は、録音を聞き直して確かめてください。</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL（ボイクル）</strong>は、2〜5人ほどの会話を話者ごとに文字起こしし、議事録まで作れる iPhone・iPad・Mac 用のアプリです。録音と再生はずっと無料。文字起こしは3件の録音まで無料で試せます（4件目からは有料版：買い切り、または月額。価格は App Store に表示されます）。</p>\n<a class=\"btn\" href=\"https://apps.apple.com/jp/app/id6809317507\" data-store=\"guide\">App Store で見る</a>\n<p style=\"font-size:14px;margin-bottom:0\">詳しくは <a href=\"/\">VOIQL のトップ</a> と <a href=\"/privacy\">プライバシーポリシー</a> をご覧ください。</p>\n</div>"
+    },
+    {
+     "slug": "transcribe-small-meetings-by-speaker",
+     "old_slug": "small-meeting-speaker-tips",
+     "title": "2〜5人の会議・面談を、話者ごとに文字起こしするコツ",
+     "desc": "少人数の会議や面談を、誰が何を言ったか分かる文字起こしにするための、録音のコツと、録ったあとの整え方をまとめました。",
+     "date": "2026-12-08",
+     "updated": "2026-12-08",
+     "body": "<p class=\"lead\">2〜5人ほどの会議や面談を録音して、「誰が何を言ったか」が分かる文字起こしにしたいとき、録り方と、録ったあとの整え方で、仕上がりが変わります。VOIQL を使う場合のコツをまとめます。</p>\n<h2>録音する前のコツ</h2>\n<ul>\n<li><strong>端末を、話す人たちの真ん中に置く</strong>：どの人からも、なるべく同じくらいの距離になるようにします。</li>\n<li><strong>静かな場所を選ぶ</strong>：空調の吹き出し口の近くや、食器の音がする場所は避けます。VOIQL は録音のときに音量の調整や雑音の抑えを自動で行いますが、元の音がきれいなほど聞き分けやすくなります。</li>\n<li><strong>同時に話す時間を減らす</strong>：声が重なると、話者の聞き分けが難しくなります。</li>\n<li><strong>最初に一人ずつ名乗ってもらう</strong>：あとで「Aさん」「Bさん」に名前を付けるときに、誰の声かが分かりやすくなります。</li>\n<li><strong>録音することを伝えて、了承を得る</strong>：参加者全員の了承を得てから録音してください。</li>\n</ul>\n<h2>文字起こしのあとに整える</h2>\n<h3>話者に名前を付ける</h3>\n<p>「Aさん」「Bさん」のような表示は、あとから実際の名前に付け直せます。</p>\n<h3>同じ人が2人に分かれたら、まとめる</h3>\n<p>同じ人が別々の話者に分かれてしまったときは、まとめて1人にできます。名前・発言の割合・書き出し・これから作る議事録が、1人として扱われます。まとめたあとで元に戻すこともできます。</p>\n<h3>人数を指定して、聞き分けをやり直す</h3>\n<p>話者の数が実際と合わないときは、話す人数を指定して、聞き分けをやり直せます。</p>\n<h3>人名や専門用語は辞書に登録する</h3>\n<p>読み方と表記を登録しておくと、次回からの文字起こしに反映されます。社名・製品名・メンバーの名前などを登録しておくと便利です。</p>\n<h2>議事録にまとめる</h2>\n<ul>\n<li>議題・決定事項・TODO など、必要な項目を選んで議事録を作れます（端末の中で動くAIに対応した端末が必要です）。</li>\n<li>話す人ごとの発言の割合も表示されるので、誰がどのくらい話したかを確かめられます。</li>\n<li>発言をタップすると、その場所から再生できます。気になる部分は、録音を聞いて確かめられます。</li>\n</ul>\n<h2>知っておきたいこと</h2>\n<p class=\"note\">短い相づちや、声が重なった部分は、別の人として分かれたり、ほかの人とまとまったりすることがあります。大切な発言は、録音を聞き直して確かめてください。</p>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL（ボイクル）</strong>は、2〜5人ほどの会話を話者ごとに文字起こしし、議事録まで作れる iPhone・iPad・Mac 用のアプリです。録音と再生はずっと無料。文字起こしは3件の録音まで無料で試せます（4件目からは有料版：買い切り、または月額。価格は App Store に表示されます）。</p>\n<a class=\"btn\" href=\"https://apps.apple.com/jp/app/id6809317507\" data-store=\"guide\">App Store で見る</a>\n<p style=\"font-size:14px;margin-bottom:0\">詳しくは <a href=\"/\">VOIQL のトップ</a> と <a href=\"/privacy\">プライバシーポリシー</a> をご覧ください。</p>\n</div>"
+    },
+    {
+     "slug": "record-online-meetings-on-mac",
+     "old_slug": "mac-online-meeting-recording",
+     "title": "Mac でオンライン会議を録音して、端末の中だけで議事録にする方法",
+     "desc": "会議に録音用の参加者を招かずに、Mac の中でオンライン会議の相手の声と自分の声を録音し、Mac の中だけで文字起こし・議事録にする手順です。",
+     "date": "2026-12-08",
+     "updated": "2026-12-08",
+     "body": "<p class=\"lead\">オンライン会議を記録したいとき、会議に録音用の参加者（ボット）を招く方法があります。VOIQL の Mac 版は、Mac の中で録音するので、会議に別の参加者は加わりません。録った音は Mac の中だけで文字起こしし、議事録にできます。</p>\n<h2>どのように録音するのか</h2>\n<p>Mac で鳴っている会議アプリの音（相手の声）と、自分の声（マイク）を、1本の録音にまとめます。録音・文字起こし・議事録づくりは、すべて Mac の中で行います。</p>\n<h2>手順</h2>\n<ol>\n<li><strong>VOIQL を Mac に入れる</strong>：macOS 27 以降の Mac で使えます。</li>\n<li><strong>参加者に録音を伝え、了承を得る</strong>：会議の最初に、録音することを伝えてください。</li>\n<li><strong>録音の画面で「オンライン会議の相手の声も録音」をオンにする</strong>。</li>\n<li><strong>初めてのときは、macOS の許可を確認する</strong>：Mac の「音声の録音」の許可を求める表示が出たら、許可してください。</li>\n<li><strong>会議が始まったら録音し、終わったら止める</strong>。</li>\n<li><strong>文字起こしと議事録</strong>：会話の言語を選んで文字起こしし、必要なら議事録を作ります。</li>\n</ol>\n<h2>うまく録るコツ</h2>\n<ul>\n<li><strong>イヤホンを使う</strong>：スピーカーから出た相手の声をマイクがもう一度拾うと、声が二重に録音されることがあります。</li>\n<li><strong>相手の声が聞き取りやすい音量にする</strong>：会議アプリの音が小さすぎないようにします。</li>\n<li><strong>会議の中で資料を見せたときは、写真を追加する</strong>：録音のあとから写真を追加して、議事録の参考にできます。</li>\n</ul>\n<h2>Mac では高精度のAIで議事録も</h2>\n<p>対応する Mac（Apple シリコン・メモリ32GB以上・macOS 27 以降）では、Mac の中で動く高精度のAIで議事録を作れます。初めてのときに、AIのデータ（約15GB）を受け取るかを確認します。受け取るのはAIのデータだけで、録音・文字起こし・議事録を送ることはありません。</p>\n<h2>注意</h2>\n<ul>\n<li>録音の前に、参加者全員の了承を得てください。会社や会議のきまりで録音が認められているかも確かめてください。</li>\n<li>文字起こしや話者の聞き分けは、回線の状態や話し方によって間違えることがあります。大切な内容は、録音を聞き直して確かめてください。</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL（ボイクル）</strong>は、2〜5人ほどの会話を話者ごとに文字起こしし、議事録まで作れる iPhone・iPad・Mac 用のアプリです。録音と再生はずっと無料。文字起こしは3件の録音まで無料で試せます（4件目からは有料版：買い切り、または月額。価格は App Store に表示されます）。</p>\n<a class=\"btn\" href=\"https://apps.apple.com/jp/app/id6809317507\" data-store=\"guide\">App Store で見る</a>\n<p style=\"font-size:14px;margin-bottom:0\">詳しくは <a href=\"/\">VOIQL のトップ</a> と <a href=\"/privacy\">プライバシーポリシー</a> をご覧ください。</p>\n</div>"
+    }
+   ]
+  }
+ },
+ "en": {
+  "privacy": {
+   "title": "Privacy Policy — VOIQL",
+   "desc": "Privacy Policy for VOIQL: Transcribe & Minutes.",
+   "h1": "Privacy Policy",
+   "intro": "VOIQL: Transcribe & Minutes (formerly \"Shosu Kaigi\"; the \"App\") is a voice recording app for iPhone, iPad, and Mac that records, tells speakers apart, transcribes, and creates minutes on your device. This policy explains what information the App handles and how. If this English version and the Japanese version differ, the Japanese version prevails.",
+   "sections": [
+    [
+     "1. Information we collect",
+     "<p>\nThe App does not send or collect your audio, transcripts, minutes, name, or other personal information to the developer's servers or to any third party.\nYour recordings and transcripts are stored only on your device (and, only if you turn on iCloud sync, also in your own iCloud, which the developer cannot see).\n</p>",
+     null
+    ],
+    [
+     "2. Microphone and recording audio on Mac",
+     "<p>\nThe App asks for microphone access to record. The microphone is used only while you are recording.\n</p>\n<p>\nOn Mac, if you turn on \"Also record people in online meetings\", the App asks for macOS audio recording permission to record the sound playing on your Mac (such as a meeting app) together with your microphone in one recording.\nThis audio is stored and processed only on your Mac and is never sent out. You can turn this option off on the recording screen; then only the microphone is recorded.\n</p>\n<p>\nPlease make sure everyone agrees before recording.\n</p>",
+     null
+    ],
+    [
+     "3. Camera and photos",
+     "<p>\nThe App uses the camera only when you choose to add a photo. From your photo library, it receives only the photos you select.\nDetecting and straightening photos and reading text from them are done on your device with Apple's built-in features; photos and the text read from them are never sent out.\nDrawings on photos and handwritten notes (Apple Pencil, finger, or mouse) are also stored on your device.\nPhotos are included in iCloud Backup like other app data, and in iCloud sync if you turn it on (see section 4).\n</p>",
+     null
+    ],
+    [
+     "4. How audio, transcripts, and minutes are processed and stored",
+     "<ul>\n<li>Transcription uses Apple's on-device speech recognition. Your audio is not sent outside the App or to Apple's servers.</li>\n<li>Speech recognition data (first time only): the first time you use a conversation language, the App requests Apple's on-device speech recognition data for that language through the system. This needs an internet connection once. Only language data is downloaded; your audio and transcripts are never sent.</li>\n<li>Telling speakers apart is also done on your device. The first time you use it, the App downloads the speaker separation model (not audio data) from an external server (Hugging Face's servers). This needs an internet connection once; after that it works offline. Your audio and transcripts are never sent in this communication.</li>\n<li>Minutes and automatic recording titles are created only with AI that runs on your device (Apple's on-device language model, or, on supported Macs, a high-accuracy AI that runs on your Mac). Transcripts and text read from photos are never sent out.</li>\n<li>High-accuracy AI (Mac only): on a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later, the App shows the download size (about 15 GB) once and asks you. Only if you choose to download does it download publicly available AI data (model weights) from an external server (Hugging Face's servers). Only AI data is downloaded; your recordings, transcripts, and minutes are never sent. You can delete this data and switch back to the standard AI in Settings.</li>\n<li>iCloud sync (VOIQL Pro feature, off by default): only when you turn on iCloud sync in Settings, the App stores transcripts, minutes, and photos (including handwritten notes) in your own iCloud (your private area in Apple's CloudKit) and syncs them across your iPhone, iPad, and Mac signed in to the same Apple Account. Audio is synced only if you also turn on the separate Sync audio switch. The data is stored in your iCloud; the developer cannot see it, and it does not pass through any developer server. When sync is off, nothing is synced.</li>\n<li>If iCloud Backup is on in your device settings, the App's data is included in that backup like other apps' data, through Apple's standard backup system.</li>\n<li>Data stays on your device until you delete it. With iCloud sync on, recordings deleted on another device stay in Recently deleted for 30 days and can be restored.</li>\n</ul>",
+     null
+    ],
+    [
+     "5. Notifications",
+     "<p>\nThe App uses local notifications, for example when a transcription is finished. These do not communicate with outside servers.\nWith iCloud sync on, the App receives silent change notifications through Apple's system to get changes from your other devices. They contain no recording or transcript content and do not pass through any developer server.\n</p>",
+     null
+    ],
+    [
+     "6. Sharing to other apps",
+     "<p>\nYou can share audio files, transcripts, and minutes (text, PDF, document files, with photos) to other apps you choose with the standard share feature. This happens only when you do it.\nPlease check the privacy policy of each app you share to.\n</p>",
+     null
+    ],
+    [
+     "7. Purchases",
+     "<p>\nRecording, playback, and saving and sharing audio files are free. Transcription is free on 3 recordings; from the 4th recording, \"VOIQL Pro\" (a one-time purchase or an auto-renewing monthly subscription) is needed.\nPurchases are made through Apple's in-app purchase system (StoreKit). Payment information is managed by Apple; the App and the developer never receive card numbers or other payment details.\nYou can check or cancel the monthly subscription from the App's Settings or from your Apple subscription settings.\n</p>",
+     null
+    ],
+    [
+     "8. Ads and tracking (in the App)",
+     "<p>\nThe App contains no third-party ads and no analytics tools that track your behavior.\nIn the free version on iPhone and iPad, a small notice for the developer's other app (MyCIRQL) is shown at the bottom of the screen. It is not shown in VOIQL Pro or on Mac. No information is sent to show this notice.\n</p>",
+     null
+    ],
+    [
+     "9. About this website (analytics and cookies)",
+     "<p>\nThis website (https://voiql.kulql.com/ and the pages below it, including this page) uses Google Analytics (GA4), an analytics service of Google LLC, to understand how the site is viewed. It is used only if you choose “Accept” in the cookie notice. Until you accept, no Google script is loaded and no cookies are stored.\n</p>\n<ul>\n<li><strong>What is collected</strong>: pages you view, how you arrived (referring link), device and browser type, approximate region, and link clicks. Cookies are used to tell visitors apart, but no information that directly identifies you, such as your name or contact details, is sent.</li>\n<li><strong>Purpose</strong>: to learn which pages are read and improve the site. It is not used for advertising.</li>\n<li><strong>Recipient and retention</strong>: the information is sent to and stored by Google LLC (United States). It is kept at Google for 14 months. For how Google uses it, see <a href=\"https://policies.google.com/technologies/partner-sites?hl=en\" target=\"_blank\" rel=\"noopener\">Google’s page</a>.</li>\n<li><strong>Legal basis</strong>: your consent (for users in Europe, Article 6(1)(a) GDPR).</li>\n<li><strong>Declining or withdrawing</strong>: if you choose “Decline,” no analytics is performed. To change your choice later, press “Cookie settings” below. Choosing “Decline” deletes the Google Analytics cookies. Your choice is stored in your browser.</li>\n</ul>\n<p>\nThe App itself performs no analytics (Section 8). This analytics covers only visits to the website. Recordings, transcripts, and minutes are never sent.\n</p>\n<p><a href=\"#\" data-cookie-settings>Cookie settings</a></p>",
+     "site-analytics"
+    ],
+    [
+     "10. Children's privacy",
+     "<p>\nThe App is not directed at any specific age group and does not knowingly collect personal information from children under 13 (or under the age set by the laws of your region).\n</p>",
+     null
+    ],
+    [
+     "11. Changes to this policy",
+     "<p>\nThis policy may change due to changes in law or new features. We will update the \"Last updated\" date on this page for important changes.\n</p>",
+     null
+    ],
+    [
+     "12. Contact",
+     "<p>\nFor questions about this policy, email <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>.\n</p>",
+     null
+    ]
+   ]
+  },
+  "support": {
+   "title": "Support — VOIQL",
+   "desc": "Support and frequently asked questions for VOIQL: Transcribe & Minutes.",
+   "h1": "Support",
+   "sections": [
+    [
+     "Contact",
+     "<p>Email <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>. Please include your device (iPhone, iPad, or Mac), its OS version, and what happened.</p>\n<p>Please do not send recordings or transcripts that include other people's personal information.</p>",
+     null
+    ],
+    [
+     "Frequently asked questions",
+     "<div class=\"faq\">\n<h3>Is my audio sent anywhere?</h3>\n<p>No. Recording, transcription, telling speakers apart, and minutes all happen on your device. Your recordings, transcripts, and minutes are never sent to outside AI or to the developer. The App only goes online to download language and AI data, and to save to your own iCloud if you turn on iCloud sync.</p>\n<h3>Why does the App need the internet the first time?</h3>\n<p>To download data that runs on your device: Apple's speech recognition data for your conversation language, and the speaker separation model. These are downloads only.</p>\n<h3>Which languages are supported?</h3>\n<p>Conversations in English (US), Japanese, German, French, Korean, and Chinese (Traditional). You can choose the language of the minutes separately. Your device must support the conversation language.</p>\n<h3>What is free?</h3>\n<p>Recording, playback, and saving and sharing audio files are always free. Transcription is free on 3 recordings, with every feature. Very short recordings (for example, fewer than 8 words in English) do not count.</p>\n<h3>What does VOIQL Pro include?</h3>\n<p>Unlimited transcription and minutes on every recording, copy and export, and iCloud sync. Choose a one-time purchase or a monthly subscription; both include the same features. Prices are shown in the App Store.</p>\n<h3>How do I restore my purchase on another device?</h3>\n<p>Open Settings in the App and tap Restore purchases while signed in with the same Apple Account.</p>\n<h3>How do I cancel the monthly subscription?</h3>\n<p>Open Settings in the App and choose to manage your subscription, or go to Subscriptions in your App Store account settings. Cancel at least 24 hours before the end of the current period to avoid the next charge.</p>\n<h3>Why are minutes not available on my device?</h3>\n<p>Minutes need a device that supports on-device AI. Transcription still works.</p>\n<h3>How do I use the high-accuracy minutes AI on Mac?</h3>\n<p>It is available on a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later. The first time, the App asks before downloading about 15 GB of AI data. You can switch back or delete it in Settings.</p>\n<h3>How does iCloud sync work?</h3>\n<p>With VOIQL Pro, turn on iCloud sync in Settings on each device signed in to the same Apple Account. Transcripts, minutes, and photos sync; audio has a separate switch (Sync audio). Data is stored in your own iCloud.</p>\n<h3>Can I record an online meeting on Mac?</h3>\n<p>Yes. Turn on \"Also record people in online meetings\" on the recording screen and allow audio recording when macOS asks. Earphones are recommended so voices are not recorded twice.</p>\n</div>",
+     null
+    ],
+    [
+     "More",
+     "<p><a href=\"/en/privacy\">Privacy Policy</a> / <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\">Terms of Use (Standard EULA)</a> / <a href=\"#\" data-cookie-settings>Cookie settings</a></p>",
+     null
+    ]
+   ]
+  },
+  "guide": {
+   "title": "Guides | VOIQL: Transcribe & Minutes",
+   "desc": "Guides to recording, transcribing, and creating meeting minutes on your device with VOIQL.",
+   "h1": "Guides",
+   "lead": "Guides to recording, transcribing, and creating meeting minutes with VOIQL.",
+   "articles": [
+    {
+     "slug": "transcribe-confidential-meetings-on-device",
+     "old_slug": "transcribe-confidential-meetings-on-device",
+     "title": "How to Transcribe Confidential Meetings On-Device, Without Cloud AI (iPhone & Mac)",
+     "desc": "Record, transcribe, and create minutes for confidential meetings entirely on your iPhone, iPad, or Mac, and what to check before you rely on any transcription tool.",
+     "date": "2026-12-08",
+     "updated": "2026-12-08",
+     "body": "<p class=\"lead\">Some meetings should not leave your device: confidential project reviews, HR conversations, or client calls under NDA. This guide explains how to record, transcribe, and create minutes for them entirely on your iPhone, iPad, or Mac, and what to check before you start.</p>\n<h2>Three questions to ask about any transcription tool</h2>\n<ol>\n<li><strong>Where is the audio turned into text?</strong> Some tools upload the audio to a server; others transcribe on the device.</li>\n<li><strong>Where is the summary created?</strong> Even when transcription is local, a tool may send the text to an online AI to write the summary.</li>\n<li><strong>Where is everything stored or synced?</strong> Check which cloud is used and who controls it.</li>\n</ol>\n<h2>How it works in VOIQL</h2>\n<p>VOIQL records, tells speakers apart, transcribes, and creates minutes on your device. Your recordings, transcripts, and minutes are never sent to outside AI or to the developer.</p>\n<ol>\n<li><strong>Get consent, then record.</strong> Make sure everyone agrees before you start recording.</li>\n<li><strong>Choose the conversation language and transcribe.</strong> English (US), Japanese, German, French, Korean, or Chinese (Traditional). The transcript is labeled by speaker, such as \"Speaker A\" and \"Speaker B\", and you can rename them.</li>\n<li><strong>Create minutes.</strong> Choose sections such as agenda, decisions, and action items. The on-device AI writes the minutes, and you can edit them in the app. You can choose the language of the minutes separately.</li>\n<li><strong>Share only what you choose.</strong> Text, PDF, and document files are shared or saved only when you do it.</li>\n</ol>\n<h2>When the app goes online</h2>\n<ul>\n<li><strong>The first time:</strong> to download speech recognition data for your conversation language and the speaker separation model. These are downloads only; no audio is sent.</li>\n<li><strong>High-accuracy minutes AI on Mac:</strong> on a supported Mac, VOIQL shows the download size (about 15 GB) and asks before downloading.</li>\n<li><strong>iCloud sync (VOIQL Pro):</strong> only if you turn it on, data syncs through your own iCloud between devices signed in to the same Apple Account. It is off by default.</li>\n</ul>\n<p>See the <a href=\"/en/privacy\">Privacy Policy</a> for details.</p>\n<h2>Before you rely on it</h2>\n<ul>\n<li>Minutes need a device that supports on-device AI. Transcription works on other devices too.</li>\n<li>Check your organization's rules for recording meetings.</li>\n<li>Transcription and speaker labels can contain mistakes, depending on the room and how people speak. Tap a line to replay that part and check important points.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: Transcribe &amp; Minutes</strong> turns conversations of 2 to 5 people into transcripts by speaker and meeting minutes on iPhone, iPad, and Mac. Recording and playback are always free. Try transcription free on 3 recordings. From the 4th recording, transcription needs VOIQL Pro (one-time purchase or monthly; prices are shown in the App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">View on the App Store</a>\n<p style=\"font-size:14px;margin-bottom:0\">Learn more on the <a href=\"/en/\">VOIQL home page</a>, <a href=\"/en/support\">Support</a>, and the <a href=\"/en/privacy\">Privacy Policy</a>.</p>\n</div>"
+    },
+    {
+     "slug": "transcribe-small-meetings-by-speaker",
+     "old_slug": "transcribe-small-meetings-by-speaker",
+     "title": "How to Transcribe a Meeting or Interview of 2 to 5 People by Speaker",
+     "desc": "Tips for recording small meetings and interviews so the transcript shows who said what, and how to tidy it up afterward.",
+     "date": "2026-12-16",
+     "updated": "2026-12-16",
+     "body": "<p class=\"lead\">When you record a meeting or interview of about 2 to 5 people and want a transcript that shows who said what, how you record and how you tidy up afterward both make a difference. Here are tips for using VOIQL.</p>\n<h2>Before you record</h2>\n<ul>\n<li><strong>Place the device in the middle of the group</strong>: Try to keep everyone about the same distance from it.</li>\n<li><strong>Pick a quiet place</strong>: Avoid spots near air vents or where dishes clink. VOIQL automatically adjusts the volume and reduces noise while recording, but cleaner source audio is easier to tell apart.</li>\n<li><strong>Reduce overlapping speech</strong>: When voices overlap, it is harder to tell the speakers apart.</li>\n<li><strong>Have each person say their name first</strong>: It makes it easier to tell whose voice is whose when you name \"Speaker A\" and \"Speaker B\" later.</li>\n<li><strong>Tell everyone you are recording and get their consent</strong>: Please record only after everyone has agreed.</li>\n</ul>\n<h2>Tidy up after transcribing</h2>\n<h3>Name the speakers</h3>\n<p>Labels such as \"Speaker A\" and \"Speaker B\" can be renamed to real names afterward.</p>\n<h3>Merge a person who was split in two</h3>\n<p>If the same person was split into separate speakers, you can merge them into one. Names, speaking share, exports, and minutes you create afterward treat them as one person. You can undo the merge afterward.</p>\n<h3>Redo the separation with the number of speakers</h3>\n<p>If the number of speakers does not match reality, you can specify how many people spoke and redo the speaker separation.</p>\n<h3>Register names and terms in Custom words</h3>\n<p>Register the reading and spelling so they are applied to later transcriptions. This is handy for company names, product names, and team members' names.</p>\n<h2>Turn it into minutes</h2>\n<ul>\n<li>Choose the sections you need, such as agenda, decisions, and action items, and create minutes (requires a device that supports on-device AI).</li>\n<li>Each person's speaking share is shown too, so you can see who spoke how much.</li>\n<li>Tap a line to play from that point. You can check anything unclear by listening to the recording.</li>\n</ul>\n<h2>Good to know</h2>\n<p class=\"note\">Short interjections and overlapping speech may be split off as a different person or merged with another speaker. For important statements, listen to the recording again to check.</p>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: Transcribe &amp; Minutes</strong> turns conversations of 2 to 5 people into transcripts by speaker and meeting minutes on iPhone, iPad, and Mac. Recording and playback are always free. Try transcription free on 3 recordings. From the 4th recording, transcription needs VOIQL Pro (one-time purchase or monthly; prices are shown in the App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">View on the App Store</a>\n<p style=\"font-size:14px;margin-bottom:0\">Learn more on the <a href=\"/en/\">VOIQL home page</a>, <a href=\"/en/support\">Support</a>, and the <a href=\"/en/privacy\">Privacy Policy</a>.</p>\n</div>"
+    },
+    {
+     "slug": "record-online-meetings-on-mac",
+     "old_slug": "record-online-meetings-on-mac",
+     "title": "How to Record and Transcribe Online Meetings on Mac Without a Meeting Bot",
+     "desc": "Record the other people in an online meeting together with your own voice on your Mac, without inviting a recording bot, and transcribe it on your Mac.",
+     "date": "2026-12-08",
+     "updated": "2026-12-08",
+     "body": "<p class=\"lead\">A common way to record an online meeting is to invite a recording bot as an extra participant. VOIQL for Mac records on the Mac itself, so no one else joins the meeting. The recording is transcribed only on your Mac and can be turned into minutes.</p>\n<h2>What gets recorded</h2>\n<p>VOIQL records the sound playing on your Mac (the other people in your meeting app) together with your own voice from the microphone, in one recording. Recording, transcription, and minutes all happen on your Mac.</p>\n<h2>Step by step</h2>\n<ol>\n<li><strong>Install VOIQL on your Mac</strong> (macOS 27 or later).</li>\n<li><strong>Tell everyone you are recording</strong> and make sure they agree.</li>\n<li><strong>On the recording screen, turn on \"Also record people in online meetings\".</strong></li>\n<li><strong>The first time, allow audio recording</strong> when macOS asks.</li>\n<li><strong>Start recording when the meeting begins</strong>, and stop when it ends.</li>\n<li><strong>Transcribe and create minutes.</strong> Choose the conversation language, then create minutes if you need them.</li>\n</ol>\n<h2>Tips for a clean recording</h2>\n<ul>\n<li><strong>Use earphones</strong> so voices are not recorded twice through the speakers and the microphone.</li>\n<li><strong>Keep the meeting volume comfortable</strong>, not too low.</li>\n<li><strong>Add photos of shared slides or whiteboards</strong> after the meeting. VOIQL reads the text on your device and can use it for the minutes.</li>\n</ul>\n<h2>High-accuracy minutes on a supported Mac</h2>\n<p>On a Mac with Apple silicon, 32 GB of memory or more, and macOS 27 or later, you can use a higher-accuracy AI for minutes that runs on your Mac. The first time, VOIQL shows the download size (about 15 GB) and asks you. Only AI data is downloaded; your recordings, transcripts, and minutes are never sent.</p>\n<h2>Good to know</h2>\n<ul>\n<li>Always get consent before recording, and check the rules of your organization and meeting.</li>\n<li>Transcription can contain mistakes, depending on the connection and how people speak. Check important points by replaying the recording.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: Transcribe &amp; Minutes</strong> turns conversations of 2 to 5 people into transcripts by speaker and meeting minutes on iPhone, iPad, and Mac. Recording and playback are always free. Try transcription free on 3 recordings. From the 4th recording, transcription needs VOIQL Pro (one-time purchase or monthly; prices are shown in the App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">View on the App Store</a>\n<p style=\"font-size:14px;margin-bottom:0\">Learn more on the <a href=\"/en/\">VOIQL home page</a>, <a href=\"/en/support\">Support</a>, and the <a href=\"/en/privacy\">Privacy Policy</a>.</p>\n</div>"
+    }
+   ]
+  }
+ },
+ "de": {
+  "privacy": {
+   "title": "Datenschutzerklärung — VOIQL",
+   "desc": "Datenschutzerklärung der App VOIQL: Transkript & Protokoll.",
+   "h1": "Datenschutzerklärung",
+   "intro": "VOIQL: Transkript & Protokoll (früher „Shosu Kaigi“; die „App“) ist eine Sprachaufnahme-App für iPhone, iPad und Mac, die Gespräche auf Ihrem Gerät aufnimmt, Sprecher unterscheidet, transkribiert und Protokolle erstellt. Diese Erklärung beschreibt, welche Informationen die App wie verarbeitet. Bei Abweichungen zwischen dieser Übersetzung und der japanischen Fassung gilt die japanische Fassung.",
+   "sections": [
+    [
+     "1. Welche Informationen wir erheben",
+     "<p>\nDie App sendet oder erhebt weder Ihre Audioaufnahmen noch Transkripte, Protokolle, Ihren Namen oder andere personenbezogene Daten an Server des Entwicklers oder an Dritte.\nIhre Aufnahmen und Transkripte werden nur auf Ihrem Gerät gespeichert (und nur wenn Sie die iCloud-Synchronisierung einschalten, zusätzlich in Ihrer eigenen iCloud, die der Entwickler nicht einsehen kann).\n</p>",
+     null
+    ],
+    [
+     "2. Mikrofon und Audioaufnahme auf dem Mac",
+     "<p>Die App bittet zur Aufnahme um Zugriff auf das Mikrofon. Das Mikrofon wird nur während einer Aufnahme verwendet.</p>\n<p>\nWenn Sie auf dem Mac die Option zum Mitschneiden von Online-Meetings einschalten, bittet die App um die macOS-Berechtigung zur Audioaufnahme, um den auf Ihrem Mac wiedergegebenen Ton (z. B. aus einer Meeting-App) zusammen mit Ihrem Mikrofon in einer Aufnahme aufzuzeichnen.\nDieser Ton wird nur auf Ihrem Mac gespeichert und verarbeitet und nie übertragen. Sie können die Option auf dem Aufnahmebildschirm ausschalten; dann wird nur das Mikrofon aufgenommen.\n</p>\n<p>Bitte holen Sie vor Beginn der Aufnahme die ausdrückliche Zustimmung aller Teilnehmenden ein.</p>",
+     null
+    ],
+    [
+     "3. Kamera und Fotos",
+     "<p>\nDie App verwendet die Kamera nur, wenn Sie ein Foto hinzufügen. Aus Ihrer Fotomediathek erhält sie nur die Fotos, die Sie auswählen.\nDas Erkennen und Begradigen von Fotos sowie das Lesen von Text daraus erfolgen auf Ihrem Gerät mit integrierten Funktionen von Apple; Fotos und der gelesene Text werden nie übertragen.\nZeichnungen auf Fotos und handschriftliche Notizen (Apple Pencil, Finger oder Maus) werden ebenfalls auf Ihrem Gerät gespeichert.\nFotos sind wie andere App-Daten im iCloud-Backup enthalten und, wenn Sie sie einschalten, in der iCloud-Synchronisierung (siehe Abschnitt 4).\n</p>",
+     null
+    ],
+    [
+     "4. Verarbeitung und Speicherung von Audio, Transkripten und Protokollen",
+     "<ul>\n<li>Die Transkription nutzt die Spracherkennung von Apple auf dem Gerät. Ihre Audioaufnahmen werden nicht außerhalb der App oder an Server von Apple gesendet.</li>\n<li>Spracherkennungsdaten (nur beim ersten Mal): Wenn Sie eine Gesprächssprache zum ersten Mal verwenden, fordert die App über das System die Spracherkennungsdaten von Apple für diese Sprache an. Dafür ist einmalig eine Internetverbindung nötig. Es werden nur Sprachdaten heruntergeladen; Ihre Audioaufnahmen und Transkripte werden nie gesendet.</li>\n<li>Auch die Unterscheidung der Sprecher erfolgt auf Ihrem Gerät. Bei der ersten Nutzung lädt die App das Modell zur Sprechertrennung (keine Audiodaten) von einem externen Server (Server von Hugging Face) herunter. Dafür ist einmalig eine Internetverbindung nötig; danach funktioniert es offline. Bei dieser Verbindung werden Ihre Audioaufnahmen und Transkripte nie gesendet.</li>\n<li>Protokolle und automatische Titel für Aufnahmen werden nur mit KI erstellt, die auf Ihrem Gerät läuft (das Sprachmodell von Apple auf dem Gerät oder, auf unterstützten Macs, eine hochgenaue KI, die auf Ihrem Mac läuft). Transkripte und aus Fotos gelesener Text werden nie übertragen.</li>\n<li>Hochgenaue KI (nur Mac): Auf einem Mac mit Apple Chip, mindestens 32 GB Arbeitsspeicher und macOS 27 oder neuer zeigt die App einmalig die Downloadgröße (ca. 15 GB) an und fragt Sie. Nur wenn Sie zustimmen, lädt sie öffentlich verfügbare KI-Daten (Modellgewichte) von einem externen Server (Server von Hugging Face) herunter. Es werden nur KI-Daten heruntergeladen; Ihre Aufnahmen, Transkripte und Protokolle werden nie gesendet. Sie können diese Daten in den Einstellungen löschen und zur Standard-KI zurückkehren.</li>\n<li>iCloud-Synchronisierung (Funktion von VOIQL Pro, standardmäßig aus): Nur wenn Sie die iCloud-Synchronisierung in den Einstellungen einschalten, speichert die App Transkripte, Protokolle und Fotos (einschließlich handschriftlicher Notizen) in Ihrer eigenen iCloud (Ihrem privaten Bereich in CloudKit von Apple) und synchronisiert sie zwischen Ihrem iPhone, iPad und Mac mit demselben Apple Account. Audio wird nur synchronisiert, wenn Sie zusätzlich den separaten Schalter für Audio einschalten. Die Daten liegen in Ihrer iCloud; der Entwickler kann sie nicht einsehen, und sie laufen über keinen Server des Entwicklers. Ist die Synchronisierung aus, wird nichts synchronisiert.</li>\n<li>Wenn das iCloud-Backup in Ihren Geräteeinstellungen eingeschaltet ist, sind die Daten der App wie die anderer Apps über das Standard-Backup-System von Apple darin enthalten.</li>\n<li>Daten bleiben auf Ihrem Gerät, bis Sie sie löschen. Bei eingeschalteter iCloud-Synchronisierung bleiben auf einem anderen Gerät gelöschte Aufnahmen 30 Tage lang unter „Zuletzt gelöscht“ und können wiederhergestellt werden.</li>\n</ul>",
+     null
+    ],
+    [
+     "5. Mitteilungen",
+     "<p>\nDie App verwendet lokale Mitteilungen, z. B. wenn eine Transkription fertig ist. Dabei wird nicht mit externen Servern kommuniziert.\nBei eingeschalteter iCloud-Synchronisierung erhält die App über das System von Apple stille Änderungsmitteilungen, um Änderungen von Ihren anderen Geräten zu empfangen. Sie enthalten keine Inhalte von Aufnahmen oder Transkripten und laufen über keinen Server des Entwicklers.\n</p>",
+     null
+    ],
+    [
+     "6. Teilen mit anderen Apps",
+     "<p>\nSie können Audiodateien, Transkripte und Protokolle (Text, PDF, Dokumentdateien, mit Fotos) über die Standardfunktion zum Teilen an Apps Ihrer Wahl senden. Das geschieht nur, wenn Sie es tun.\nBitte beachten Sie die Datenschutzerklärung der jeweiligen App.\n</p>",
+     null
+    ],
+    [
+     "7. Käufe",
+     "<p>\nAufnahme, Wiedergabe sowie das Speichern und Teilen von Audiodateien sind kostenlos. Die Transkription ist für 3 Aufnahmen kostenlos; ab der 4. Aufnahme ist „VOIQL Pro“ nötig (Einmalkauf oder sich automatisch verlängerndes Monatsabo).\nKäufe erfolgen über das In-App-Kaufsystem von Apple (StoreKit). Zahlungsinformationen werden von Apple verwaltet; die App und der Entwickler erhalten nie Kartennummern oder andere Zahlungsdaten.\nDas Monatsabo können Sie in den Einstellungen der App oder in den Abo-Einstellungen von Apple prüfen oder kündigen.\n</p>",
+     null
+    ],
+    [
+     "8. Werbung und Tracking (in der App)",
+     "<p>\nDie App enthält keine Werbung von Dritten und keine Analysewerkzeuge, die Ihr Verhalten verfolgen.\nIn der kostenlosen Version auf iPhone und iPad wird unten auf dem Bildschirm nur ein kleiner Hinweis auf eine andere App des Entwicklers (MyCIRQL) angezeigt. In VOIQL Pro und auf dem Mac erscheint er nicht. Für diesen Hinweis werden keine Informationen gesendet.\n</p>",
+     null
+    ],
+    [
+     "9. Zu dieser Website (Analyse und Cookies)",
+     "<p>\nDiese Website (https://voiql.kulql.com/ und die Seiten darunter, einschließlich dieser Seite) verwendet Google Analytics (GA4), einen Analysedienst der Google LLC, um zu verstehen, wie die Website genutzt wird. Dies geschieht nur, wenn Sie im Cookie-Hinweis „Zustimmen“ wählen. Bis zu Ihrer Zustimmung wird kein Google-Skript geladen und kein Cookie gespeichert.\n</p>\n<ul>\n<li><strong>Erhobene Informationen</strong>: besuchte Seiten, wie Sie auf die Website gekommen sind (verweisender Link), Geräte- und Browsertyp, ungefähre Region und Linkklicks. Cookies dienen dazu, Besucher zu unterscheiden; Informationen, die Sie direkt identifizieren, wie Name oder Kontaktdaten, werden nicht gesendet.</li>\n<li><strong>Zweck</strong>: zu erfahren, welche Seiten gelesen werden, und die Website zu verbessern. Keine Nutzung für Werbung.</li>\n<li><strong>Empfänger und Speicherdauer</strong>: Die Informationen werden an die Google LLC (USA) gesendet und dort gespeichert. Die Speicherdauer bei Google beträgt 14 Monate. Wie Google sie verwendet, lesen Sie auf <a href=\"https://policies.google.com/technologies/partner-sites?hl=de\" target=\"_blank\" rel=\"noopener\">der Seite von Google</a>.</li>\n<li><strong>Rechtsgrundlage</strong>: Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; für das Speichern von Cookies § 25 Abs. 1 TDDDG).</li>\n<li><strong>Ablehnen oder Widerruf</strong>: Wenn Sie „Ablehnen“ wählen, findet keine Analyse statt. Um Ihre Wahl später zu ändern, drücken Sie unten auf „Cookie-Einstellungen“. Wenn Sie „Ablehnen“ wählen, werden die Google-Analytics-Cookies gelöscht. Ihre Wahl wird in Ihrem Browser gespeichert.</li>\n</ul>\n<p>\nDie App selbst führt keine Analyse durch (Abschnitt 8). Diese Analyse betrifft nur Besuche der Website. Aufnahmen, Transkripte und Protokolle werden nie gesendet.\n</p>\n<p><a href=\"#\" data-cookie-settings>Cookie-Einstellungen</a></p>",
+     "site-analytics"
+    ],
+    [
+     "10. Kinder",
+     "<p>Die App richtet sich an keine bestimmte Altersgruppe und erhebt nicht wissentlich personenbezogene Daten von Kindern unter 13 Jahren (oder unter dem nach dem Recht Ihres Landes maßgeblichen Alter).</p>",
+     null
+    ],
+    [
+     "11. Änderungen dieser Erklärung",
+     "<p>Diese Erklärung kann sich aufgrund geänderter Gesetze oder neuer Funktionen ändern. Bei wichtigen Änderungen aktualisieren wir das Datum „Zuletzt aktualisiert“ auf dieser Seite.</p>",
+     null
+    ],
+    [
+     "12. Kontakt",
+     "<p>Bei Fragen zu dieser Erklärung schreiben Sie bitte an <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a> (Betreiber: KULQL).</p>",
+     null
+    ]
+   ]
+  },
+  "support": {
+   "title": "Support — VOIQL",
+   "desc": "Support — VOIQL",
+   "h1": "Support",
+   "sections": [
+    [
+     "Kontakt",
+     "<p>Schreiben Sie an <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a> (gerne auf Englisch oder Japanisch). Bitte nennen Sie Ihr Gerät (iPhone, iPad oder Mac), die Betriebssystemversion und was passiert ist.</p>\n<p>Bitte senden Sie keine Aufnahmen oder Transkripte mit personenbezogenen Daten anderer Personen.</p>",
+     null
+    ],
+    [
+     "Häufige Fragen",
+     "<div class=\"faq\">\n<h3>Wird mein Audio irgendwohin gesendet?</h3>\n<p>Nein. Aufnahme, Transkription, Sprechertrennung und Protokolle entstehen auf Ihrem Gerät. Ihre Aufnahmen, Transkripte und Protokolle werden nie an externe KI oder an den Entwickler gesendet. Die App geht nur online, um Sprach- und KI-Daten herunterzuladen und – wenn Sie die iCloud-Synchronisierung einschalten – um in Ihrer eigenen iCloud zu speichern.</p>\n<h3>Warum braucht die App beim ersten Mal Internet?</h3>\n<p>Um Daten herunterzuladen, die auf Ihrem Gerät laufen: die Spracherkennungsdaten von Apple für Ihre Gesprächssprache und das Modell zur Sprechertrennung. Es wird nur heruntergeladen.</p>\n<h3>Welche Sprachen werden unterstützt?</h3>\n<p>Gespräche auf Deutsch, Englisch (USA), Französisch, Koreanisch, Chinesisch (traditionell) und Japanisch. Die Sprache des Protokolls können Sie getrennt wählen. Ihr Gerät muss die Gesprächssprache unterstützen.</p>\n<h3>Was ist kostenlos?</h3>\n<p>Aufnahme, Wiedergabe sowie Speichern und Teilen von Audiodateien sind immer kostenlos. Die Transkription ist für 3 Aufnahmen mit allen Funktionen kostenlos. Sehr kurze Aufnahmen zählen nicht mit.</p>\n<h3>Was enthält VOIQL Pro?</h3>\n<p>Unbegrenzte Transkription und Protokolle für alle Aufnahmen, Kopieren und Export sowie iCloud-Synchronisierung. Wählen Sie Einmalkauf oder Monatsabo; beide enthalten dieselben Funktionen. Die Preise sehen Sie im App Store.</p>\n<h3>Wie stelle ich meinen Kauf auf einem anderen Gerät wieder her?</h3>\n<p>Öffnen Sie in der App die Einstellungen und tippen Sie auf „Käufe wiederherstellen“, während Sie mit demselben Apple Account angemeldet sind.</p>\n<h3>Wie kündige ich das Monatsabo?</h3>\n<p>Öffnen Sie in der App die Einstellungen und wählen Sie die Abo-Verwaltung, oder gehen Sie in den Einstellungen Ihres App-Store-Accounts zu „Abonnements“. Kündigen Sie mindestens 24 Stunden vor Ende des laufenden Zeitraums, um die nächste Abbuchung zu vermeiden.</p>\n<h3>Warum gibt es auf meinem Gerät keine Protokolle?</h3>\n<p>Protokolle brauchen ein Gerät, das KI auf dem Gerät unterstützt. Die Transkription funktioniert trotzdem.</p>\n<h3>Wie nutze ich die hochgenaue Protokoll-KI auf dem Mac?</h3>\n<p>Sie ist auf einem Mac mit Apple Chip, mindestens 32 GB Arbeitsspeicher und macOS 27 oder neuer verfügbar. Beim ersten Mal fragt die App, bevor ca. 15 GB KI-Daten heruntergeladen werden. In den Einstellungen können Sie zurückwechseln oder die Daten löschen.</p>\n<h3>Wie funktioniert die iCloud-Synchronisierung?</h3>\n<p>Mit VOIQL Pro schalten Sie die iCloud-Synchronisierung in den Einstellungen auf jedem Gerät mit demselben Apple Account ein. Transkripte, Protokolle und Fotos werden abgeglichen; Audio hat einen eigenen Schalter. Die Daten liegen in Ihrer eigenen iCloud.</p>\n<h3>Kann ich ein Online-Meeting auf dem Mac aufnehmen?</h3>\n<p>Ja. Schalten Sie auf dem Aufnahmebildschirm die Option zum Mitschneiden von Online-Meetings ein und erlauben Sie die Audioaufnahme, wenn macOS fragt. Kopfhörer werden empfohlen, damit Stimmen nicht doppelt aufgenommen werden.</p>\n</div>",
+     null
+    ],
+    [
+     "Weitere Informationen",
+     "<p><a href=\"/de/privacy\">Datenschutzerklärung</a> / <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\">Nutzungsbedingungen (Standard-EULA)</a> / <a href=\"#\" data-cookie-settings>Cookie-Einstellungen</a></p>",
+     null
+    ]
+   ]
+  },
+  "guide": {
+   "title": "Ratgeber | VOIQL: Transkript & Protokoll",
+   "desc": "Ratgeber zum Aufnehmen, Transkribieren und Erstellen von Protokollen auf Ihrem Gerät mit VOIQL.",
+   "h1": "Ratgeber",
+   "lead": "Ratgeber zum Aufnehmen, Transkribieren und Erstellen von Protokollen mit VOIQL.",
+   "articles": [
+    {
+     "slug": "transcribe-confidential-meetings-on-device",
+     "old_slug": "transcribe-confidential-meetings-on-device",
+     "title": "Vertrauliche Besprechungen auf dem Gerät transkribieren – ohne Cloud-KI (iPhone & Mac)",
+     "desc": "So nehmen Sie vertrauliche Besprechungen auf Ihrem iPhone, iPad oder Mac auf, transkribieren sie und erstellen Protokolle – alles auf dem Gerät. Und was Sie bei jedem Transkriptionstool prüfen sollten.",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">Manche Gespräche sollen Ihr Gerät nicht verlassen: vertrauliche Projektbesprechungen, Personalgespräche oder Kundentermine unter Geheimhaltung. Dieser Ratgeber zeigt, wie Sie solche Gespräche ganz auf Ihrem iPhone, iPad oder Mac aufnehmen, transkribieren und zu Protokollen machen – und was Sie vorher prüfen sollten. Spezielle Geräte brauchen Sie dafür nicht.</p>\n<h2>Drei Fragen an jedes Transkriptionstool</h2>\n<ol>\n<li><strong>Wo wird das Audio in Text umgewandelt?</strong> Manche Tools laden das Audio auf einen Server hoch, andere transkribieren auf dem Gerät.</li>\n<li><strong>Wo entsteht die Zusammenfassung?</strong> Auch wenn die Transkription lokal läuft, kann ein Tool den Text für die Zusammenfassung an eine Online-KI senden.</li>\n<li><strong>Wo wird alles gespeichert oder synchronisiert?</strong> Prüfen Sie, welche Cloud genutzt wird und wer darauf Zugriff hat.</li>\n</ol>\n<h2>So funktioniert es in VOIQL</h2>\n<p>VOIQL nimmt auf, unterscheidet die Sprecher, transkribiert und erstellt Protokolle auf Ihrem Gerät. Ihre Aufnahmen, Transkripte und Protokolle werden nie an externe KI oder an den Entwickler gesendet.</p>\n<ol>\n<li><strong>Erst die Zustimmung, dann die Aufnahme.</strong> Vergewissern Sie sich vor der Aufnahme, dass alle Beteiligten einverstanden sind.</li>\n<li><strong>Sprache des Gesprächs wählen und transkribieren.</strong> Deutsch, Englisch (USA), Französisch, Koreanisch, Chinesisch (traditionell) oder Japanisch. Das Transkript ist nach Sprechern beschriftet, etwa „Person A“ und „Person B“; die Namen können Sie ändern.</li>\n<li><strong>Protokoll erstellen.</strong> Wählen Sie Abschnitte wie Tagesordnung, Beschlüsse und Aufgaben. Die KI auf dem Gerät schreibt das Protokoll, und Sie können es in der App bearbeiten. Die Sprache des Protokolls können Sie getrennt wählen.</li>\n<li><strong>Nur teilen, was Sie möchten.</strong> Text, PDF und Dokumentdateien werden nur geteilt oder gespeichert, wenn Sie es selbst tun.</li>\n</ol>\n<h2>Wann die App online geht</h2>\n<ul>\n<li><strong>Beim ersten Mal:</strong> um die Spracherkennungsdaten für die Sprache des Gesprächs und das Modell zur Sprechertrennung herunterzuladen. Es wird nur heruntergeladen; es wird kein Audio gesendet.</li>\n<li><strong>Genauere KI für Protokolle auf dem Mac:</strong> Auf einem geeigneten Mac zeigt VOIQL die Downloadgröße (ca. 15 GB) und fragt vor dem Download.</li>\n<li><strong>iCloud-Synchronisierung (VOIQL Pro):</strong> Nur wenn Sie sie einschalten, werden die Daten über Ihre eigene iCloud zwischen Geräten mit demselben Apple Account abgeglichen. Standardmäßig ist sie aus.</li>\n</ul>\n<p>Einzelheiten finden Sie in der <a href=\"/de/privacy\">Datenschutzerklärung</a>.</p>\n<h2>Bevor Sie sich darauf verlassen</h2>\n<ul>\n<li>Für Protokolle brauchen Sie ein Gerät, das KI auf dem Gerät unterstützt. Die Transkription funktioniert auch auf anderen Geräten.</li>\n<li>Prüfen Sie die Regeln Ihrer Organisation zur Aufnahme von Besprechungen.</li>\n<li>Transkript und Sprecherzuordnung können je nach Raum und Sprechweise Fehler enthalten. Tippen Sie auf eine Zeile, um die Stelle erneut anzuhören, und prüfen Sie wichtige Punkte.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: Transkript &amp; Protokoll</strong> macht aus Gesprächen von 2 bis 5 Personen Transkripte nach Sprechern und Protokolle – auf iPhone, iPad und Mac. Aufnahme und Wiedergabe sind immer kostenlos. Transkription für 3 Aufnahmen kostenlos testen. Ab der 4. Aufnahme braucht die Transkription VOIQL Pro (Einmalkauf oder monatlich; die Preise sehen Sie im App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">Im App Store ansehen</a>\n<p style=\"font-size:14px;margin-bottom:0\">Mehr auf der <a href=\"/de/\">VOIQL Startseite</a>, im <a href=\"/de/support\">Support</a> und in der <a href=\"/de/privacy\">Datenschutzerklärung</a>.</p>\n</div>"
+    },
+    {
+     "slug": "transcribe-small-meetings-by-speaker",
+     "old_slug": "transcribe-small-meetings-by-speaker",
+     "title": "So transkribieren Sie Besprechungen und Gespräche mit 2 bis 5 Personen nach Sprechern",
+     "desc": "Tipps für Aufnahmen kleiner Besprechungen und Gespräche, damit das Transkript zeigt, wer was gesagt hat – und wie Sie es danach ordnen.",
+     "date": "2026-12-16",
+     "updated": "2026-12-16",
+     "body": "<p class=\"lead\">Wenn Sie eine Besprechung oder ein Gespräch mit etwa 2 bis 5 Personen aufnehmen und ein Transkript wünschen, das zeigt, wer was gesagt hat, kommt es auf die Aufnahme und auf das Nachbearbeiten an. Hier sind Tipps für die Nutzung von VOIQL.</p>\n<h2>Vor der Aufnahme</h2>\n<ul>\n<li><strong>Legen Sie das Gerät in die Mitte der Gruppe</strong>: Alle sollten möglichst gleich weit entfernt sein.</li>\n<li><strong>Wählen Sie einen ruhigen Ort</strong>: Meiden Sie Stellen nahe Lüftungsöffnungen oder mit klapperndem Geschirr. VOIQL passt die Lautstärke bei der Aufnahme automatisch an und mindert Rauschen, aber sauberer Ton lässt sich leichter zuordnen.</li>\n<li><strong>Vermeiden Sie gleichzeitiges Sprechen</strong>: Wenn sich Stimmen überlagern, ist es schwerer, die Sprecher zu unterscheiden.</li>\n<li><strong>Lassen Sie zu Beginn jede Person ihren Namen sagen</strong>: So erkennen Sie später leichter, wessen Stimme „Person A“ und „Person B“ ist, wenn Sie die Namen vergeben.</li>\n<li><strong>Sagen Sie allen, dass Sie aufnehmen, und holen Sie ihr Einverständnis ein</strong>: Bitte nehmen Sie erst auf, wenn alle zugestimmt haben.</li>\n</ul>\n<h2>Nach der Transkription ordnen</h2>\n<h3>Sprechern Namen geben</h3>\n<p>Beschriftungen wie „Person A“ und „Person B“ können Sie nachträglich in echte Namen umbenennen.</p>\n<h3>Dieselbe Person zusammenführen, wenn sie aufgeteilt wurde</h3>\n<p>Wurde dieselbe Person als mehrere Sprecher erkannt, können Sie sie zu einer Person zusammenführen. Name, Gesprächsanteil, Exporte und später erstellte Protokolle behandeln sie dann als eine Person. Das Zusammenführen lässt sich wieder rückgängig machen.</p>\n<h3>Mit der Anzahl der Sprecher neu zuordnen</h3>\n<p>Stimmt die Zahl der Sprecher nicht, können Sie die Anzahl der Sprechenden angeben und die Sprechertrennung erneut durchführen.</p>\n<h3>Namen und Fachbegriffe unter „Eigene Wörter“ registrieren</h3>\n<p>Registrieren Sie Aussprache und Schreibweise, damit sie bei späteren Transkriptionen berücksichtigt werden. Praktisch für Firmennamen, Produktnamen und Namen von Teammitgliedern.</p>\n<h2>Zum Protokoll zusammenfassen</h2>\n<ul>\n<li>Wählen Sie die Abschnitte, die Sie brauchen, etwa Tagesordnung, Beschlüsse und Aufgaben, und erstellen Sie ein Protokoll (erfordert ein Gerät, das KI auf dem Gerät unterstützt).</li>\n<li>Der Gesprächsanteil jeder Person wird ebenfalls angezeigt, sodass Sie sehen, wer wie viel gesprochen hat.</li>\n<li>Tippen Sie auf eine Zeile, um ab dieser Stelle abzuspielen. Unklares können Sie in der Aufnahme nachhören.</li>\n</ul>\n<h2>Gut zu wissen</h2>\n<p class=\"note\">Kurze Zwischenrufe und überlagerte Stellen werden manchmal als eigene Person abgetrennt oder einem anderen Sprecher zugeordnet. Prüfen Sie wichtige Aussagen, indem Sie die Aufnahme erneut anhören.</p>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: Transkript &amp; Protokoll</strong> macht aus Gesprächen von 2 bis 5 Personen Transkripte nach Sprechern und Protokolle – auf iPhone, iPad und Mac. Aufnahme und Wiedergabe sind immer kostenlos. Transkription für 3 Aufnahmen kostenlos testen. Ab der 4. Aufnahme braucht die Transkription VOIQL Pro (Einmalkauf oder monatlich; die Preise sehen Sie im App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">Im App Store ansehen</a>\n<p style=\"font-size:14px;margin-bottom:0\">Mehr auf der <a href=\"/de/\">VOIQL Startseite</a>, im <a href=\"/de/support\">Support</a> und in der <a href=\"/de/privacy\">Datenschutzerklärung</a>.</p>\n</div>"
+    },
+    {
+     "slug": "record-online-meetings-on-mac",
+     "old_slug": "record-online-meetings-on-mac",
+     "title": "Online-Meetings auf dem Mac ohne Meeting-Bot aufnehmen und transkribieren",
+     "desc": "So nehmen Sie die anderen Teilnehmenden eines Online-Meetings zusammen mit Ihrer eigenen Stimme auf dem Mac auf – ohne einen Aufnahme-Bot einzuladen – und transkribieren alles auf dem Mac.",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">Online-Meetings werden oft aufgenommen, indem man einen Aufnahme-Bot als zusätzlichen Teilnehmer einlädt. VOIQL für Mac nimmt direkt auf dem Mac auf, daher kommt niemand Zusätzliches ins Meeting. Die Aufnahme wird nur auf Ihrem Mac transkribiert und kann zu einem Protokoll werden. Zusätzliche Geräte brauchen Sie nicht.</p>\n<h2>Was aufgenommen wird</h2>\n<p>VOIQL nimmt den Ton auf, der auf Ihrem Mac abgespielt wird (die anderen Teilnehmenden in Ihrer Meeting-App), zusammen mit Ihrer eigenen Stimme über das Mikrofon – in einer Aufnahme. Aufnahme, Transkription und Protokoll entstehen auf Ihrem Mac.</p>\n<h2>Schritt für Schritt</h2>\n<ol>\n<li><strong>Installieren Sie VOIQL auf Ihrem Mac</strong> (macOS 27 oder neuer).</li>\n<li><strong>Sagen Sie allen, dass Sie aufnehmen,</strong> und vergewissern Sie sich, dass alle einverstanden sind.</li>\n<li><strong>Schalten Sie im Aufnahmebildschirm „Auch Teilnehmende in Online-Meetings aufnehmen“ ein.</strong></li>\n<li><strong>Erlauben Sie beim ersten Mal die Audioaufnahme,</strong> wenn macOS danach fragt.</li>\n<li><strong>Starten Sie die Aufnahme zu Beginn des Meetings</strong> und beenden Sie sie am Ende.</li>\n<li><strong>Transkribieren und Protokoll erstellen.</strong> Wählen Sie die Sprache des Gesprächs und erstellen Sie bei Bedarf ein Protokoll.</li>\n</ol>\n<h2>Tipps für eine saubere Aufnahme</h2>\n<ul>\n<li><strong>Nutzen Sie Kopfhörer,</strong> damit Stimmen nicht doppelt über Lautsprecher und Mikrofon aufgenommen werden.</li>\n<li><strong>Stellen Sie die Lautstärke des Meetings angenehm ein,</strong> nicht zu leise.</li>\n<li><strong>Fügen Sie nach dem Meeting Fotos von geteilten Folien oder Whiteboards hinzu.</strong> VOIQL liest den Text auf Ihrem Gerät und kann ihn für das Protokoll nutzen.</li>\n</ul>\n<h2>Genauere Protokolle auf einem geeigneten Mac</h2>\n<p>Auf einem Mac mit Apple Chip, mindestens 32 GB Arbeitsspeicher und macOS 27 oder neuer können Sie eine genauere KI für Protokolle nutzen, die auf Ihrem Mac läuft. Beim ersten Mal zeigt VOIQL die Downloadgröße (ca. 15 GB) und fragt Sie. Es werden nur KI-Daten heruntergeladen; Ihre Aufnahmen, Transkripte und Protokolle werden nie gesendet.</p>\n<h2>Gut zu wissen</h2>\n<ul>\n<li>Holen Sie vor jeder Aufnahme die Zustimmung ein und prüfen Sie die Regeln Ihrer Organisation und des Meetings.</li>\n<li>Das Transkript kann je nach Verbindung und Sprechweise Fehler enthalten. Prüfen Sie wichtige Punkte, indem Sie die Aufnahme erneut anhören.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: Transkript &amp; Protokoll</strong> macht aus Gesprächen von 2 bis 5 Personen Transkripte nach Sprechern und Protokolle – auf iPhone, iPad und Mac. Aufnahme und Wiedergabe sind immer kostenlos. Transkription für 3 Aufnahmen kostenlos testen. Ab der 4. Aufnahme braucht die Transkription VOIQL Pro (Einmalkauf oder monatlich; die Preise sehen Sie im App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">Im App Store ansehen</a>\n<p style=\"font-size:14px;margin-bottom:0\">Mehr auf der <a href=\"/de/\">VOIQL Startseite</a>, im <a href=\"/de/support\">Support</a> und in der <a href=\"/de/privacy\">Datenschutzerklärung</a>.</p>\n</div>"
+    }
+   ]
+  }
+ },
+ "fr": {
+  "privacy": {
+   "title": "Politique de confidentialité — VOIQL",
+   "desc": "Politique de confidentialité de l’app VOIQL : Transcription réunion.",
+   "h1": "Politique de confidentialité",
+   "intro": "VOIQL : Transcription réunion (anciennement « Shosu Kaigi » ; l’« App ») est une app d’enregistrement vocal pour iPhone, iPad et Mac qui enregistre, distingue les intervenants, transcrit et crée des comptes rendus sur votre appareil. La présente politique explique quelles informations l’App traite et comment. En cas de différence entre cette traduction et la version japonaise, la version japonaise prévaut.",
+   "sections": [
+    [
+     "1. Informations collectées",
+     "<p>\nL’App n’envoie ni ne collecte vos enregistrements audio, transcriptions, comptes rendus, votre nom ou d’autres données personnelles vers les serveurs du développeur ou vers des tiers.\nVos enregistrements et transcriptions sont stockés uniquement sur votre appareil (et, seulement si vous activez la synchronisation iCloud, également dans votre propre iCloud, que le développeur ne peut pas consulter).\n</p>",
+     null
+    ],
+    [
+     "2. Microphone et enregistrement audio sur Mac",
+     "<p>L’App demande l’accès au microphone pour enregistrer. Le microphone n’est utilisé que pendant un enregistrement.</p>\n<p>\nSur Mac, si vous activez l’option permettant d’enregistrer aussi les participants des réunions en ligne, l’App demande l’autorisation d’enregistrement audio de macOS afin d’enregistrer le son lu sur votre Mac (par exemple une app de réunion) avec votre microphone, dans un seul enregistrement.\nCe son est stocké et traité uniquement sur votre Mac et n’est jamais envoyé. Vous pouvez désactiver cette option sur l’écran d’enregistrement ; seul le microphone est alors enregistré.\n</p>\n<p>Veuillez obtenir l’accord de tous les participants avant de commencer l’enregistrement.</p>",
+     null
+    ],
+    [
+     "3. Appareil photo et photos",
+     "<p>\nL’App n’utilise l’appareil photo que lorsque vous ajoutez une photo. De votre photothèque, elle ne reçoit que les photos que vous sélectionnez.\nLa détection et le redressement des photos ainsi que la lecture du texte se font sur votre appareil avec les fonctions intégrées d’Apple ; les photos et le texte lu ne sont jamais envoyés.\nLes annotations sur les photos et les notes manuscrites (Apple Pencil, doigt ou souris) sont également stockées sur votre appareil.\nLes photos sont incluses dans la sauvegarde iCloud comme les autres données de l’App, et dans la synchronisation iCloud si vous l’activez (voir la section 4).\n</p>",
+     null
+    ],
+    [
+     "4. Traitement et stockage de l’audio, des transcriptions et des comptes rendus",
+     "<ul>\n<li>La transcription utilise la reconnaissance vocale d’Apple sur l’appareil. Votre audio n’est pas envoyé hors de l’App ni vers les serveurs d’Apple.</li>\n<li>Données de reconnaissance vocale (première fois uniquement) : la première fois que vous utilisez une langue de conversation, l’App demande, via le système, les données de reconnaissance vocale d’Apple pour cette langue. Une connexion Internet est nécessaire une seule fois. Seules des données de langue sont téléchargées ; votre audio et vos transcriptions ne sont jamais envoyés.</li>\n<li>La distinction des intervenants se fait aussi sur votre appareil. À la première utilisation, l’App télécharge le modèle de séparation des intervenants (pas de données audio) depuis un serveur externe (serveurs de Hugging Face). Une connexion Internet est nécessaire une seule fois ; ensuite, cela fonctionne hors ligne. Votre audio et vos transcriptions ne sont jamais envoyés lors de cette connexion.</li>\n<li>Les comptes rendus et les titres automatiques des enregistrements sont créés uniquement par une IA qui fonctionne sur votre appareil (le modèle de langage d’Apple sur l’appareil ou, sur les Mac compatibles, une IA haute précision qui fonctionne sur votre Mac). Les transcriptions et le texte lu sur les photos ne sont jamais envoyés.</li>\n<li>IA haute précision (Mac uniquement) : sur un Mac avec puce Apple, au moins 32 Go de mémoire et macOS 27 ou ultérieur, l’App affiche une fois la taille du téléchargement (environ 15 Go) et vous demande votre accord. Ce n’est que si vous acceptez qu’elle télécharge des données d’IA publiquement disponibles (poids du modèle) depuis un serveur externe (serveurs de Hugging Face). Seules des données d’IA sont téléchargées ; vos enregistrements, transcriptions et comptes rendus ne sont jamais envoyés. Vous pouvez supprimer ces données et revenir à l’IA standard dans les réglages.</li>\n<li>Synchronisation iCloud (fonction de VOIQL Pro, désactivée par défaut) : uniquement si vous activez la synchronisation iCloud dans les réglages, l’App stocke les transcriptions, comptes rendus et photos (y compris les notes manuscrites) dans votre propre iCloud (votre espace privé dans CloudKit d’Apple) et les synchronise entre votre iPhone, iPad et Mac connectés au même compte Apple. L’audio n’est synchronisé que si vous activez aussi l’option séparée pour l’audio. Les données sont stockées dans votre iCloud ; le développeur ne peut pas les consulter et elles ne passent par aucun serveur du développeur. Si la synchronisation est désactivée, rien n’est synchronisé.</li>\n<li>Si la sauvegarde iCloud est activée dans les réglages de votre appareil, les données de l’App y sont incluses comme celles des autres apps, via le système de sauvegarde standard d’Apple.</li>\n<li>Les données restent sur votre appareil jusqu’à ce que vous les supprimiez. Avec la synchronisation iCloud, les enregistrements supprimés sur un autre appareil restent 30 jours dans « Supprimés récemment » et peuvent être restaurés.</li>\n</ul>",
+     null
+    ],
+    [
+     "5. Notifications",
+     "<p>\nL’App utilise des notifications locales, par exemple lorsqu’une transcription est terminée. Elles ne communiquent avec aucun serveur externe.\nAvec la synchronisation iCloud, l’App reçoit, via le système d’Apple, des notifications de modification silencieuses afin de récupérer les changements de vos autres appareils. Elles ne contiennent aucun contenu d’enregistrement ou de transcription et ne passent par aucun serveur du développeur.\n</p>",
+     null
+    ],
+    [
+     "6. Partage avec d’autres apps",
+     "<p>\nVous pouvez partager des fichiers audio, des transcriptions et des comptes rendus (texte, PDF, documents, avec photos) avec les apps de votre choix grâce à la fonction de partage standard. Cela n’a lieu que lorsque vous le faites.\nVeuillez consulter la politique de confidentialité de chaque app destinataire.\n</p>",
+     null
+    ],
+    [
+     "7. Achats",
+     "<p>\nL’enregistrement, la lecture ainsi que l’enregistrement et le partage des fichiers audio sont gratuits. La transcription est gratuite pour 3 enregistrements ; à partir du 4e, « VOIQL Pro » est nécessaire (achat unique ou abonnement mensuel à renouvellement automatique).\nLes achats passent par le système d’achat intégré d’Apple (StoreKit). Les informations de paiement sont gérées par Apple ; l’App et le développeur ne reçoivent jamais de numéro de carte ni d’autres données de paiement.\nVous pouvez vérifier ou résilier l’abonnement mensuel depuis les réglages de l’App ou depuis les réglages d’abonnement d’Apple.\n</p>",
+     null
+    ],
+    [
+     "8. Publicité et suivi (dans l’App)",
+     "<p>\nL’App ne contient aucune publicité de tiers ni aucun outil d’analyse qui suit votre comportement.\nDans la version gratuite sur iPhone et iPad, seule une petite mention d’une autre app du développeur (MyCIRQL) s’affiche en bas de l’écran. Elle n’apparaît pas avec VOIQL Pro ni sur Mac. Aucune information n’est envoyée pour l’afficher.\n</p>",
+     null
+    ],
+    [
+     "9. À propos de ce site web (mesure d’audience et cookies)",
+     "<p>\nCe site web (https://voiql.kulql.com/ et les pages qui en dépendent, y compris cette page) utilise Google Analytics (GA4), un service de mesure d’audience de Google LLC, pour comprendre comment il est consulté. Il n’est utilisé que si vous choisissez « Accepter » dans l’avis relatif aux cookies. Tant que vous n’avez pas accepté, aucun script de Google n’est chargé et aucun cookie n’est enregistré.\n</p>\n<ul>\n<li><strong>Informations collectées</strong> : pages consultées, provenance (lien référent), type d’appareil et de navigateur, région approximative et clics sur les liens. Des cookies servent à distinguer les visiteurs, mais aucune information vous identifiant directement, comme votre nom ou vos coordonnées, n’est envoyée.</li>\n<li><strong>Finalité</strong> : savoir quelles pages sont lues et améliorer le site. Aucune utilisation publicitaire.</li>\n<li><strong>Destinataire et durée de conservation</strong> : les informations sont envoyées à Google LLC (États-Unis) et conservées par elle pendant 14 mois. Pour savoir comment Google les utilise, consultez <a href=\"https://policies.google.com/technologies/partner-sites?hl=fr\" target=\"_blank\" rel=\"noopener\">la page de Google</a>.</li>\n<li><strong>Base légale</strong> : votre consentement (pour les utilisateurs en Europe, article 6, paragraphe 1, point a du RGPD).</li>\n<li><strong>Refus ou retrait</strong> : si vous choisissez « Refuser », aucune mesure d’audience n’est effectuée. Pour modifier votre choix plus tard, appuyez sur « Paramètres des cookies » ci-dessous. Choisir « Refuser » supprime les cookies de Google Analytics. Votre choix est enregistré dans votre navigateur.</li>\n</ul>\n<p>\nL’App elle-même n’effectue aucune mesure d’audience (section 8). Cette mesure ne concerne que les visites du site. Les enregistrements, transcriptions et comptes rendus ne sont jamais envoyés.\n</p>\n<p><a href=\"#\" data-cookie-settings>Paramètres des cookies</a></p>",
+     "site-analytics"
+    ],
+    [
+     "10. Enfants",
+     "<p>L’App ne s’adresse à aucune tranche d’âge particulière et ne collecte pas sciemment de données personnelles d’enfants de moins de 13 ans (ou de l’âge fixé par la loi de votre pays).</p>",
+     null
+    ],
+    [
+     "11. Modifications de cette politique",
+     "<p>Cette politique peut évoluer en raison de changements législatifs ou de nouvelles fonctions. En cas de changement important, nous mettrons à jour la date de « Dernière mise à jour » sur cette page.</p>",
+     null
+    ],
+    [
+     "12. Contact",
+     "<p>Pour toute question sur cette politique, écrivez à <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a> (exploitant : KULQL).</p>",
+     null
+    ]
+   ]
+  },
+  "support": {
+   "title": "Assistance — VOIQL",
+   "desc": "Assistance — VOIQL",
+   "h1": "Assistance",
+   "sections": [
+    [
+     "Contact",
+     "<p>Écrivez à <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a> (en anglais ou en japonais de préférence). Indiquez votre appareil (iPhone, iPad ou Mac), la version du système et ce qui s’est passé.</p>\n<p>Merci de ne pas envoyer d’enregistrements ni de transcriptions contenant des données personnelles d’autres personnes.</p>",
+     null
+    ],
+    [
+     "Questions fréquentes",
+     "<div class=\"faq\">\n<h3>Mon audio est-il envoyé quelque part ?</h3>\n<p>Non. L’enregistrement, la transcription, la distinction des intervenants et les comptes rendus se font sur votre appareil. Vos enregistrements, transcriptions et comptes rendus ne sont jamais envoyés à une IA externe ni au développeur. L’app ne se connecte que pour télécharger des données de langue et d’IA et, si vous activez la synchronisation iCloud, pour enregistrer dans votre propre iCloud.</p>\n<h3>Pourquoi l’app a-t-elle besoin d’Internet la première fois ?</h3>\n<p>Pour télécharger des données qui fonctionnent sur votre appareil : les données de reconnaissance vocale d’Apple pour votre langue de conversation et le modèle de séparation des intervenants. Il s’agit uniquement de téléchargements.</p>\n<h3>Quelles langues sont prises en charge ?</h3>\n<p>Les conversations en français, anglais (États-Unis), allemand, coréen, chinois (traditionnel) et japonais. Vous pouvez choisir séparément la langue du compte rendu. Votre appareil doit prendre en charge la langue de conversation.</p>\n<h3>Qu’est-ce qui est gratuit ?</h3>\n<p>L’enregistrement, la lecture ainsi que l’enregistrement et le partage des fichiers audio sont toujours gratuits. La transcription est gratuite sur 3 enregistrements, avec toutes les fonctions. Les enregistrements très courts ne comptent pas.</p>\n<h3>Que comprend VOIQL Pro ?</h3>\n<p>Transcription et comptes rendus illimités sur tous les enregistrements, copie et export, et synchronisation iCloud. Choisissez un achat unique ou un abonnement mensuel ; les deux offrent les mêmes fonctions. Les prix sont indiqués sur l’App Store.</p>\n<h3>Comment restaurer mon achat sur un autre appareil ?</h3>\n<p>Ouvrez les réglages de l’app et touchez « Restaurer les achats » en étant connecté avec le même compte Apple.</p>\n<h3>Comment résilier l’abonnement mensuel ?</h3>\n<p>Ouvrez les réglages de l’app et choisissez la gestion de l’abonnement, ou allez dans Abonnements dans les réglages de votre compte App Store. Résiliez au moins 24 heures avant la fin de la période en cours pour éviter le prélèvement suivant.</p>\n<h3>Pourquoi les comptes rendus ne sont-ils pas disponibles sur mon appareil ?</h3>\n<p>Les comptes rendus nécessitent un appareil compatible avec l’IA sur l’appareil. La transcription fonctionne quand même.</p>\n<h3>Comment utiliser l’IA haute précision sur Mac ?</h3>\n<p>Elle est disponible sur un Mac avec puce Apple, au moins 32 Go de mémoire et macOS 27 ou ultérieur. La première fois, l’app vous demande avant de télécharger environ 15 Go de données d’IA. Vous pouvez revenir en arrière ou supprimer les données dans les réglages.</p>\n<h3>Comment fonctionne la synchronisation iCloud ?</h3>\n<p>Avec VOIQL Pro, activez la synchronisation iCloud dans les réglages de chaque appareil connecté au même compte Apple. Les transcriptions, comptes rendus et photos sont synchronisés ; l’audio a une option séparée. Les données sont stockées dans votre propre iCloud.</p>\n<h3>Puis-je enregistrer une réunion en ligne sur Mac ?</h3>\n<p>Oui. Activez sur l’écran d’enregistrement l’option permettant d’enregistrer aussi les réunions en ligne, puis autorisez l’enregistrement audio quand macOS le demande. Les écouteurs sont recommandés pour que les voix ne soient pas enregistrées deux fois.</p>\n</div>",
+     null
+    ],
+    [
+     "En savoir plus",
+     "<p><a href=\"/fr/privacy\">Politique de confidentialité</a> / <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\">Conditions d’utilisation (CLUF standard)</a> / <a href=\"#\" data-cookie-settings>Paramètres des cookies</a></p>",
+     null
+    ]
+   ]
+  },
+  "guide": {
+   "title": "Guides | VOIQL : Transcription réunion",
+   "desc": "Guides pour enregistrer, transcrire et créer des comptes rendus sur votre appareil avec VOIQL.",
+   "h1": "Guides",
+   "lead": "Guides pour enregistrer, transcrire et créer des comptes rendus avec VOIQL.",
+   "articles": [
+    {
+     "slug": "transcribe-confidential-meetings-on-device",
+     "old_slug": "transcribe-confidential-meetings-on-device",
+     "title": "Transcrire des réunions confidentielles sur l’appareil, sans IA dans le cloud (iPhone et Mac)",
+     "desc": "Enregistrez, transcrivez et créez le compte rendu de réunions confidentielles entièrement sur votre iPhone, iPad ou Mac, et ce qu’il faut vérifier avant de vous fier à un outil de transcription.",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">Certaines réunions ne doivent pas quitter votre appareil : revues de projets confidentiels, entretiens RH ou rendez-vous clients sous accord de confidentialité. Ce guide explique comment les enregistrer, les transcrire et en créer le compte rendu entièrement sur votre iPhone, iPad ou Mac, et ce qu’il faut vérifier avant de commencer. Aucun équipement spécial n’est nécessaire.</p>\n<h2>Trois questions à poser à tout outil de transcription</h2>\n<ol>\n<li><strong>Où l’audio est-il transformé en texte ?</strong> Certains outils envoient l’audio sur un serveur, d’autres transcrivent sur l’appareil.</li>\n<li><strong>Où le résumé est-il créé ?</strong> Même si la transcription est locale, un outil peut envoyer le texte à une IA en ligne pour rédiger le résumé.</li>\n<li><strong>Où tout est-il stocké ou synchronisé ?</strong> Vérifiez quel cloud est utilisé et qui le contrôle.</li>\n</ol>\n<h2>Comment cela fonctionne dans VOIQL</h2>\n<p>VOIQL enregistre, distingue les intervenants, transcrit et crée les comptes rendus sur votre appareil. Vos enregistrements, transcriptions et comptes rendus ne sont jamais envoyés à une IA externe ni au développeur.</p>\n<ol>\n<li><strong>Obtenez l’accord de chacun, puis enregistrez.</strong> Assurez-vous que tous les participants sont d’accord avant de commencer l’enregistrement.</li>\n<li><strong>Choisissez la langue de la conversation et transcrivez.</strong> Français, anglais (États-Unis), allemand, coréen, chinois (traditionnel) ou japonais. La transcription est étiquetée par intervenant, par exemple « Personne A » et « Personne B », et vous pouvez les renommer.</li>\n<li><strong>Créez le compte rendu.</strong> Choisissez des sections comme l’ordre du jour, les décisions et les actions à mener. L’IA de l’appareil rédige le compte rendu, que vous pouvez modifier dans l’app. Vous pouvez choisir la langue du compte rendu séparément.</li>\n<li><strong>Ne partagez que ce que vous choisissez.</strong> Les fichiers texte, PDF et documents ne sont partagés ou enregistrés que lorsque vous le faites.</li>\n</ol>\n<h2>Quand l’app se connecte à Internet</h2>\n<ul>\n<li><strong>La première fois :</strong> pour télécharger les données de reconnaissance vocale de la langue de la conversation et le modèle de séparation des intervenants. Il s’agit uniquement de téléchargements ; aucun audio n’est envoyé.</li>\n<li><strong>IA plus précise pour les comptes rendus sur Mac :</strong> sur un Mac compatible, VOIQL indique la taille du téléchargement (environ 15 Go) et vous demande votre accord avant de télécharger.</li>\n<li><strong>Synchronisation iCloud (VOIQL Pro) :</strong> uniquement si vous l’activez, les données sont synchronisées via votre propre iCloud entre les appareils connectés au même compte Apple. Elle est désactivée par défaut.</li>\n</ul>\n<p>Pour en savoir plus, consultez la <a href=\"/fr/privacy\">Politique de confidentialité</a>.</p>\n<h2>Avant de vous y fier</h2>\n<ul>\n<li>Les comptes rendus nécessitent un appareil compatible avec l’IA sur l’appareil. La transcription fonctionne aussi sur les autres appareils.</li>\n<li>Vérifiez les règles de votre organisation concernant l’enregistrement des réunions.</li>\n<li>La transcription et l’attribution des intervenants peuvent contenir des erreurs selon la pièce et la façon de parler. Touchez une ligne pour réécouter ce passage et vérifiez les points importants.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL : Transcription réunion</strong> transforme les conversations de 2 à 5 personnes en transcriptions par intervenant et en comptes rendus, sur iPhone, iPad et Mac. L’enregistrement et la lecture sont toujours gratuits. Essayez la transcription gratuitement sur 3 enregistrements. À partir du 4e enregistrement, la transcription nécessite VOIQL Pro (achat unique ou mensuel ; les prix sont indiqués sur l’App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">Voir sur l’App Store</a>\n<p style=\"font-size:14px;margin-bottom:0\">En savoir plus sur la <a href=\"/fr/\">page d’accueil de VOIQL</a>, dans l’<a href=\"/fr/support\">Assistance</a> et la <a href=\"/fr/privacy\">Politique de confidentialité</a>.</p>\n</div>"
+    },
+    {
+     "slug": "transcribe-small-meetings-by-speaker",
+     "old_slug": "transcribe-small-meetings-by-speaker",
+     "title": "Comment transcrire par intervenant une réunion ou un entretien de 2 à 5 personnes",
+     "desc": "Des conseils pour enregistrer de petites réunions et entretiens afin que la transcription montre qui a dit quoi, et pour la mettre en ordre ensuite.",
+     "date": "2026-12-16",
+     "updated": "2026-12-16",
+     "body": "<p class=\"lead\">Lorsque vous enregistrez une réunion ou un entretien de 2 à 5 personnes environ et que vous voulez une transcription qui montre qui a dit quoi, la façon d’enregistrer et la mise en ordre qui suit comptent toutes deux. Voici des conseils pour utiliser VOIQL.</p>\n<h2>Avant d’enregistrer</h2>\n<ul>\n<li><strong>Placez l’appareil au milieu du groupe</strong> : essayez que chacun en soit à peu près à la même distance.</li>\n<li><strong>Choisissez un endroit calme</strong> : évitez les abords d’une bouche d’aération ou les endroits où la vaisselle tinte. VOIQL ajuste automatiquement le volume et réduit le bruit pendant l’enregistrement, mais un son plus propre se distingue plus facilement.</li>\n<li><strong>Réduisez les moments où l’on parle en même temps</strong> : quand les voix se chevauchent, il est plus difficile de distinguer les intervenants.</li>\n<li><strong>Faites d’abord dire son nom à chaque personne</strong> : cela aide à savoir à qui appartient chaque voix quand vous nommerez « Personne A » et « Personne B » ensuite.</li>\n<li><strong>Prévenez tout le monde que vous enregistrez et obtenez leur accord</strong> : n’enregistrez qu’une fois que chacun a donné son accord.</li>\n</ul>\n<h2>Mettre en ordre après la transcription</h2>\n<h3>Nommer les intervenants</h3>\n<p>Les étiquettes comme « Personne A » et « Personne B » peuvent être renommées plus tard avec les vrais noms.</p>\n<h3>Fusionner une personne scindée en deux</h3>\n<p>Si la même personne a été séparée en plusieurs intervenants, vous pouvez les fusionner en un seul. Le nom, la part de parole, les exports et les comptes rendus créés ensuite la traitent comme une seule personne. Vous pouvez annuler la fusion après coup.</p>\n<h3>Refaire la séparation en indiquant le nombre d’intervenants</h3>\n<p>Si le nombre d’intervenants ne correspond pas à la réalité, vous pouvez indiquer combien de personnes ont parlé et refaire la séparation des intervenants.</p>\n<h3>Enregistrer noms et termes dans Mots personnalisés</h3>\n<p>Enregistrez la prononciation et l’orthographe pour qu’elles soient appliquées aux transcriptions suivantes. Pratique pour les noms d’entreprise, de produit et des membres de l’équipe.</p>\n<h2>En faire un compte rendu</h2>\n<ul>\n<li>Choisissez les sections dont vous avez besoin, comme l’ordre du jour, les décisions et les actions, et créez un compte rendu (nécessite un appareil compatible avec l’IA sur l’appareil).</li>\n<li>La part de parole de chaque personne est aussi affichée, pour voir qui a parlé combien.</li>\n<li>Touchez une ligne pour lire l’audio à partir de ce point. Vous pouvez vérifier ce qui n’est pas clair en écoutant l’enregistrement.</li>\n</ul>\n<h2>Bon à savoir</h2>\n<p class=\"note\">Les courtes interjections et les passages où l’on parle en même temps peuvent être séparés en une autre personne ou regroupés avec un autre intervenant. Pour les propos importants, réécoutez l’enregistrement afin de vérifier.</p>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL : Transcription réunion</strong> transforme les conversations de 2 à 5 personnes en transcriptions par intervenant et en comptes rendus, sur iPhone, iPad et Mac. L’enregistrement et la lecture sont toujours gratuits. Essayez la transcription gratuitement sur 3 enregistrements. À partir du 4e enregistrement, la transcription nécessite VOIQL Pro (achat unique ou mensuel ; les prix sont indiqués sur l’App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">Voir sur l’App Store</a>\n<p style=\"font-size:14px;margin-bottom:0\">En savoir plus sur la <a href=\"/fr/\">page d’accueil de VOIQL</a>, dans l’<a href=\"/fr/support\">Assistance</a> et la <a href=\"/fr/privacy\">Politique de confidentialité</a>.</p>\n</div>"
+    },
+    {
+     "slug": "record-online-meetings-on-mac",
+     "old_slug": "record-online-meetings-on-mac",
+     "title": "Enregistrer et transcrire une visioconférence sur Mac sans robot de réunion",
+     "desc": "Enregistrez les autres participants d’une visioconférence avec votre propre voix sur votre Mac, sans inviter de robot d’enregistrement, et transcrivez le tout sur votre Mac.",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">Pour enregistrer une visioconférence, on invite souvent un robot d’enregistrement comme participant supplémentaire. VOIQL pour Mac enregistre directement sur le Mac : personne d’autre ne rejoint la réunion. L’enregistrement est transcrit uniquement sur votre Mac et peut devenir un compte rendu. Aucun équipement supplémentaire n’est nécessaire.</p>\n<h2>Ce qui est enregistré</h2>\n<p>VOIQL enregistre le son lu sur votre Mac (les autres participants dans votre app de réunion) avec votre propre voix captée par le micro, dans un seul enregistrement. L’enregistrement, la transcription et le compte rendu se font sur votre Mac.</p>\n<h2>Étape par étape</h2>\n<ol>\n<li><strong>Installez VOIQL sur votre Mac</strong> (macOS 27 ou ultérieur).</li>\n<li><strong>Prévenez tout le monde que vous enregistrez</strong> et assurez-vous que chacun est d’accord.</li>\n<li><strong>Sur l’écran d’enregistrement, activez « Enregistrer aussi les participants en visioconférence ».</strong></li>\n<li><strong>La première fois, autorisez l’enregistrement audio</strong> lorsque macOS le demande.</li>\n<li><strong>Lancez l’enregistrement au début de la réunion</strong> et arrêtez-le à la fin.</li>\n<li><strong>Transcrivez et créez le compte rendu.</strong> Choisissez la langue de la conversation, puis créez un compte rendu si besoin.</li>\n</ol>\n<h2>Conseils pour un enregistrement net</h2>\n<ul>\n<li><strong>Utilisez des écouteurs</strong> pour que les voix ne soient pas enregistrées deux fois par les haut-parleurs et le micro.</li>\n<li><strong>Réglez le volume de la réunion à un niveau confortable</strong>, pas trop bas.</li>\n<li><strong>Ajoutez après la réunion des photos des diapositives ou tableaux blancs partagés.</strong> VOIQL lit le texte sur votre appareil et peut l’utiliser pour le compte rendu.</li>\n</ul>\n<h2>Comptes rendus plus précis sur un Mac compatible</h2>\n<p>Sur un Mac avec puce Apple, au moins 32 Go de mémoire et macOS 27 ou ultérieur, vous pouvez utiliser une IA plus précise pour les comptes rendus, qui fonctionne sur votre Mac. La première fois, VOIQL indique la taille du téléchargement (environ 15 Go) et vous demande votre accord. Seules des données d’IA sont téléchargées ; vos enregistrements, transcriptions et comptes rendus ne sont jamais envoyés.</p>\n<h2>Bon à savoir</h2>\n<ul>\n<li>Obtenez toujours l’accord des participants avant d’enregistrer, et vérifiez les règles de votre organisation et de la réunion.</li>\n<li>La transcription peut contenir des erreurs selon la connexion et la façon de parler. Vérifiez les points importants en réécoutant l’enregistrement.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL : Transcription réunion</strong> transforme les conversations de 2 à 5 personnes en transcriptions par intervenant et en comptes rendus, sur iPhone, iPad et Mac. L’enregistrement et la lecture sont toujours gratuits. Essayez la transcription gratuitement sur 3 enregistrements. À partir du 4e enregistrement, la transcription nécessite VOIQL Pro (achat unique ou mensuel ; les prix sont indiqués sur l’App Store).</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">Voir sur l’App Store</a>\n<p style=\"font-size:14px;margin-bottom:0\">En savoir plus sur la <a href=\"/fr/\">page d’accueil de VOIQL</a>, dans l’<a href=\"/fr/support\">Assistance</a> et la <a href=\"/fr/privacy\">Politique de confidentialité</a>.</p>\n</div>"
+    }
+   ]
+  }
+ },
+ "ko": {
+  "privacy": {
+   "title": "개인정보 처리방침 — VOIQL",
+   "desc": "VOIQL: 녹취록과 회의록 앱의 개인정보 처리방침입니다.",
+   "h1": "개인정보 처리방침",
+   "intro": "VOIQL: 녹취록과 회의록(이전 이름 “Shosu Kaigi”, 이하 “앱”)는 기기에서 녹음, 화자 구분, 텍스트 변환, 회의록 작성을 하는 iPhone, iPad, Mac용 음성 녹음 앱입니다. 이 방침은 앱이 어떤 정보를 어떻게 다루는지 설명합니다. 이 번역본과 일본어판의 내용이 다른 경우 일본어판이 우선합니다.",
+   "sections": [
+    [
+     "1. 수집하는 정보",
+     "<p>\n앱은 녹음, 녹취록, 회의록, 이름 등 개인정보를 개발자의 서버나 제3자에게 전송하거나 수집하지 않습니다.\n녹음과 녹취록은 기기에만 저장됩니다(iCloud 동기화를 켠 경우에만 본인의 iCloud에도 저장되며, 개발자는 이를 볼 수 없습니다).\n</p>",
+     null
+    ],
+    [
+     "2. 마이크와 Mac에서의 오디오 녹음",
+     "<p>앱은 녹음을 위해 마이크 접근 권한을 요청합니다. 마이크는 녹음하는 동안에만 사용됩니다.</p>\n<p>\nMac에서 온라인 회의 참석자의 소리도 함께 녹음하는 옵션을 켜면, Mac에서 재생되는 소리(회의 앱 등)를 마이크와 함께 하나의 녹음으로 담기 위해 macOS의 오디오 녹음 권한을 요청합니다.\n이 소리는 Mac에서만 저장·처리되며 외부로 전송되지 않습니다. 녹음 화면에서 이 옵션을 끌 수 있으며, 끄면 마이크 소리만 녹음됩니다.\n</p>\n<p>녹음을 시작하기 전에 모든 참석자의 동의를 받아 주세요.</p>",
+     null
+    ],
+    [
+     "3. 카메라와 사진",
+     "<p>\n앱은 사진을 추가할 때만 카메라를 사용합니다. 사진 보관함에서는 사용자가 선택한 사진만 받습니다.\n사진의 감지·보정과 글자 읽기는 Apple의 내장 기능으로 기기에서 이루어지며, 사진과 읽은 글자는 외부로 전송되지 않습니다.\n사진 위의 그림과 손글씨 메모(Apple Pencil, 손가락 또는 마우스)도 기기에 저장됩니다.\n사진은 다른 앱 데이터와 마찬가지로 iCloud 백업에 포함되며, iCloud 동기화를 켜면 동기화 대상이 됩니다(4항 참조).\n</p>",
+     null
+    ],
+    [
+     "4. 오디오, 녹취록, 회의록의 처리와 저장",
+     "<ul>\n<li>텍스트 변환에는 Apple의 기기 내 음성 인식을 사용합니다. 오디오는 앱 외부나 Apple 서버로 전송되지 않습니다.</li>\n<li>음성 인식 데이터(처음 한 번만): 대화 언어를 처음 사용할 때 앱은 시스템을 통해 해당 언어의 Apple 기기 내 음성 인식 데이터를 요청합니다. 이때 한 번만 인터넷 연결이 필요합니다. 언어 데이터만 내려받으며, 오디오와 녹취록은 전송되지 않습니다.</li>\n<li>화자 구분도 기기에서 이루어집니다. 처음 사용할 때 앱은 화자 분리 모델(오디오 데이터가 아님)을 외부 서버(Hugging Face의 서버)에서 내려받습니다. 한 번만 인터넷 연결이 필요하며 이후에는 오프라인으로 작동합니다. 이 통신에서 오디오와 녹취록은 전송되지 않습니다.</li>\n<li>회의록과 녹음 제목 자동 생성은 기기에서 작동하는 AI(Apple의 기기 내 언어 모델, 또는 지원되는 Mac에서는 Mac에서 작동하는 고정밀 AI)만 사용합니다. 녹취록과 사진에서 읽은 글자는 외부로 전송되지 않습니다.</li>\n<li>고정밀 AI(Mac 전용): Apple 실리콘, 32GB 이상의 메모리, macOS 27 이상인 Mac에서는 내려받을 크기(약 15GB)를 한 번 보여 주고 동의를 묻습니다. 동의한 경우에만 공개된 AI 데이터(모델 가중치)를 외부 서버(Hugging Face의 서버)에서 내려받습니다. AI 데이터만 내려받으며 녹음, 녹취록, 회의록은 전송되지 않습니다. 설정에서 이 데이터를 삭제하고 기본 AI로 돌아갈 수 있습니다.</li>\n<li>iCloud 동기화(VOIQL Pro 기능, 기본값 꺼짐): 설정에서 iCloud 동기화를 켠 경우에만, 앱은 녹취록, 회의록, 사진(손글씨 메모 포함)을 본인의 iCloud(Apple CloudKit의 개인 영역)에 저장하고 같은 Apple 계정으로 로그인한 iPhone, iPad, Mac 사이에서 동기화합니다. 오디오는 별도의 오디오 동기화 스위치를 켠 경우에만 동기화됩니다. 데이터는 본인의 iCloud에 저장되며 개발자는 볼 수 없고, 개발자의 서버를 거치지 않습니다. 동기화를 끄면 아무것도 동기화되지 않습니다.</li>\n<li>기기 설정에서 iCloud 백업이 켜져 있으면, 앱의 데이터도 다른 앱과 마찬가지로 Apple의 표준 백업 시스템을 통해 백업에 포함됩니다.</li>\n<li>데이터는 사용자가 삭제할 때까지 기기에 남습니다. iCloud 동기화를 켠 경우 다른 기기에서 삭제한 녹음은 30일 동안 ‘최근 삭제된 항목’에 남아 복원할 수 있습니다.</li>\n</ul>",
+     null
+    ],
+    [
+     "5. 알림",
+     "<p>\n앱은 텍스트 변환 완료 등을 알리기 위해 기기 내 로컬 알림을 사용합니다. 이 알림을 위해 외부 서버와 통신하지 않습니다.\niCloud 동기화를 켠 경우, 다른 기기의 변경 사항을 받기 위해 Apple의 시스템을 통해 화면에 표시되지 않는 변경 알림을 받습니다. 이 알림에는 녹음이나 녹취록 내용이 포함되지 않으며 개발자의 서버를 거치지 않습니다.\n</p>",
+     null
+    ],
+    [
+     "6. 다른 앱으로 공유",
+     "<p>\n오디오 파일, 녹취록, 회의록(텍스트, PDF, 문서 파일, 사진 포함)을 표준 공유 기능으로 사용자가 선택한 앱에 보낼 수 있습니다. 이는 사용자가 직접 조작한 경우에만 이루어집니다.\n공유 대상 앱의 개인정보 처리방침을 확인해 주세요.\n</p>",
+     null
+    ],
+    [
+     "7. 구매",
+     "<p>\n녹음, 재생, 오디오 파일의 저장과 공유는 무료입니다. 텍스트 변환은 녹음 3건까지 무료이며, 4번째 녹음부터는 “VOIQL Pro”(일회성 구매 또는 자동 갱신 월간 구독)가 필요합니다.\n구매는 Apple의 앱 내 구입 시스템(StoreKit)을 통해 이루어집니다. 결제 정보는 Apple이 관리하며, 앱과 개발자는 카드 번호 등 결제 정보를 받지 않습니다.\n월간 구독은 앱의 설정이나 Apple의 구독 관리 화면에서 확인하거나 해지할 수 있습니다.\n</p>",
+     null
+    ],
+    [
+     "8. 광고와 추적(앱 내)",
+     "<p>\n앱에는 제3자 광고나 사용자의 행동을 추적하는 분석 도구가 없습니다.\niPhone과 iPad의 무료 버전에서는 화면 아래에 개발자의 다른 앱(MyCIRQL) 안내만 표시됩니다. 이 안내는 VOIQL Pro와 Mac에서는 표시되지 않습니다. 안내를 표시하기 위해 정보를 전송하지 않습니다.\n</p>",
+     null
+    ],
+    [
+     "9. 이 웹사이트에 대하여(접속 분석과 쿠키)",
+     "<p>\n이 페이지를 포함한 웹사이트(https://voiql.kulql.com/ 이하의 페이지)는 이용 현황을 파악하기 위해 Google LLC의 접속 분석 서비스 ‘Google 애널리틱스(GA4)’를 사용합니다. 쿠키 확인에서 ‘동의’를 고른 경우에만 사용합니다. 동의하기 전에는 Google의 프로그램을 불러오지 않으며, 쿠키도 저장하지 않습니다.\n</p>\n<ul>\n<li><strong>수집하는 정보</strong>: 본 페이지, 사이트에 들어온 경로(링크 출처), 기기와 브라우저 종류, 대략적인 지역, 링크 클릭. 쿠키로 방문자를 구별하지만, 이름·연락처 등 개인을 직접 식별하는 정보는 보내지 않습니다.</li>\n<li><strong>이용 목적</strong>: 어떤 페이지가 읽히는지 알고 사이트를 개선하기 위해서입니다. 광고에는 사용하지 않습니다.</li>\n<li><strong>전송처와 보관</strong>: 정보는 Google LLC(미국)로 전송되어 보관됩니다. Google에서의 보관 기간은 14개월입니다. Google의 정보 이용은 <a href=\"https://policies.google.com/technologies/partner-sites?hl=ko\" target=\"_blank\" rel=\"noopener\">Google의 안내 페이지</a>를 참고하세요.</li>\n<li><strong>법적 근거</strong>: 이용자의 동의(유럽 이용자의 경우 GDPR 제6조 제1항 a호).</li>\n<li><strong>거부·철회</strong>: ‘동의하지 않음’을 고르면 분석을 하지 않습니다. 나중에 바꾸려면 아래의 ‘쿠키 설정’을 눌러 다시 고르세요. ‘동의하지 않음’을 고르면 Google 애널리틱스의 쿠키를 삭제합니다. 고른 결과는 사용 중인 브라우저에 저장됩니다.</li>\n</ul>\n<p>\n앱 자체는 접속 분석을 하지 않습니다(제8장). 이 분석의 대상은 웹사이트 열람뿐입니다. 녹음·녹취록·회의록은 전송되지 않습니다.\n</p>\n<p><a href=\"#\" data-cookie-settings>쿠키 설정</a></p>",
+     "site-analytics"
+    ],
+    [
+     "10. 아동의 개인정보",
+     "<p>앱은 특정 연령층을 대상으로 하지 않으며, 13세 미만(또는 거주 지역의 법령에서 정한 연령 미만) 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>",
+     null
+    ],
+    [
+     "11. 방침의 변경",
+     "<p>이 방침은 법령 변경이나 기능 추가에 따라 바뀔 수 있습니다. 중요한 변경이 있으면 이 페이지의 ‘최종 업데이트’ 날짜를 갱신합니다.</p>",
+     null
+    ],
+    [
+     "12. 문의",
+     "<p>이 방침에 관한 문의는 <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>(운영자: KULQL)으로 보내 주세요.</p>",
+     null
+    ]
+   ]
+  },
+  "support": {
+   "title": "지원 — VOIQL",
+   "desc": "지원 — VOIQL",
+   "h1": "지원",
+   "sections": [
+    [
+     "문의",
+     "<p><a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>으로 보내 주세요(영어 또는 일본어 권장). 사용하는 기기(iPhone, iPad, Mac), OS 버전, 어떤 일이 있었는지 적어 주세요.</p>\n<p>다른 사람의 개인정보가 담긴 녹음이나 녹취록은 보내지 마세요.</p>",
+     null
+    ],
+    [
+     "자주 묻는 질문",
+     "<div class=\"faq\">\n<h3>내 오디오가 어딘가로 전송되나요?</h3>\n<p>아니요. 녹음, 텍스트 변환, 화자 구분, 회의록은 기기에서 이루어집니다. 녹음, 녹취록, 회의록은 외부 AI나 개발자에게 전송되지 않습니다. 앱은 언어·AI 데이터를 내려받을 때와, iCloud 동기화를 켠 경우 내 iCloud에 저장할 때만 인터넷에 연결합니다.</p>\n<h3>처음에 왜 인터넷이 필요한가요?</h3>\n<p>기기에서 작동하는 데이터를 내려받기 위해서입니다: 대화 언어용 Apple 음성 인식 데이터와 화자 분리 모델. 내려받기만 합니다.</p>\n<h3>어떤 언어를 지원하나요?</h3>\n<p>한국어, 영어(미국), 독일어, 프랑스어, 중국어(번체), 일본어 대화를 지원합니다. 회의록 언어는 따로 고를 수 있습니다. 기기가 대화 언어를 지원해야 합니다.</p>\n<h3>무엇이 무료인가요?</h3>\n<p>녹음, 재생, 오디오 파일의 저장과 공유는 언제나 무료입니다. 텍스트 변환은 녹음 3건까지 모든 기능과 함께 무료입니다. 아주 짧은 녹음은 포함되지 않습니다.</p>\n<h3>VOIQL Pro에는 무엇이 포함되나요?</h3>\n<p>모든 녹음에서 무제한 텍스트 변환과 회의록, 복사와 내보내기, iCloud 동기화. 일회성 구매와 월간 구독 중에서 고를 수 있으며 기능은 같습니다. 가격은 App Store에 표시됩니다.</p>\n<h3>다른 기기에서 구매를 복원하려면?</h3>\n<p>같은 Apple 계정으로 로그인한 상태에서 앱의 설정을 열고 ‘구매 복원’을 탭하세요.</p>\n<h3>월간 구독을 해지하려면?</h3>\n<p>앱의 설정에서 구독 관리를 선택하거나, App Store 계정 설정의 ‘구독’으로 이동하세요. 다음 결제를 피하려면 현재 기간이 끝나기 최소 24시간 전에 해지하세요.</p>\n<h3>내 기기에서 회의록을 만들 수 없는 이유는?</h3>\n<p>회의록에는 기기 내 AI를 지원하는 기기가 필요합니다. 텍스트 변환은 그대로 사용할 수 있습니다.</p>\n<h3>Mac에서 고정밀 회의록 AI를 쓰려면?</h3>\n<p>Apple 실리콘, 32GB 이상의 메모리, macOS 27 이상인 Mac에서 사용할 수 있습니다. 처음에 약 15GB의 AI 데이터를 내려받기 전에 묻습니다. 설정에서 되돌리거나 삭제할 수 있습니다.</p>\n<h3>iCloud 동기화는 어떻게 작동하나요?</h3>\n<p>VOIQL Pro에서 같은 Apple 계정으로 로그인한 각 기기의 설정에서 iCloud 동기화를 켜세요. 녹취록, 회의록, 사진이 동기화되며 오디오는 별도 스위치입니다. 데이터는 내 iCloud에 저장됩니다.</p>\n<h3>Mac에서 온라인 회의를 녹음할 수 있나요?</h3>\n<p>네. 녹음 화면에서 온라인 회의도 함께 녹음하는 옵션을 켜고, macOS가 물으면 오디오 녹음을 허용하세요. 목소리가 두 번 녹음되지 않도록 이어폰을 권장합니다.</p>\n</div>",
+     null
+    ],
+    [
+     "더 보기",
+     "<p><a href=\"/ko/privacy\">개인정보 처리방침</a> / <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\">이용 약관(표준 EULA)</a> / <a href=\"#\" data-cookie-settings>쿠키 설정</a></p>",
+     null
+    ]
+   ]
+  },
+  "guide": {
+   "title": "가이드 | VOIQL: 녹취록과 회의록",
+   "desc": "VOIQL로 기기 안에서 녹음하고, 텍스트로 변환하고, 회의록을 만드는 방법을 안내합니다.",
+   "h1": "가이드",
+   "lead": "VOIQL로 녹음하고, 텍스트로 변환하고, 회의록을 만드는 방법을 안내합니다.",
+   "articles": [
+    {
+     "slug": "transcribe-confidential-meetings-on-device",
+     "old_slug": "transcribe-confidential-meetings-on-device",
+     "title": "기밀 회의를 클라우드 AI 없이 기기 안에서 텍스트로 변환하는 방법 (iPhone·Mac)",
+     "desc": "기밀 회의를 iPhone, iPad, Mac 안에서만 녹음하고 텍스트로 변환해 회의록까지 만드는 방법과, 텍스트 변환 도구를 쓰기 전에 확인할 점을 안내합니다.",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">기기 밖으로 나가면 안 되는 회의가 있습니다. 기밀 프로젝트 검토, 인사 면담, 비밀유지 계약이 있는 고객 미팅 등입니다. 이 가이드는 이런 회의를 iPhone, iPad, Mac 안에서만 녹음하고 텍스트로 변환해 회의록으로 만드는 방법과, 시작하기 전에 확인할 점을 안내합니다. 별도의 장비는 필요 없습니다.</p>\n<h2>텍스트 변환 도구에 꼭 물어볼 세 가지</h2>\n<ol>\n<li><strong>음성은 어디에서 텍스트로 바뀌나요?</strong> 음성을 서버에 올리는 도구도 있고, 기기 안에서 변환하는 도구도 있습니다.</li>\n<li><strong>요약은 어디에서 만들어지나요?</strong> 텍스트 변환은 기기 안에서 하더라도, 요약을 위해 텍스트를 온라인 AI로 보내는 도구가 있습니다.</li>\n<li><strong>데이터는 어디에 저장되거나 동기화되나요?</strong> 어떤 클라우드를 쓰는지, 누가 관리하는지 확인하세요.</li>\n</ol>\n<h2>VOIQL에서는 이렇게 동작합니다</h2>\n<p>VOIQL은 녹음, 화자 구분, 텍스트 변환, 회의록 작성을 모두 기기 안에서 처리합니다. 녹음, 녹취록, 회의록은 외부 AI나 개발자에게 전송되지 않습니다.</p>\n<ol>\n<li><strong>동의를 받은 뒤 녹음하세요.</strong> 녹음을 시작하기 전에 모든 참석자의 동의를 받으세요.</li>\n<li><strong>대화 언어를 고르고 텍스트로 변환하세요.</strong> 한국어, 영어(미국), 독일어, 프랑스어, 중국어(번체), 일본어 중에서 고를 수 있습니다. 녹취록에는 “화자 A”, “화자 B”처럼 화자가 표시되며, 이름을 바꿀 수 있습니다.</li>\n<li><strong>회의록을 만드세요.</strong> 안건, 결정 사항, 할 일 같은 항목을 고르면 기기 안의 AI가 회의록을 작성하고, 앱에서 바로 고칠 수 있습니다. 회의록 언어는 대화 언어와 따로 고를 수 있습니다.</li>\n<li><strong>공유는 원하는 것만.</strong> 텍스트, PDF, 문서 파일은 직접 공유하거나 저장할 때만 밖으로 나갑니다.</li>\n</ol>\n<h2>앱이 인터넷에 연결되는 경우</h2>\n<ul>\n<li><strong>처음 사용할 때:</strong> 대화 언어의 음성 인식 데이터와 화자 구분 모델을 내려받습니다. 내려받기만 하며, 음성은 보내지 않습니다.</li>\n<li><strong>Mac의 더 정확한 회의록 AI:</strong> 지원되는 Mac에서는 내려받을 크기(약 15GB)를 보여 주고, 내려받기 전에 동의를 묻습니다.</li>\n<li><strong>iCloud 동기화 (VOIQL Pro):</strong> 직접 켠 경우에만, 같은 Apple 계정의 기기끼리 내 iCloud를 통해 동기화됩니다. 기본값은 꺼짐입니다.</li>\n</ul>\n<p>자세한 내용은 <a href=\"/ko/privacy\">개인정보 처리방침</a>을 확인하세요.</p>\n<h2>믿고 쓰기 전에</h2>\n<ul>\n<li>회의록을 만들려면 기기 안 AI를 지원하는 기기가 필요합니다. 텍스트 변환은 그 밖의 기기에서도 사용할 수 있습니다.</li>\n<li>회의 녹음에 관한 소속 조직의 규칙을 확인하세요.</li>\n<li>방의 환경이나 말하는 방식에 따라 녹취록과 화자 표시가 틀릴 수 있습니다. 줄을 탭하면 그 부분을 다시 들을 수 있으니, 중요한 내용은 직접 확인하세요.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: 녹취록과 회의록</strong>은 2~5명의 대화를 iPhone, iPad, Mac에서 화자별 녹취록과 회의록으로 만들어 줍니다. 녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3건까지 무료로 사용해 볼 수 있습니다. 4번째 녹음부터는 VOIQL Pro(일회성 구매 또는 월간)가 필요합니다. 가격은 App Store에서 확인할 수 있습니다.</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">App Store에서 보기</a>\n<p style=\"font-size:14px;margin-bottom:0\">자세한 내용은 <a href=\"/ko/\">VOIQL 홈</a>, <a href=\"/ko/support\">지원</a>, <a href=\"/ko/privacy\">개인정보 처리방침</a>에서 확인하세요.</p>\n</div>"
+    },
+    {
+     "slug": "transcribe-small-meetings-by-speaker",
+     "old_slug": "transcribe-small-meetings-by-speaker",
+     "title": "2~5명의 회의·면담을 화자별로 텍스트로 변환하는 요령",
+     "desc": "소규모 회의와 면담을 누가 무엇을 말했는지 알 수 있는 녹취록으로 만들기 위한 녹음 요령과, 변환 후 정리하는 방법을 정리했습니다.",
+     "date": "2026-12-16",
+     "updated": "2026-12-16",
+     "body": "<p class=\"lead\">2~5명 정도의 회의나 면담을 녹음해 ‘누가 무엇을 말했는지’ 알 수 있는 녹취록으로 만들고 싶을 때는, 녹음하는 방법과 변환한 뒤 정리하는 방법에 따라 결과가 달라집니다. VOIQL을 사용할 때의 요령을 정리했습니다.</p>\n<h2>녹음하기 전의 요령</h2>\n<ul>\n<li><strong>기기를 말하는 사람들의 한가운데에 둡니다</strong>: 누구에게서나 거리가 비슷해지도록 합니다.</li>\n<li><strong>조용한 장소를 고릅니다</strong>: 에어컨 송풍구 근처나 식기 소리가 나는 곳은 피합니다. VOIQL은 녹음할 때 음량 조정과 잡음 줄이기를 자동으로 하지만, 원래 소리가 깨끗할수록 구분하기 쉽습니다.</li>\n<li><strong>동시에 말하는 시간을 줄입니다</strong>: 목소리가 겹치면 화자를 구분하기 어려워집니다.</li>\n<li><strong>처음에 한 사람씩 이름을 말하게 합니다</strong>: 나중에 ‘화자 A’, ‘화자 B’에 이름을 붙일 때 누구의 목소리인지 알기 쉬워집니다.</li>\n<li><strong>녹음한다고 알리고 동의를 받습니다</strong>: 참석자 모두의 동의를 받은 뒤에 녹음해 주세요.</li>\n</ul>\n<h2>텍스트 변환 후 정리하기</h2>\n<h3>화자에 이름 붙이기</h3>\n<p>‘화자 A’, ‘화자 B’ 같은 표시는 나중에 실제 이름으로 바꿀 수 있습니다.</p>\n<h3>같은 사람이 둘로 나뉘면 합치기</h3>\n<p>같은 사람이 다른 화자로 나뉘었을 때는 한 사람으로 합칠 수 있습니다. 이름, 발언 비율, 내보내기, 이후에 만드는 회의록에서 한 사람으로 취급됩니다. 합친 뒤에 되돌릴 수도 있습니다.</p>\n<h3>인원수를 지정해 다시 구분하기</h3>\n<p>화자 수가 실제와 맞지 않을 때는 말하는 사람의 수를 지정해 화자 구분을 다시 할 수 있습니다.</p>\n<h3>인명과 전문 용어는 사용자 단어에 등록하기</h3>\n<p>읽는 법과 표기를 등록해 두면 다음 변환부터 반영됩니다. 회사 이름, 제품 이름, 팀원 이름 등을 등록해 두면 편리합니다.</p>\n<h2>회의록으로 정리하기</h2>\n<ul>\n<li>안건, 결정 사항, 할 일 등 필요한 항목을 골라 회의록을 만들 수 있습니다(기기 내 AI를 지원하는 기기가 필요합니다).</li>\n<li>사람별 발언 비율도 표시되므로 누가 얼마나 말했는지 확인할 수 있습니다.</li>\n<li>줄을 탭하면 그 부분부터 재생됩니다. 궁금한 부분은 녹음을 들어 확인할 수 있습니다.</li>\n</ul>\n<h2>알아 두면 좋은 점</h2>\n<p class=\"note\">짧은 맞장구나 목소리가 겹친 부분은 다른 사람으로 나뉘거나 다른 화자와 합쳐질 수 있습니다. 중요한 발언은 녹음을 다시 들어 확인해 주세요.</p>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: 녹취록과 회의록</strong>은 2~5명의 대화를 iPhone, iPad, Mac에서 화자별 녹취록과 회의록으로 만들어 줍니다. 녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3건까지 무료로 사용해 볼 수 있습니다. 4번째 녹음부터는 VOIQL Pro(일회성 구매 또는 월간)가 필요합니다. 가격은 App Store에서 확인할 수 있습니다.</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">App Store에서 보기</a>\n<p style=\"font-size:14px;margin-bottom:0\">자세한 내용은 <a href=\"/ko/\">VOIQL 홈</a>, <a href=\"/ko/support\">지원</a>, <a href=\"/ko/privacy\">개인정보 처리방침</a>에서 확인하세요.</p>\n</div>"
+    },
+    {
+     "slug": "record-online-meetings-on-mac",
+     "old_slug": "record-online-meetings-on-mac",
+     "title": "회의 봇 없이 Mac에서 온라인 회의를 녹음하고 텍스트로 변환하는 방법",
+     "desc": "녹음 봇을 초대하지 않고 Mac에서 온라인 회의 상대방 소리와 내 목소리를 함께 녹음하고, Mac 안에서 텍스트로 변환하는 방법을 안내합니다.",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">온라인 회의를 녹음할 때 녹음 봇을 참가자로 초대하는 경우가 많습니다. Mac용 VOIQL은 Mac 자체에서 녹음하므로 회의에 다른 참가자가 들어오지 않습니다. 녹음은 Mac 안에서만 텍스트로 변환되며 회의록으로 만들 수 있습니다. 별도의 장비는 필요 없습니다.</p>\n<h2>무엇이 녹음되나요</h2>\n<p>VOIQL은 Mac에서 나는 소리(회의 앱 속 상대방 목소리)와 마이크로 들어오는 내 목소리를 하나의 녹음으로 담습니다. 녹음, 텍스트 변환, 회의록 작성은 모두 Mac 안에서 이루어집니다.</p>\n<h2>순서대로 따라 하기</h2>\n<ol>\n<li><strong>Mac에 VOIQL을 설치하세요</strong> (macOS 27 이상).</li>\n<li><strong>모든 참석자에게 녹음한다고 알리고</strong> 동의를 받으세요.</li>\n<li><strong>녹음 화면에서 “온라인 회의 상대방 소리도 녹음”을 켜세요.</strong></li>\n<li><strong>처음에는 macOS가 묻는 오디오 녹음을 허용하세요.</strong></li>\n<li><strong>회의가 시작되면 녹음을 시작하고</strong>, 끝나면 멈추세요.</li>\n<li><strong>텍스트로 변환하고 회의록을 만드세요.</strong> 대화 언어를 고른 뒤, 필요하면 회의록을 만드세요.</li>\n</ol>\n<h2>깨끗하게 녹음하는 요령</h2>\n<ul>\n<li><strong>이어폰을 쓰세요.</strong> 스피커와 마이크로 같은 목소리가 두 번 녹음되지 않습니다.</li>\n<li><strong>회의 음량은 너무 작지 않게</strong>, 듣기 편한 정도로 맞추세요.</li>\n<li><strong>회의가 끝난 뒤 공유된 슬라이드나 화이트보드 사진을 추가하세요.</strong> VOIQL이 기기 안에서 글자를 읽어 회의록에 활용할 수 있습니다.</li>\n</ul>\n<h2>지원되는 Mac에서 더 정확한 회의록</h2>\n<p>Apple 실리콘, 32GB 이상의 메모리, macOS 27 이상인 Mac에서는 Mac에서 작동하는 더 정확한 AI로 회의록을 만들 수 있습니다. 처음에 내려받을 크기(약 15GB)를 보여 주고 동의를 묻습니다. AI 데이터만 내려받으며 녹음, 녹취록, 회의록은 보내지 않습니다.</p>\n<h2>알아 두면 좋은 점</h2>\n<ul>\n<li>녹음하기 전에 반드시 동의를 받고, 소속 조직과 회의의 규칙을 확인하세요.</li>\n<li>연결 상태나 말하는 방식에 따라 녹취록이 틀릴 수 있습니다. 중요한 내용은 녹음을 다시 들으며 확인하세요.</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL: 녹취록과 회의록</strong>은 2~5명의 대화를 iPhone, iPad, Mac에서 화자별 녹취록과 회의록으로 만들어 줍니다. 녹음과 재생은 언제나 무료입니다. 텍스트 변환은 녹음 3건까지 무료로 사용해 볼 수 있습니다. 4번째 녹음부터는 VOIQL Pro(일회성 구매 또는 월간)가 필요합니다. 가격은 App Store에서 확인할 수 있습니다.</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">App Store에서 보기</a>\n<p style=\"font-size:14px;margin-bottom:0\">자세한 내용은 <a href=\"/ko/\">VOIQL 홈</a>, <a href=\"/ko/support\">지원</a>, <a href=\"/ko/privacy\">개인정보 처리방침</a>에서 확인하세요.</p>\n</div>"
+    }
+   ]
+  }
+ },
+ "zh-Hant": {
+  "privacy": {
+   "title": "隱私權政策 — VOIQL",
+   "desc": "VOIQL：逐字稿與會議記錄 App 的隱私權政策。",
+   "h1": "隱私權政策",
+   "intro": "VOIQL：逐字稿與會議記錄（舊名「Shosu Kaigi」，以下稱「本 App」）是一款適用於 iPhone、iPad 和 Mac 的錄音 App，可在你的裝置上錄音、區分發言人、轉成文字並製作會議記錄。 本政策說明本 App 處理哪些資訊以及如何處理。若本譯文與日文版內容不同，以日文版為準。",
+   "sections": [
+    [
+     "1. 我們收集的資訊",
+     "<p>\n本 App 不會將你的錄音、逐字稿、會議記錄、姓名或其他個人資料傳送給開發者的伺服器或任何第三方，也不會收集這些資料。\n你的錄音和逐字稿只儲存在你的裝置上（僅在你開啟 iCloud 同步時，也會儲存在你自己的 iCloud，開發者無法查看）。\n</p>",
+     null
+    ],
+    [
+     "2. 麥克風與 Mac 上的音訊錄製",
+     "<p>本 App 為了錄音會要求使用麥克風。麥克風只會在錄音時使用。</p>\n<p>\n在 Mac 上，若你開啟同時錄下線上會議其他參與者聲音的選項，本 App 會要求 macOS 的音訊錄製權限，以便將 Mac 上播放的聲音（例如會議 App）與麥克風合併成一個錄音。\n這些聲音只會在你的 Mac 上儲存和處理，絕不會傳送出去。你可以在錄音畫面關閉此選項，關閉後只會錄下麥克風的聲音。\n</p>\n<p>開始錄音前，請務必事先通知並取得所有與會者同意。</p>",
+     null
+    ],
+    [
+     "3. 相機與照片",
+     "<p>\n本 App 只有在你新增照片時才會使用相機。從照片圖庫中，只會取得你選擇的照片。\n照片的偵測、校正與文字辨識都在你的裝置上以 Apple 的內建功能完成，照片和辨識出的文字絕不會傳送出去。\n在照片上的標註和手寫筆記（Apple Pencil、手指或滑鼠）也會儲存在你的裝置上。\n照片和其他 App 資料一樣會包含在 iCloud 備份中；若你開啟 iCloud 同步，也會成為同步的對象（請見第 4 節）。\n</p>",
+     null
+    ],
+    [
+     "4. 音訊、逐字稿與會議記錄的處理和儲存",
+     "<ul>\n<li>轉錄使用 Apple 的裝置端語音辨識。你的音訊不會傳送到本 App 之外或 Apple 的伺服器。</li>\n<li>語音辨識資料（僅限第一次）：第一次使用某種對話語言時，本 App 會透過系統要求該語言的 Apple 裝置端語音辨識資料。此時需要連上網路一次。只會下載語言資料，你的音訊和逐字稿絕不會被傳送。</li>\n<li>區分發言人也在你的裝置上完成。第一次使用時，本 App 會從外部伺服器（Hugging Face 的伺服器）下載發言人分離模型（不是音訊資料）。只需要連上網路一次，之後可離線使用。這次通訊中，你的音訊和逐字稿絕不會被傳送。</li>\n<li>會議記錄和錄音名稱的自動產生，只使用在你的裝置上執行的 AI（Apple 的裝置端語言模型；或在支援的 Mac 上，於 Mac 上執行的高精準度 AI）。逐字稿和從照片辨識出的文字絕不會傳送出去。</li>\n<li>高精準度 AI（僅限 Mac）：在搭載 Apple 晶片、記憶體 32 GB 以上且為 macOS 27 或以上版本的 Mac 上，本 App 會顯示一次下載大小（約 15 GB）並詢問你。只有在你同意時，才會從外部伺服器（Hugging Face 的伺服器）下載公開的 AI 資料（模型權重）。只會下載 AI 資料，你的錄音、逐字稿和會議記錄絕不會被傳送。你可以在設定中刪除這些資料並改回標準 AI。</li>\n<li>iCloud 同步（VOIQL Pro 功能，預設為關閉）：只有在你於設定中開啟 iCloud 同步時，本 App 才會將逐字稿、會議記錄和照片（包含手寫筆記）儲存在你自己的 iCloud（Apple CloudKit 中屬於你的私人空間），並在登入同一個 Apple 帳號的 iPhone、iPad 和 Mac 之間同步。音訊只有在你另外開啟音訊同步開關時才會同步。資料儲存在你的 iCloud，開發者無法查看，也不會經過開發者的伺服器。關閉同步時，不會同步任何資料。</li>\n<li>若你在裝置設定中開啟了 iCloud 備份，本 App 的資料會和其他 App 一樣，透過 Apple 的標準備份系統包含在備份中。</li>\n<li>資料會保留在你的裝置上，直到你刪除為止。開啟 iCloud 同步時，在其他裝置上刪除的錄音會在「最近刪除」中保留 30 天，可以復原。</li>\n</ul>",
+     null
+    ],
+    [
+     "5. 通知",
+     "<p>\n本 App 會使用裝置端的本機通知，例如在轉錄完成時通知你。這些通知不會與外部伺服器通訊。\n開啟 iCloud 同步時，為了取得其他裝置的變更，本 App 會透過 Apple 的系統接收不會顯示在畫面上的變更通知。這些通知不包含錄音或逐字稿的內容，也不會經過開發者的伺服器。\n</p>",
+     null
+    ],
+    [
+     "6. 分享到其他 App",
+     "<p>\n你可以使用標準的分享功能，將音訊檔、逐字稿和會議記錄（文字、PDF、文件檔，含照片）傳送到你選擇的 App。只有在你自行操作時才會進行。\n請查看各個分享目標 App 的隱私權政策。\n</p>",
+     null
+    ],
+    [
+     "7. 購買",
+     "<p>\n錄音、播放以及音訊檔的儲存與分享都是免費的。轉錄可免費使用於 3 筆錄音；從第 4 筆錄音起，需要「VOIQL Pro」（一次性購買或自動續訂的月費訂閱）。\n購買透過 Apple 的 App 內購買系統（StoreKit）進行。付款資訊由 Apple 管理，本 App 和開發者絕不會取得信用卡號碼等付款資訊。\n你可以在本 App 的設定或 Apple 的訂閱管理畫面中確認或取消月費訂閱。\n</p>",
+     null
+    ],
+    [
+     "8. 廣告與追蹤（App 內）",
+     "<p>\n本 App 沒有第三方廣告，也沒有追蹤你行為的分析工具。\n在 iPhone 和 iPad 的免費版中，畫面下方只會顯示開發者另一款 App（MyCIRQL）的介紹。VOIQL Pro 和 Mac 版不會顯示。顯示此介紹時不會傳送任何資訊。\n</p>",
+     null
+    ],
+    [
+     "9. 關於本網站（流量分析與 Cookie）",
+     "<p>\n本網站（https://voiql.kulql.com/ 以下的頁面，包含此頁面）為了解瀏覽情況，使用 Google LLC 的流量分析服務「Google Analytics（GA4）」。只有在瀏覽者於 Cookie 確認中選擇「同意」時才會使用。在同意之前，不會載入 Google 的程式，也不會儲存 Cookie。\n</p>\n<ul>\n<li><strong>收集的資訊</strong>：瀏覽的頁面、進入網站的途徑（連結來源）、裝置與瀏覽器類型、大致地區、連結點擊。會以 Cookie 區分瀏覽者，但不會傳送姓名、聯絡方式等可直接識別個人的資訊。</li>\n<li><strong>使用目的</strong>：了解哪些頁面被閱讀，以改善網站。不用於廣告。</li>\n<li><strong>傳送對象與保存</strong>：資訊會傳送至 Google LLC（美國）並保存。在 Google 的保存期間為 14 個月。Google 如何使用這些資訊，請參閱 <a href=\"https://policies.google.com/technologies/partner-sites?hl=zh-TW\" target=\"_blank\" rel=\"noopener\">Google 的說明頁面</a>。</li>\n<li><strong>法律依據</strong>：您的同意（歐洲使用者適用 GDPR 第 6 條第 1 項 a 款）。</li>\n<li><strong>拒絕・撤回</strong>：選擇「不同意」時，不會進行分析。日後若要變更，請按下方的「Cookie 設定」重新選擇。選擇「不同意」時，會刪除 Google Analytics 的 Cookie。您的選擇會儲存在您使用的瀏覽器中。</li>\n</ul>\n<p>\nApp 本身不進行流量分析（第 8 章）。此分析僅針對網站的瀏覽。錄音、逐字稿與會議記錄絕不會傳送。\n</p>\n<p><a href=\"#\" data-cookie-settings>Cookie 設定</a></p>",
+     "site-analytics"
+    ],
+    [
+     "10. 兒童隱私",
+     "<p>本 App 並非以特定年齡層為對象，也不會故意收集未滿 13 歲（或你所在地區法令規定之年齡）兒童的個人資料。</p>",
+     null
+    ],
+    [
+     "11. 本政策的變更",
+     "<p>本政策可能因法令變更或新增功能而調整。若有重要變更，我們會更新本頁的「最後更新」日期。</p>",
+     null
+    ],
+    [
+     "12. 聯絡我們",
+     "<p>如對本政策有任何疑問，請寄信至 <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>（營運者：KULQL）。</p>",
+     null
+    ]
+   ]
+  },
+  "support": {
+   "title": "支援 — VOIQL",
+   "desc": "支援 — VOIQL",
+   "h1": "支援",
+   "sections": [
+    [
+     "聯絡我們",
+     "<p>請寄信至 <a href=\"mailto:admin@kulql.com\">admin@kulql.com</a>（建議使用英文或日文）。請寫明你的裝置（iPhone、iPad 或 Mac）、系統版本以及發生的情況。</p>\n<p>請勿寄送含有他人個人資料的錄音或逐字稿。</p>",
+     null
+    ],
+    [
+     "常見問題",
+     "<div class=\"faq\">\n<h3>我的音訊會被傳送到別處嗎？</h3>\n<p>不會。錄音、轉錄、區分發言人和會議記錄都在你的裝置上完成。你的錄音、逐字稿和會議記錄絕不會傳送給外部 AI 或開發者。App 只會在下載語言和 AI 資料時，以及開啟 iCloud 同步後儲存到你自己的 iCloud 時連網。</p>\n<h3>為什麼第一次使用需要網路？</h3>\n<p>為了下載在你裝置上執行的資料：對話語言的 Apple 語音辨識資料，以及發言人分離模型。只會下載。</p>\n<h3>支援哪些語言？</h3>\n<p>支援中文（繁體）、英文（美國）、德文、法文、韓文和日文的對話。會議記錄的語言可另外選擇。你的裝置必須支援該對話語言。</p>\n<h3>哪些是免費的？</h3>\n<p>錄音、播放以及音訊檔的儲存與分享永遠免費。轉錄可免費使用於 3 筆錄音，所有功能都能使用。非常短的錄音不計入。</p>\n<h3>VOIQL Pro 包含什麼？</h3>\n<p>所有錄音都能無限轉錄和製作會議記錄、複製與匯出，以及 iCloud 同步。可選擇一次性購買或月費訂閱，兩者功能相同。價格請見 App Store。</p>\n<h3>如何在其他裝置上回復購買項目？</h3>\n<p>在登入同一個 Apple 帳號的狀態下，打開 App 的設定，點一下「回復購買項目」。</p>\n<h3>如何取消月費訂閱？</h3>\n<p>在 App 的設定中選擇管理訂閱，或前往 App Store 帳號設定中的「訂閱項目」。請在目前期間結束前至少 24 小時取消，以免下一期扣款。</p>\n<h3>為什麼我的裝置無法製作會議記錄？</h3>\n<p>會議記錄需要支援裝置端 AI 的裝置。轉錄仍可正常使用。</p>\n<h3>如何在 Mac 上使用高精準度會議記錄 AI？</h3>\n<p>適用於搭載 Apple 晶片、記憶體 32 GB 以上且為 macOS 27 或以上版本的 Mac。第一次下載約 15 GB 的 AI 資料前，App 會先詢問你。可在設定中改回或刪除。</p>\n<h3>iCloud 同步如何運作？</h3>\n<p>使用 VOIQL Pro 時，在登入同一個 Apple 帳號的每台裝置設定中開啟 iCloud 同步。逐字稿、會議記錄和照片會同步，音訊另有開關。資料儲存在你自己的 iCloud。</p>\n<h3>可以在 Mac 上錄下線上會議嗎？</h3>\n<p>可以。在錄音畫面開啟同時錄下線上會議的選項，並在 macOS 詢問時允許音訊錄製。建議使用耳機，以免聲音被錄兩次。</p>\n</div>",
+     null
+    ],
+    [
+     "更多資訊",
+     "<p><a href=\"/zh-hant/privacy\">隱私權政策</a> / <a href=\"https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\" target=\"_blank\" rel=\"noopener\">使用條款（標準 EULA）</a> / <a href=\"#\" data-cookie-settings>Cookie 設定</a></p>",
+     null
+    ]
+   ]
+  },
+  "guide": {
+   "title": "使用指南 | VOIQL：逐字稿與會議記錄",
+   "desc": "使用 VOIQL 在裝置上錄音、轉錄及製作會議記錄的指南。",
+   "h1": "使用指南",
+   "lead": "使用 VOIQL 錄音、轉錄及製作會議記錄的指南。",
+   "articles": [
+    {
+     "slug": "transcribe-confidential-meetings-on-device",
+     "old_slug": "transcribe-confidential-meetings-on-device",
+     "title": "不用雲端 AI，在裝置上轉錄機密會議的方法（iPhone 與 Mac）",
+     "desc": "在 iPhone、iPad 或 Mac 上完成機密會議的錄音、轉錄與會議記錄，以及使用任何轉錄工具前應確認的事項。",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">有些會議的內容不應離開你的裝置，例如機密專案的檢討、人事面談，或簽有保密協議的客戶會議。本指南說明如何完全在 iPhone、iPad 或 Mac 上錄音、轉錄並製作會議記錄，以及開始前應確認的事項。不需要任何專用設備。</p>\n<h2>任何轉錄工具都該問的三個問題</h2>\n<ol>\n<li><strong>語音在哪裡轉成文字？</strong>有些工具會把語音上傳到伺服器，有些則在裝置上轉錄。</li>\n<li><strong>摘要在哪裡產生？</strong>即使轉錄在本機進行，有些工具仍會把文字傳給線上 AI 來撰寫摘要。</li>\n<li><strong>資料儲存或同步在哪裡？</strong>請確認使用哪一個雲端，以及由誰管理。</li>\n</ol>\n<h2>VOIQL 的做法</h2>\n<p>VOIQL 在你的裝置上完成錄音、區分發言人、轉錄與製作會議記錄。你的錄音、逐字稿和會議記錄絕不會傳送給外部 AI 或開發者。</p>\n<ol>\n<li><strong>先取得同意，再開始錄音。</strong>開始錄音前，請先確認所有與會者都同意。</li>\n<li><strong>選擇對話語言並轉錄。</strong>可選擇中文（繁體）、英文（美國）、德文、法文、韓文或日文。逐字稿會標示「發言人 A」、「發言人 B」等發言人，名稱可以修改。</li>\n<li><strong>製作會議記錄。</strong>選擇議題、決定事項、待辦事項等項目後，裝置上的 AI 會撰寫會議記錄，你也可以在 App 中修改。會議記錄的語言可以另外選擇。</li>\n<li><strong>只分享你想分享的內容。</strong>文字、PDF 和文件檔只有在你自己分享或儲存時才會傳出。</li>\n</ol>\n<h2>App 何時會連上網路</h2>\n<ul>\n<li><strong>第一次使用時：</strong>下載對話語言的語音辨識資料，以及區分發言人的模型。只會下載，不會傳送任何語音。</li>\n<li><strong>Mac 上更精準的會議記錄 AI：</strong>在支援的 Mac 上，VOIQL 會先顯示下載大小（約 15 GB），並在下載前詢問你。</li>\n<li><strong>iCloud 同步（VOIQL Pro）：</strong>只有在你開啟時，資料才會透過你自己的 iCloud，在使用同一個 Apple 帳號的裝置之間同步。預設為關閉。</li>\n</ul>\n<p>詳情請見<a href=\"/zh-hant/privacy\">隱私權政策</a>。</p>\n<h2>正式使用前</h2>\n<ul>\n<li>製作會議記錄需要支援裝置端 AI 的裝置。轉錄在其他裝置上也能使用。</li>\n<li>請確認你所屬組織關於會議錄音的規定。</li>\n<li>視場地與說話方式，逐字稿和發言人標示可能有誤。點一下某一行即可重聽該段，重要內容請務必確認。</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL：逐字稿與會議記錄</strong>可在 iPhone、iPad 和 Mac 上，把 2 到 5 人的對話依發言人轉成逐字稿，並製作會議記錄。錄音和播放永遠免費。轉錄可免費試用 3 筆錄音。從第 4 筆錄音起，轉錄需要 VOIQL Pro（一次性購買或月費；價格請見 App Store）。</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">在 App Store 查看</a>\n<p style=\"font-size:14px;margin-bottom:0\">更多資訊請見 <a href=\"/zh-hant/\">VOIQL 首頁</a>、<a href=\"/zh-hant/support\">支援</a>和<a href=\"/zh-hant/privacy\">隱私權政策</a>。</p>\n</div>"
+    },
+    {
+     "slug": "transcribe-small-meetings-by-speaker",
+     "old_slug": "transcribe-small-meetings-by-speaker",
+     "title": "如何依發言人轉錄 2 到 5 人的會議與面談",
+     "desc": "整理小型會議與面談的錄音訣竅，讓逐字稿看得出誰說了什麼，以及錄完之後如何整理。",
+     "date": "2026-12-16",
+     "updated": "2026-12-16",
+     "body": "<p class=\"lead\">錄下約 2 到 5 人的會議或面談，想得到看得出「誰說了什麼」的逐字稿時，錄音的方式和錄完之後的整理方式，都會影響成果。以下整理使用 VOIQL 時的訣竅。</p>\n<h2>錄音之前的訣竅</h2>\n<ul>\n<li><strong>把裝置放在大家的正中間</strong>：盡量讓每個人與裝置的距離差不多。</li>\n<li><strong>選擇安靜的地點</strong>：避開冷氣出風口附近，或會有餐具聲響的地方。VOIQL 錄音時會自動調整音量並降低雜音，但原本的聲音越乾淨，越容易區分。</li>\n<li><strong>減少同時說話的時間</strong>：聲音重疊時，會比較難區分發言人。</li>\n<li><strong>一開始請每個人先報上名字</strong>：之後為「發言人 A」「發言人 B」命名時，比較容易知道是誰的聲音。</li>\n<li><strong>告知大家正在錄音並取得同意</strong>：請在所有參與者都同意之後再錄音。</li>\n</ul>\n<h2>轉錄之後的整理</h2>\n<h3>為發言人命名</h3>\n<p>「發言人 A」「發言人 B」這類標示，之後都可以改成真實姓名。</p>\n<h3>同一個人被分成兩個時，把它們合併</h3>\n<p>同一個人被分成不同發言人時，可以合併成一個人。姓名、發言比例、匯出內容，以及之後製作的會議記錄，都會視為同一個人。合併之後也可以還原。</p>\n<h3>指定人數，重新區分</h3>\n<p>發言人的數量和實際不符時，可以指定說話的人數，重新進行發言人區分。</p>\n<h3>把人名和專有名詞登錄到自訂詞彙</h3>\n<p>先登錄讀音和寫法，下次轉錄起就會套用。登錄公司名稱、產品名稱、成員姓名等會很方便。</p>\n<h2>整理成會議記錄</h2>\n<ul>\n<li>可以選擇議程、決議、待辦事項等需要的項目來製作會議記錄（需要支援裝置端 AI 的裝置）。</li>\n<li>也會顯示每個人的發言比例，可以確認誰說了多少。</li>\n<li>點一下某一行，就從那裡開始播放。有疑問的地方，可以聽錄音確認。</li>\n</ul>\n<h2>需要注意的事</h2>\n<p class=\"note\">簡短的附和，或聲音重疊的部分，可能會被分成另一個人，或和其他發言人混在一起。重要的發言，請重新聽錄音確認。</p>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL：逐字稿與會議記錄</strong>可在 iPhone、iPad 和 Mac 上，把 2 到 5 人的對話依發言人轉成逐字稿，並製作會議記錄。錄音和播放永遠免費。轉錄可免費試用 3 筆錄音。從第 4 筆錄音起，轉錄需要 VOIQL Pro（一次性購買或月費；價格請見 App Store）。</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">在 App Store 查看</a>\n<p style=\"font-size:14px;margin-bottom:0\">更多資訊請見 <a href=\"/zh-hant/\">VOIQL 首頁</a>、<a href=\"/zh-hant/support\">支援</a>和<a href=\"/zh-hant/privacy\">隱私權政策</a>。</p>\n</div>"
+    },
+    {
+     "slug": "record-online-meetings-on-mac",
+     "old_slug": "record-online-meetings-on-mac",
+     "title": "不用會議機器人，在 Mac 上錄製並轉錄線上會議的方法",
+     "desc": "不需邀請錄音機器人，就能在 Mac 上同時錄下線上會議中其他人的聲音和你自己的聲音，並在 Mac 上轉錄。",
+     "date": "2026-12-09",
+     "updated": "2026-12-09",
+     "body": "<p class=\"lead\">錄製線上會議時，常見的做法是邀請錄音機器人作為額外的與會者。Mac 版 VOIQL 直接在 Mac 上錄音，因此不會有其他人加入會議。錄音只會在你的 Mac 上轉錄，也能製作成會議記錄。不需要額外的設備。</p>\n<h2>會錄下哪些聲音</h2>\n<p>VOIQL 會把 Mac 上播放的聲音（會議 App 中其他人的聲音）和麥克風收到的你自己的聲音，錄成同一筆錄音。錄音、轉錄和會議記錄都在你的 Mac 上完成。</p>\n<h2>操作步驟</h2>\n<ol>\n<li><strong>在 Mac 上安裝 VOIQL</strong>（macOS 27 或以上版本）。</li>\n<li><strong>告知所有人你正在錄音</strong>，並確認大家都同意。</li>\n<li><strong>在錄音畫面開啟「同時錄製線上會議對象的聲音」。</strong></li>\n<li><strong>第一次使用時，macOS 詢問時請允許錄製音訊。</strong></li>\n<li><strong>會議開始時開始錄音</strong>，結束時停止。</li>\n<li><strong>轉錄並製作會議記錄。</strong>選擇對話語言，需要時再製作會議記錄。</li>\n</ol>\n<h2>錄得清楚的小訣竅</h2>\n<ul>\n<li><strong>使用耳機</strong>，避免聲音經由喇叭和麥克風被重複錄進去。</li>\n<li><strong>把會議音量調到聽起來舒服的大小</strong>，不要太小聲。</li>\n<li><strong>會議結束後，加入共享簡報或白板的照片。</strong>VOIQL 會在裝置上讀取照片中的文字，並可用於會議記錄。</li>\n</ul>\n<h2>在支援的 Mac 上製作更精準的會議記錄</h2>\n<p>在搭載 Apple 晶片、記憶體 32 GB 以上且為 macOS 27 或以上版本的 Mac 上，可使用在 Mac 上執行、更精準的 AI 製作會議記錄。第一次會顯示下載大小（約 15 GB）並詢問你。只會下載 AI 資料，你的錄音、逐字稿和會議記錄絕不會被傳送。</p>\n<h2>注意事項</h2>\n<ul>\n<li>錄音前務必取得同意，並確認你所屬組織與該會議的規定。</li>\n<li>視網路連線與說話方式，逐字稿可能有誤。重要內容請重聽錄音確認。</li>\n</ul>",
+     "cta": "<div class=\"cta\">\n<p><strong>VOIQL：逐字稿與會議記錄</strong>可在 iPhone、iPad 和 Mac 上，把 2 到 5 人的對話依發言人轉成逐字稿，並製作會議記錄。錄音和播放永遠免費。轉錄可免費試用 3 筆錄音。從第 4 筆錄音起，轉錄需要 VOIQL Pro（一次性購買或月費；價格請見 App Store）。</p>\n<a class=\"btn\" href=\"https://apps.apple.com/app/id6809317507\" data-store=\"guide\">在 App Store 查看</a>\n<p style=\"font-size:14px;margin-bottom:0\">更多資訊請見 <a href=\"/zh-hant/\">VOIQL 首頁</a>、<a href=\"/zh-hant/support\">支援</a>和<a href=\"/zh-hant/privacy\">隱私權政策</a>。</p>\n</div>"
+    }
+   ]
+  }
+ }
+}
